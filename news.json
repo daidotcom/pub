@@ -1,29 +1,77 @@
 {
-  "updated": "2026-11-30T02:14:11.541096+00:00",
+  "updated": "2026-11-30T11:50:27.144861+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "広末涼子 自問自答を続けた3年間",
-      "link": "https://news.yahoo.co.jp/pickup/6604518?source=rss",
-      "published": "11/30 10:57",
+      "title": "矢野雅哉 韓国や台湾も選択肢に",
+      "link": "https://news.yahoo.co.jp/pickup/6604597?source=rss",
+      "published": "11/30 20:37",
       "source": "Yahoo!ニュース",
-      "summary": "スキャンダル報道、心身の病の公表、芸能活動の休止。2023年以降、広末涼子さん（46）は数々の試練に見舞われた。苦しい時期を支えてくれたのは「強くて優しい」子どもたちだったという。自分と向き合い続け"
+      "summary": "「ゾンビたばこ」と呼ばれる指定薬物を巡る騒動が絡み、広島から戦力外通告を受けた矢野雅哉内野手が30日、来季の所属先の選択肢を日本プロ野球か韓国、台湾のチームに絞ったことを明らかにした。"
     },
     {
       "category": "社会",
-      "title": "文科相 同名パーティー25年に8回",
-      "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
-      "published": "11/30 11:11",
+      "title": "リタイア巡り慎重検討必要 宮内庁",
+      "link": "https://news.yahoo.co.jp/pickup/6604582?source=rss",
+      "published": "11/30 18:07",
       "source": "Yahoo!ニュース",
-      "summary": "関芳弘文部科学相が2024年に政治資金パーティーと説明せず官僚を呼ぶなどした問題で、このパーティーを開いた自民党支部の25年の政治資金収支報告書が30日に公表された。"
+      "summary": "秋篠宮さまが皇室の公務について「リタイアの時期が必要」との考えを示されたことを受け、宮内庁の緒方禎己次長は30日の定例記者会見で、「健康状況には個人差があり、それぞれのお考えもあるので、一定の年齢で"
     },
     {
       "category": "経済",
-      "title": "昭和HD 会社更生手続き開始決定",
-      "link": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
-      "published": "11/30 09:03",
+      "title": "過疎地スーパー維持へ税優遇調整",
+      "link": "https://news.yahoo.co.jp/pickup/6604596?source=rss",
+      "published": "11/30 20:18",
       "source": "Yahoo!ニュース",
-      "summary": "社内混乱で8月に上場廃止となっていた 元東証スタンダード上場の昭和ホールディングス（株）（柏市）は11月10日、東京地裁より会社更生開始決定を受けた。"
+      "summary": "政府、与党は2027年度税制改正で、過疎地のスーパーやガソリンスタンドといったサービスを維持するための優遇措置を設ける方向で調整していることが、30日分かった。こうした事業を引き継いだり、リニューア"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AIが暗号解読のうわさ 懸念広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
+      "published": "11/30 17:54",
+      "source": "Yahoo!ニュース",
+      "summary": "AIが現在の暗号技術を脅かす可能性を巡り、研究者や政府関係者の間で懸念が広がっている。暗号研究者らによるグループ「Cryptography Incident Review Group（CIRG）」が"
+    },
+    {
+      "category": "スポーツ",
+      "title": "巨人・リチャードが左脚を手術",
+      "link": "https://news.yahoo.co.jp/pickup/6604585?source=rss",
+      "published": "11/30 18:11",
+      "source": "Yahoo!ニュース",
+      "summary": "巨人は３０日、リチャード内野手が都内の病院で左脚の手術を受けたと発表した。手術名は「左半腱様筋腱摘出術」。今後はジャイアンツ球場でリハビリを行う。"
+    },
+    {
+      "category": "IT",
+      "title": "老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
+      "published": "11/30 15:41",
+      "source": "ITmedia",
+      "summary": "システム老朽化のため27年3月29日にサービスを終了する予定だったが、不正アクセスの影響で約5カ月前倒しになった。"
+    },
+    {
+      "category": "主要",
+      "title": "児童ら256人下痢やおう吐 大阪府",
+      "link": "https://news.yahoo.co.jp/pickup/6604594?source=rss",
+      "published": "11/30 19:37",
+      "source": "Yahoo!ニュース",
+      "summary": "大阪府豊中市は30日、市立豊島小で児童と教職員計256人が下痢や嘔吐、発熱などの体調不良を訴え、複数の児童からノロウイルスが検出されたと発表した。入院者はいない。"
+    },
+    {
+      "category": "社会",
+      "title": "1日は季節外れの暖かさ 東京20℃",
+      "link": "https://news.yahoo.co.jp/pickup/6604569?source=rss",
+      "published": "11/30 17:08",
+      "source": "Yahoo!ニュース",
+      "summary": "あす(火)から12月が始まります。気象学的には冬のはじまりですが、「本当に12月？」と疑いたくなるような暖かさとなりそうです。12月としては16年ぶりの高温になる所もあるでしょう。暖かすぎる師走入り"
+    },
+    {
+      "category": "経済",
+      "title": "ワークマン海外進出へ 台湾に4店",
+      "link": "https://news.yahoo.co.jp/pickup/6604570?source=rss",
+      "published": "11/30 17:09",
+      "source": "Yahoo!ニュース",
+      "summary": "ワークマンは30日、海外展開を当初の計画から2年前倒しし、27年9月に台湾に初出店すると発表した。高雄、台北、台中などに年内に「Workman Colors」4店舗を出店する。将来的に30店舗、売上"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,43 +83,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "今永 レンジャーズ電撃移籍の背景",
-      "link": "https://news.yahoo.co.jp/pickup/6604490?source=rss",
-      "published": "11/30 07:37",
+      "title": "小園海斗 去就「しっかり頑張る」",
+      "link": "https://news.yahoo.co.jp/pickup/6604556?source=rss",
+      "published": "11/30 16:12",
       "source": "Yahoo!ニュース",
-      "summary": "カブスからFAとなった今永昇太投手（33）が、アメリカン・リーグ西地区に所属するレンジャーズと3年契約で合意したことが29日、関係者の取材で分かった。契約総額は5100万ドル（約81億1000万円）"
+      "summary": "広島から戦力外通告を受けた小園海斗内野手が３０日、東広島市内で選手会ゴルフに参加した。毎年恒例の選手会主催のコンペで、選手、スタッフらと親睦を深めた。注目される去就について問われると「何も言えないで"
     },
     {
       "category": "IT",
-      "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
-      "published": "11/30 10:54",
+      "title": "米国営業「数千ドル使ってほぼ成果なし」だった製麺会社　突破口はまさかの“全米ラーメン店デジタルマップ”",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
+      "published": "11/30 14:45",
       "source": "ITmedia",
-      "summary": "開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。"
+      "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。この連載では、こうした企業のIT戦略をインタビューで深掘りする。麺や食材の製造・販売を手掛ける西山製麺（札幌市）を取り上げる。"
     },
     {
       "category": "主要",
-      "title": "金正恩氏が訪中へ 習近平氏が招待",
-      "link": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
-      "published": "11/30 10:38",
+      "title": "エバース M-1準決勝に返り咲き",
+      "link": "https://news.yahoo.co.jp/pickup/6604593?source=rss",
+      "published": "11/30 19:19",
       "source": "Yahoo!ニュース",
-      "summary": "中国共産党の対外交流部門・中央対外連絡部は30日、北朝鮮の金正恩（キム・ジョンウン）朝鮮労働党総書記が近く中国を国賓として公式訪問すると発表した。"
+      "summary": "漫才日本一を決める「M－1グランプリ2026」は30日、12月3日に開催される準決勝に「ワイルドカード」で「エバース」が出場すると発表した。昨年2位だった「ドンデコルテ」は無念の敗退が決まった。"
     },
     {
       "category": "社会",
-      "title": "空自の輸送機に長射程弾 導入へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604493?source=rss",
-      "published": "11/30 08:06",
+      "title": "自民が高齢者定義見直し議論 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
+      "published": "11/30 16:41",
       "source": "Yahoo!ニュース",
-      "summary": "防衛省は２０２９年度にも、航空自衛隊の輸送機から空中に投下して発射する長射程ミサイルを導入する方向で検討に入った。積載量の大きい輸送機からミサイルを大量発射できる態勢を整えてミサイル発射拠点などを攻"
+      "summary": "皆さんの考える「高齢者」というのは何歳ですか?自民党が高齢者の定義の見直しを議論します。その狙いとは?"
     },
     {
       "category": "経済",
-      "title": "首相会見の分析記事 朝日公開停止",
-      "link": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
-      "published": "11/29 21:19",
+      "title": "開明墨汁が事業終了へ 感謝の声",
+      "link": "https://news.yahoo.co.jp/pickup/6604560?source=rss",
+      "published": "11/30 16:18",
       "source": "Yahoo!ニュース",
-      "summary": "朝日新聞社は29日、今年1月に配信した高市早苗首相の記者会見に関する記事の公開を停止したと発表した。スピーチの専門家として記事に登場する人物が代表取締役を務める企業に対し、昨年、高市氏側から政治資金"
+      "summary": "墨汁など書道用品を手掛ける開明株式会社が、2026年12月31日をもって事業を終了すると発表した。30日に公式Xを通じて報告した。128年の歴史を持ち、日本初の墨汁を生み出した老舗メーカーの節目に、"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,43 +131,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "広島FAの坂倉将吾 ロッテ移籍へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604487?source=rss",
-      "published": "11/30 07:20",
+      "title": "鈴木誠也がパドレスと合意 米報道",
+      "link": "https://news.yahoo.co.jp/pickup/6604531?source=rss",
+      "published": "11/30 11:55",
       "source": "Yahoo!ニュース",
-      "summary": "広島から国内フリーエージェント（FA）権を行使し、去就が注目された坂倉将吾捕手（28）がロッテに移籍することが29日、分かった。30日にも正式発表される。坂倉を巡っては、FA宣言後の残留を認める広島"
+      "summary": "カブスからＦＡとなっていた鈴木誠也外野手（３２）が、パドレスと契約合意したと米専門メディア「ジ・アスレチック」のローゼンタール記者がＸで報じた。ＮＹポスト紙のヘイマン記者によると契約条件は５年総額１"
     },
     {
       "category": "IT",
-      "title": "「日経ID」ユーザー情報539万件流出　「KARTE」への不正アクセスで",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
-      "published": "11/30 08:13",
+      "title": "「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
+      "published": "11/30 14:19",
       "source": "ITmedia",
-      "summary": "性別、生年月と、別の文字列に変換したメールアドレス・電話番号が漏えいしたという。"
+      "summary": "「OpenAIやAnthropicといったAI研究所が、RSA暗号をはじめとした公開鍵暗号を効率的に破ることができるアルゴリズムを発見した」とのうわさをNatureが報道。平氏が引用ポストした。"
     },
     {
       "category": "主要",
-      "title": "元ドイツ代表GK ノイアー引退へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604514?source=rss",
-      "published": "11/30 10:26",
+      "title": "元ドラ1・髙橋純平さん SB退団",
+      "link": "https://news.yahoo.co.jp/pickup/6604590?source=rss",
+      "published": "11/30 18:59",
       "source": "Yahoo!ニュース",
-      "summary": "［２９日 ロイター］ - サッカーのドイツ１部ブンデスリーガ、バイエルン・ミュンヘ‌ンの元ドイツ代表ＧＫマヌエル・ノイアー（４０）⁠が２９日、ファンとの交流イベントで今季限りで現役を引退する意向を示し"
+      "summary": "プロ野球・ソフトバンクは30日、髙橋純平アカデミーコーチの退団を発表。あわせて髙橋さんは自身のインスタグラムを更新し、決断への思いを明かしました。"
     },
     {
       "category": "社会",
-      "title": "秋篠宮さま 皇族の定年制に言及",
-      "link": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
-      "published": "11/30 07:10",
+      "title": "松山政司氏側 党本部の寄付不記載",
+      "link": "https://news.yahoo.co.jp/pickup/6604561?source=rss",
+      "published": "11/30 16:31",
       "source": "Yahoo!ニュース",
-      "summary": "秋篠宮さまはきょう（30日）、61歳の誕生日を迎えられました。記者会見では、皇室典範の改正について述べたほか、皇族の定年制についても改めてコメントされました。"
+      "summary": "自民党の松山政司参院議員会長の資金管理団体「清流会」（東京）が2025年、党本部から受けた寄付300万円を政治資金収支報告書に記載していなかったことが30日、総務省が公表した収支報告書で分かった。松"
     },
     {
       "category": "経済",
-      "title": "焼肉店の倒産が高止まり 逆風続く",
-      "link": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
-      "published": "11/29 18:17",
+      "title": "プルデンシャル 業務改善計画提出",
+      "link": "https://news.yahoo.co.jp/pickup/6604557?source=rss",
+      "published": "11/30 16:13",
       "source": "Yahoo!ニュース",
-      "summary": "11月29日は“いい肉の日”。焼肉店でスタミナをつけて寒さを乗り切ろうとするお客さんで賑わう時期だ。"
+      "summary": "プルデンシャル生命保険とグループのジブラルタ生命保険、日本の親会社プルデンシャル・ホールディング・オブ・ジャパンの3社は30日、社員らによる顧客からの金銭詐取問題で、金融庁に業務改善計画を提出したと"
     },
     {
       "category": "AI・テクノロジー",
@@ -131,43 +179,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "中村敬斗が右足一閃 待望のゴール",
-      "link": "https://news.yahoo.co.jp/pickup/6604486?source=rss",
-      "published": "11/30 07:15",
+      "title": "元ドイツ代表GK ノイアー引退へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604514?source=rss",
+      "published": "11/30 10:26",
       "source": "Yahoo!ニュース",
-      "summary": "左ウイングでスタメン出場 現地11月29日に開催されたリーグ・アンの第12節で、中村敬斗を擁するリヨンが、南野拓実が所属するモナコとホームで対戦した。"
+      "summary": "［２９日 ロイター］ - サッカーのドイツ１部ブンデスリーガ、バイエルン・ミュンヘ‌ンの元ドイツ代表ＧＫマヌエル・ノイアー（４０）⁠が２９日、ファンとの交流イベントで今季限りで現役を引退する意向を示し"
     },
     {
       "category": "IT",
-      "title": "老舗レンタルサーバ「ロリポップ！」に不正アクセス　平文保存のパスワード約12万件など流出",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
-      "published": "11/30 07:47",
+      "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+      "published": "11/30 12:22",
       "source": "ITmedia",
-      "summary": "同社のデータ分析基盤を経由し、データが外部に持ち出されたという。"
+      "summary": "開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。"
     },
     {
       "category": "主要",
-      "title": "飲食料品 春にかけ値上げラッシュ",
-      "link": "https://news.yahoo.co.jp/pickup/6604515?source=rss",
-      "published": "11/30 10:19",
+      "title": "ポケカ1000万円相当 住宅から窃盗",
+      "link": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
+      "published": "11/30 18:22",
       "source": "Yahoo!ニュース",
-      "summary": "2026年は2年連続2万品目超え 主要な食品メーカー195社における、家庭用を中心とした2027年の飲食料品値上げは、4月までの判明分で4144品目を数えた。前年同時期に公表した2026年の値上げ品"
+      "summary": "北九州市若松区の住宅から約1000万円相当のポケモンカードなどが盗まれていたことが分かりました。"
     },
     {
       "category": "社会",
-      "title": "文科相「辞任すべきだ」63% 毎日",
-      "link": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
-      "published": "11/30 06:56",
+      "title": "日中関係「改善すべき」45% 毎日",
+      "link": "https://news.yahoo.co.jp/pickup/6604544?source=rss",
+      "published": "11/30 14:15",
       "source": "Yahoo!ニュース",
-      "summary": "毎日新聞は28、29の両日、全国世論調査を実施した。政治資金パーティーに官僚を講師として出席させた関芳弘文部科学相について「辞任すべきだ」が63％に上り、「辞任する必要はない」（15％）を大きく上回"
+      "summary": "毎日新聞は28、29の両日、全国世論調査を実施し、冷え込んでいる日中関係について尋ねたところ、「関係を改善すべきだ」が45％で、「関係を改善する必要はない」（35％）を上回った。「わからない」も19"
     },
     {
       "category": "経済",
-      "title": "TOTO 半導体ビジネスで急成長",
-      "link": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
-      "published": "11/29 13:59",
+      "title": "タクシー カスハラ「降りて」可に",
+      "link": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
+      "published": "11/30 16:11",
       "source": "Yahoo!ニュース",
-      "summary": "温水洗浄便座「ウォシュレット」を世に送り出すなど、トイレメーカーとして有名なTOTO。同社はいま、“半導体ビジネス”で急成長を遂げている。"
+      "summary": "国土交通省は１２月から、タクシー運転手などへのカスタマーハラスメント（カスハラ）対策を強化する。旅客運送の基本ルール「標準運送約款」を改正し、カスハラ客に下車を求めることができる規定などを盛り込む。"
     },
     {
       "category": "AI・テクノロジー",
@@ -179,35 +227,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "今永がレンジャーズと合意 米報道",
-      "link": "https://news.yahoo.co.jp/pickup/6604480?source=rss",
-      "published": "11/30 06:23",
+      "title": "北條史也 現役引退し阪神復帰へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604507?source=rss",
+      "published": "11/30 09:23",
       "source": "Yahoo!ニュース",
-      "summary": "カブスからＦＡとなっていた今永昇太投手（３３）が、レンジャーズと契約合意したと２９日、ＭＬＢ公式Ｘなど複数の米メディアが報じた。専門メディア「ジ・アスレチック」のローゼンタール氏はＸで「３年契約に合"
+      "summary": "元阪神で社会人・三菱重工Westに所属している北條史也内野手（32）が現役を引退することが29日、分かった。昨年からチームは2年連続で都市対抗野球への出場を逃しており、主力としての責任を痛感。今年1"
+    },
+    {
+      "category": "IT",
+      "title": "マイナアプリに脆弱性　不正リンクからフィッシングサイトに誘導される恐れ　最新版に更新を",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
+      "published": "11/30 12:21",
+      "source": "ITmedia",
+      "summary": "ユーザーが不正なリンクをクリックすることで、任意のサイトへアクセスさせられる恐れがある。"
     },
     {
       "category": "主要",
-      "title": "ICC分担金前倒し拠出 欧州で拡大",
-      "link": "https://news.yahoo.co.jp/pickup/6604506?source=rss",
-      "published": "11/30 09:23",
+      "title": "文科相 昨年も官僚呼ぶパーティー",
+      "link": "https://news.yahoo.co.jp/pickup/6604584?source=rss",
+      "published": "11/30 18:10",
       "source": "Yahoo!ニュース",
-      "summary": "【ブリュッセル＝上杉洋司、ロンドン＝横堀裕也】米国の制裁対象となった国際刑事裁判所（ＩＣＣ）の資金繰りを支援するため、欧州で２０２７年分の分担金を前倒しで拠出したり、早期支払いを検討したりする国が少"
+      "summary": "関芳弘文部科学相が政治資金パーティーで官僚と企業関係者を引き合わせていた問題で、新たに2025年の3回の政治資金パーティーでも官僚が参加していたことが分かった。企業関係者から1人9万円を集めていたこ"
     },
     {
       "category": "社会",
-      "title": "政府 国内間通信監視へ検討本格化",
-      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
-      "published": "11/29 22:52",
+      "title": "日本の「ぶつかり族」海外も報道",
+      "link": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
+      "published": "11/30 08:46",
       "source": "Yahoo!ニュース",
-      "summary": "政府は、サイバー攻撃に先手を打って攻撃元サーバーの無害化を図る「能動的サイバー防御」関連法改正に向け、有識者会議を年内にも開く方向で調整に入った。不正アクセス事案の急増を受け、能動的防御の前提となる"
+      "summary": "「『ぶつかりおじさん』に遭った」。路上や雑踏で通行人から身体を激しく当てられたと被害を訴える声がＳＮＳなどで目立ち、海外メディアも報道している。専門家は「傷害や暴行にあたる危険な行為で決して軽視でき"
     },
     {
       "category": "経済",
-      "title": "マッチョ積極採用 介護業界で挑戦",
-      "link": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
-      "published": "11/29 10:21",
+      "title": "TDR 初カプセルトイ専門店開店へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604549?source=rss",
+      "published": "11/30 14:53",
       "source": "Yahoo!ニュース",
-      "summary": "「マッチョ×介護」という斬新なコンセプトで、従来の介護業界のイメージを大きく塗り替えているのが「株式会社ビジョナリー」だ。"
+      "summary": "東京ディズニーシーは、2027年秋以降、東京ディズニーリゾート初のカプセルトイ専門ショップをオープンすると発表した。"
     },
     {
       "category": "AI・テクノロジー",
@@ -219,35 +275,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "床田 カープ史上初の宣言残留へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604479?source=rss",
-      "published": "11/30 06:21",
+      "title": "今永 レンジャーズ電撃移籍の背景",
+      "link": "https://news.yahoo.co.jp/pickup/6604490?source=rss",
+      "published": "11/30 07:37",
       "source": "Yahoo!ニュース",
-      "summary": "国内フリーエージェント（ＦＡ）権を行使した広島・床田寛樹投手（３１）が残留を決断したことが２９日、分かった。近日中に正式表明する。球団では９４年オフに巨人に移籍した川口和久以降、２４年の九里亜蓮（オ"
+      "summary": "カブスからFAとなった今永昇太投手（33）が、アメリカン・リーグ西地区に所属するレンジャーズと3年契約で合意したことが29日、関係者の取材で分かった。契約総額は5100万ドル（約81億1000万円）"
+    },
+    {
+      "category": "IT",
+      "title": "「ダークパターン」年間被害は推計3兆円規模　ネット上の意に反した誘導に気をつけて",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003553/",
+      "published": "11/30 12:05",
+      "source": "ITmedia",
+      "summary": "大規模な個人情報漏洩（ろうえい）事案も相次ぐ昨今、ネット上のサービス利用には慎重さが求められる。悪意あるダークパターンの手口と、騙（だま）されない対策を専門家に聞いた。"
     },
     {
       "category": "主要",
-      "title": "北條史也 現役引退し阪神復帰へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604507?source=rss",
-      "published": "11/30 09:23",
+      "title": "裁量労働制 適用者の約9割が満足",
+      "link": "https://news.yahoo.co.jp/pickup/6604576?source=rss",
+      "published": "11/30 17:53",
       "source": "Yahoo!ニュース",
-      "summary": "元阪神で社会人・三菱重工Westに所属している北條史也内野手（32）が現役を引退することが29日、分かった。昨年からチームは2年連続で都市対抗野球への出場を逃しており、主力としての責任を痛感。今年1"
+      "summary": "「裁量労働制」で働く人はみなし労働時間よりも平均でおよそ1時間長く働いている一方で、およそ9割が働き方に満足していることがわかりました。"
     },
     {
       "category": "社会",
-      "title": "内閣不支持率が支持率を逆転 毎日",
-      "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
-      "published": "11/29 20:36",
+      "title": "秋篠宮さま 皇族の定年制に言及",
+      "link": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
+      "published": "11/30 07:10",
       "source": "Yahoo!ニュース",
-      "summary": "毎日新聞は28、29の両日、全国世論調査を実施した。高市早苗内閣の支持率は、10月24、25日実施の前回調査（45％）から4ポイント減の41％に下落した。不支持率は前回調査（41％）から4ポイント増"
+      "summary": "秋篠宮さまはきょう（30日）、61歳の誕生日を迎えられました。記者会見では、皇室典範の改正について述べたほか、皇族の定年制についても改めてコメントされました。"
     },
     {
       "category": "経済",
-      "title": "外出に部屋着やパジャマ 潮流に",
-      "link": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
-      "published": "11/29 10:17",
+      "title": "餃子の王将が苦境 値上げでも減益",
+      "link": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
+      "published": "11/30 14:18",
       "source": "Yahoo!ニュース",
-      "summary": "「ちょっと外出ならパジャマで」。そんな気分に応える潮流がきています。今月、ビームスが新ルームウェアブランド「flufme.」を発売しました。アパレルブランド「Macqlo」も、街に出られるパジャマを提"
+      "summary": "安くておいしい中華チェーンとして親しまれてきた「餃子の王将」が、苦境に立たされている。2022年以降、5度にわたる値上げに踏み切ったが、27年3月期の中間決算では営業利益が前年同期比42.3％減と大"
     },
     {
       "category": "AI・テクノロジー",
@@ -258,52 +322,60 @@
       "summary": "総務省は来年度、地方自治体の通信ネットワークの安全性を強化するため、新たな通信環境の構築に向けた実証実験を複数の自治体と行う。ＡＩ（人工知能）を悪用したサイバー攻撃が相次ぎ、従来の対策では防ぎきれな"
     },
     {
-      "category": "スポーツ",
-      "title": "バスケ男子逆転勝ち W杯出場決定",
-      "link": "https://news.yahoo.co.jp/pickup/6604478?source=rss",
-      "published": "11/30 00:03",
-      "source": "Yahoo!ニュース",
-      "summary": "◇W杯アジア2次予選 日本84ー73カタール（2026年11月29日 カタール） バスケットボール男子日本代表（世界ランク22位）が29日、27年W杯アジア2次（最終）予選でカタール（同74位）と対"
+      "category": "IT",
+      "title": "最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮　ドイツの研究チームが実演、57分で解除",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003459/",
+      "published": "11/30 12:00",
+      "source": "ITmedia",
+      "summary": "ドイツのベルリン工科大学に所属する研究者らが国際会議「ACM CCS ’26」で発表した論文「Hello Again: Exploiting Replay Protected Monotonic Counters to Brute-Force Windows Hello PINs」は、Windows 11の主要認証「Windows Hello」と暗号化機能「BitLocker」のPIN保護を突破するハードウェア攻撃を示した研究報告だ。"
     },
     {
       "category": "主要",
-      "title": "日本の「ぶつかり族」海外も報道",
-      "link": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
-      "published": "11/30 08:46",
+      "title": "俳優高橋洋子さん死去 肺がん解説",
+      "link": "https://news.yahoo.co.jp/pickup/6604572?source=rss",
+      "published": "11/30 17:16",
       "source": "Yahoo!ニュース",
-      "summary": "「『ぶつかりおじさん』に遭った」。路上や雑踏で通行人から身体を激しく当てられたと被害を訴える声がＳＮＳなどで目立ち、海外メディアも報道している。専門家は「傷害や暴行にあたる危険な行為で決して軽視でき"
+      "summary": "女優で小説家の高橋洋子さんが11月21日、肺がんのため73歳で亡くなっていたことを、所属事務所が11月30日に発表しました。"
     },
     {
-      "category": "社会",
-      "title": "息子と血縁ないとわかり 頭真っ白",
-      "link": "https://news.yahoo.co.jp/pickup/6604448?source=rss",
-      "published": "11/29 20:04",
-      "source": "Yahoo!ニュース",
-      "summary": "都内に住む父・勉さんと5歳の息子・順くんは、一見ごく普通の親子に見える。しかし2人の間に血縁関係はない。勉さんは3人兄弟の末っ子である順くんを育てる中で、ある日保育園の検査をきっかけに血液型を調べ、"
+      "category": "IT",
+      "title": "パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か　米大ら調査",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003482/",
+      "published": "11/30 12:00",
+      "source": "ITmedia",
+      "summary": "米コーネル工科大学などに所属する研究者らが国際会議「ACM CCS ’26」で発表した論文「Evaluating Ongoing Access Attacks on the Web」は、被害者がパスワードを変更しても、一度侵入した攻撃者を締めだせない「継続的アクセス攻撃」（Ongoing Access Attacks）を調査した研究報告だ。"
     },
     {
-      "category": "AI・テクノロジー",
-      "title": "OpenAIがAppleを反訴 AI巡り対立",
-      "link": "https://news.yahoo.co.jp/pickup/6604317?source=rss",
-      "published": "11/28 18:03",
-      "source": "Yahoo!ニュース",
-      "summary": "Dietrich Knauth[２７日 ロイター] - 米オープンＡＩは２７日、米アップルが営業秘密を盗用したほか、将来のオープンＡＩ製デバイスの開発に関連してハードウエア部品サプラ‌イヤーがオープン"
+      "category": "IT",
+      "title": "NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+      "published": "11/30 11:17",
+      "source": "ITmedia",
+      "summary": "NHK文化センターは11月29日、同社のWebサイトが不正アクセスを受け、受講者など約121万人分の氏名や住所などが漏えいしたと発表した。現在、Webサイトは公開停止している。"
     },
     {
-      "category": "主要",
-      "title": "ファミマの海苔弁当がヒット なぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6604499?source=rss",
-      "published": "11/30 08:46",
-      "source": "Yahoo!ニュース",
-      "summary": "ファミリーマートが2026年10月6日に発売した「ファミマ・ザ・海苔弁当」が大ヒットしている。価格は税込498円。発売からわずか9日間で累計販売数100万食を突破し、プライベートブランド「ファミマル"
+      "category": "IT",
+      "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "published": "11/30 11:00",
+      "source": "ITmedia",
+      "summary": "さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。"
     },
     {
-      "category": "AI・テクノロジー",
-      "title": "人間さながらロボ発売へ 中国企業",
-      "link": "https://news.yahoo.co.jp/pickup/6604297?source=rss",
-      "published": "11/28 14:43",
-      "source": "Yahoo!ニュース",
-      "summary": "【広州共同】中国の電気自動車（EV）大手・小鵬汽車（シャオペン）は27日、皮膚のような生地をまとって滑らかに動く人型ロボット「IRON（アイアン）」を2027年後半に世界で発売すると発表した。人間さ"
+      "category": "IT",
+      "title": "「日経ID」ユーザー情報539万件流出　「KARTE」への不正アクセスで",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+      "published": "11/30 08:13",
+      "source": "ITmedia",
+      "summary": "性別、生年月と、別の文字列に変換したメールアドレス・電話番号が漏えいしたという。"
+    },
+    {
+      "category": "IT",
+      "title": "老舗レンタルサーバ「ロリポップ！」に不正アクセス　平文保存のパスワード約12万件など流出",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
+      "published": "11/30 07:47",
+      "source": "ITmedia",
+      "summary": "同社のデータ分析基盤を経由し、データが外部に持ち出されたという。"
     }
   ],
   "errors": [
