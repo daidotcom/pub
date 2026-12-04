@@ -1,29 +1,173 @@
 {
-  "updated": "2026-12-03T18:17:23.524025+00:00",
+  "updated": "2026-12-04T09:50:08.414879+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "変わる郵便局「第4の本来業務」",
-      "link": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
-      "published": "12/03 23:39",
+      "title": "ロシア核開発拠点で事故 5人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
+      "published": "12/04 18:39",
       "source": "Yahoo!ニュース",
-      "summary": "全国で公共サービスを支えている郵便局がいま、事業を拡大しています。莫大な経費がかかる郵便事業は赤字で、収益の確保が求められているためです。郵便・銀行・保険に次ぐ“第4の本来業務”にはどんなサービスが"
+      "summary": "ロシア国営原子力企業ロスアトム傘下の「ロシア核センター・全ロシア実験物理学研究所」は4日、中部ニジニーノブゴロド州の閉鎖都市サロフの施設内で3日に事故が発生したとSNSで発表した。"
     },
     {
       "category": "社会",
-      "title": "ブラック化は承知 教員志す大学生",
-      "link": "https://news.yahoo.co.jp/pickup/6604974?source=rss",
-      "published": "12/03 23:22",
+      "title": "パーティーに高市氏 文科相認める",
+      "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
+      "published": "12/04 14:00",
       "source": "Yahoo!ニュース",
-      "summary": "教員採用試験の倍率が低迷するなか、それでも「先生になりたい」と願う若者たちがいる。教える喜び、教育実習で知った難しさ、働く環境への不安。教員志望の大学生6人に、進路を決めた原点と、いまの思いを聞いた"
+      "summary": "関文部科学大臣は、4日、衆議院文部科学委員会の答弁で、2021年12月に開いた政治資金パーティーに、当時自民党政調会長を務めていた、高市総理大臣を講師として招いていたことを認めた。"
     },
     {
       "category": "経済",
-      "title": "まねきねこ客数減 ラウワンと明暗",
-      "link": "https://news.yahoo.co.jp/pickup/6604957?source=rss",
-      "published": "12/03 20:30",
+      "title": "ルネサスがシャープ亀山第2買収へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
+      "published": "12/04 18:22",
       "source": "Yahoo!ニュース",
-      "summary": "コシダカホールディングスが運営する「カラオケ まねきねこ」に異変が生じています。2026年8月期は3％の営業減益でした。営業利益は通期計画を8％下回って着地しています。"
+      "summary": "半導体大手ルネサスエレクトロニクスが、シャープが中小型液晶パネルを生産していた亀山工場（三重県亀山市）の第2工場を買収する方針であることが4日、関係者への取材で分かった。人工知能（AI）関連の半導体"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "SNS「年齢制限」見送り検討 なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
+      "published": "12/04 10:53",
+      "source": "Yahoo!ニュース",
+      "summary": "SNSなどの利用について、日本では子どもたちをどう守っていくのか。今回の#みんなのギモンでは、「SNS“年齢制限”見送りなぜ？」をテーマに国際部の富田部長が解説します。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "角界断念の元アマ横綱 WWE入団",
+      "link": "https://news.yahoo.co.jp/pickup/6605039?source=rss",
+      "published": "12/04 16:54",
+      "source": "Yahoo!ニュース",
+      "summary": "アマチュア相撲の元横綱で、米国のコロラド州立大学でアメリカンフットボールもプレーした花田秀虎（25）が12月4日、自身のXで米プロレス団体WWEへの入団を報告した。WWEは米国時間3日、育成拠点「パ"
+    },
+    {
+      "category": "IT",
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+      "published": "12/04 18:19",
+      "source": "ITmedia",
+      "summary": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。"
+    },
+    {
+      "category": "主要",
+      "title": "過熱する「NISAブーム」背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "published": "12/04 18:27",
+      "source": "Yahoo!ニュース",
+      "summary": "NISA口座数は約3048万に達し、今や約4人に1人が保有している計算だ。中でも30代の保有率が高く、生活を切り詰めてまで投資に回す「NISA貧乏」という言葉も話題だ。なぜ若い世代は、これほどまでに"
+    },
+    {
+      "category": "社会",
+      "title": "中低所得者支援 最大10万円で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+      "published": "12/04 12:46",
+      "source": "Yahoo!ニュース",
+      "summary": "食料品の消費税減税に合わせて導入される所得に応じた支援金制度をめぐり、政府は本格的に導入する2029年度以降、1人あたりの支給額を最大10万円程度とする方向で調整に入ったことが分かりました。"
+    },
+    {
+      "category": "経済",
+      "title": "109シネマズ 7日は一部除き休館",
+      "link": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
+      "published": "12/04 16:19",
+      "source": "Yahoo!ニュース",
+      "summary": "シネマコンプレックスチェーン「109シネマズ」は4日、公式Xを更新。同社が運営するシステムにおいて、第三者による不正アクセスを受けた可能性があることが発覚した影響で、7日は一部を除き全劇場を休館する"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "富岳への不正アクセス 理研が謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
+      "published": "12/03 22:42",
+      "source": "Yahoo!ニュース",
+      "summary": "理化学研究所は3日、スーパーコンピューター「富岳」が不正アクセスを受けた原因について、「ソフトウェアの脆弱（ぜいじゃく）性の悪用ではなく、複数の個別設定の組み合わせを突かれた」と明らかにした。文部科"
+    },
+    {
+      "category": "スポーツ",
+      "title": "野球殿堂入り 鳥谷敬氏ら4人候補",
+      "link": "https://news.yahoo.co.jp/pickup/6605042?source=rss",
+      "published": "12/04 16:51",
+      "source": "Yahoo!ニュース",
+      "summary": "野球殿堂博物館は4日、来年の野球殿堂入り候補者を発表した。現役引退から5年以上を経過した選手を対象とする「プレーヤー表彰」は、新たに松坂大輔氏（46）、デニス・サファテ氏（45）、鳥谷敬氏（45）、"
+    },
+    {
+      "category": "IT",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "published": "12/04 15:59",
+      "source": "ITmedia",
+      "summary": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないという。"
+    },
+    {
+      "category": "主要",
+      "title": "住宅密集地で火災 大阪・藤井寺",
+      "link": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
+      "published": "12/04 18:06",
+      "source": "Yahoo!ニュース",
+      "summary": "4日午後4時過ぎ、大阪府藤井寺市小山新町の住宅密集地で大規模な火災が発生し、消火活動が続いている。上空からは広範囲にわたって炎や煙が上がり、建物が骨組みだけになる様子や崩落する瞬間もとらえられた。消"
+    },
+    {
+      "category": "社会",
+      "title": "夫に期待せず済む 前向きな別居婚",
+      "link": "https://news.yahoo.co.jp/pickup/6605017?source=rss",
+      "published": "12/04 12:14",
+      "source": "Yahoo!ニュース",
+      "summary": "「別居」と聞けば、離婚の前段階と思うかもしれない。だが近年、夫婦関係を良好に保つため、あえて別々に暮らす選択が広がっている。キャリアや自分の時間、互いの心の平穏を大切にし、「新婚別居」や「週末婚」を"
+    },
+    {
+      "category": "経済",
+      "title": "神戸で全国初「空室税」可決 解説",
+      "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
+      "published": "12/04 15:53",
+      "source": "Yahoo!ニュース",
+      "summary": "「全国初の取り組みになります。空室税は、神戸の街をどうしていくの?という問題に密接に関わってくるんです」――。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AI玩具 子に贈る前に考えたい点",
+      "link": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
+      "published": "12/03 21:00",
+      "source": "Yahoo!ニュース",
+      "summary": "AIぬいぐるみをクリスマスに贈るなら、楽しく話せるかだけでなく、安心して会話を終えられるかも確かめたいところです。米ニューヨーク州のホークル知事は11月24日、子ども向けAIチャットボット玩具の製造・"
+    },
+    {
+      "category": "スポーツ",
+      "title": "佐藤輝 甲子園の歓声一生忘れない",
+      "link": "https://news.yahoo.co.jp/pickup/6605023?source=rss",
+      "published": "12/04 13:30",
+      "source": "Yahoo!ニュース",
+      "summary": "阪神からポスティングシステムを利用してカブスへ移籍した佐藤輝明外野手（27）が4日、兵庫県西宮市内の球団事務所で帰国会見を行った。"
+    },
+    {
+      "category": "IT",
+      "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
+      "published": "12/04 14:51",
+      "source": "ITmedia",
+      "summary": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
+    },
+    {
+      "category": "主要",
+      "title": "都ギフト8422万円分 不正利用被害",
+      "link": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
+      "published": "12/04 17:54",
+      "source": "Yahoo!ニュース",
+      "summary": "東京都は4日、子育て世帯向けにメール送信したデジタルギフト「QUOカードPay」のポイントについて、約1万1千人の計8734万円分が申請者以外に不正取得されていたと発表した。このうち8422万円分が"
+    },
+    {
+      "category": "社会",
+      "title": "日米財務相 円安に「高い警戒感」",
+      "link": "https://news.yahoo.co.jp/pickup/6604999?source=rss",
+      "published": "12/04 10:18",
+      "source": "Yahoo!ニュース",
+      "summary": "片山さつき財務相とベセント米財務長官は3日夜、オンラインで会談した。"
+    },
+    {
+      "category": "経済",
+      "title": "Suica新キャラ なぜ酷評から逆転",
+      "link": "https://news.yahoo.co.jp/pickup/6605028?source=rss",
+      "published": "12/04 15:25",
+      "source": "Yahoo!ニュース",
+      "summary": "最初は戸惑いの声が目立った。「Suica（スイカ）」のペンギン後継に決まった紫のうさぎだ。一般投票では166万票超のうち過半数を獲得したのに、発表直後は「怖い」「かわいくない」とざわついた。「毒うさ"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,43 +179,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "PL学園募集中止へ 前田健太心境",
-      "link": "https://news.yahoo.co.jp/pickup/6604961?source=rss",
-      "published": "12/03 21:07",
+      "title": "小園海斗がロッテ入団 謝罪と決意",
+      "link": "https://news.yahoo.co.jp/pickup/6604997?source=rss",
+      "published": "12/04 09:44",
       "source": "Yahoo!ニュース",
-      "summary": "楽天・前田健太投手（３８）が３日、広島・会沢翼捕手（３８）とともに大阪市北区の「ミズノオオサカ茶屋町」で行われたトーク交流イベント「オフにしか、聞けない話がある。」に参加し、母校のＰＬ学園高（大阪）"
+      "summary": "ロッテは４日、指定薬物エトミデート、通称「ゾンビたばこ」を巡る騒動で広島を戦力外となった小園海斗内野手（２６）を獲得したと発表した。"
     },
     {
       "category": "IT",
-      "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-      "published": "12/03 19:00",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "published": "12/04 14:08",
       "source": "ITmedia",
-      "summary": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。"
+      "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。"
     },
     {
       "category": "主要",
-      "title": "「最強」培養筋肉 百円玉持ち上げ",
-      "link": "https://news.yahoo.co.jp/pickup/6604973?source=rss",
-      "published": "12/03 23:28",
+      "title": "国民民主党 浅野哲副代表を処分へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
+      "published": "12/04 17:52",
       "source": "Yahoo!ニュース",
-      "summary": "収縮する力を大幅に高めた「世界最強」の培養筋肉を作ることに成功したと、東京大の研究チームが発表した。ロボットの駆動部に使うことで、100円玉（約5グラム）を数ミリ持ち上げることができた。プラスチック"
+      "summary": "国民民主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系の政治団体による衆院議員会館での政治資金パーティー開催を受け、利用を申請した浅野哲副代表を党として処分すると表明した。会館での政治資金パーテ"
     },
     {
       "category": "社会",
-      "title": "記事で被害者住所を詳細記載 批判",
-      "link": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
-      "published": "12/03 22:26",
+      "title": "破綻恐れ 私大へ募集停止勧告可に",
+      "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
+      "published": "12/04 08:44",
       "source": "Yahoo!ニュース",
-      "summary": "東京・JR馬喰町駅で19歳の女性が突き落とされて死亡した事件をめぐり、毎日新聞が被害者の詳細な住所を報じていたとしてSNS上で批判が相次いでいる。毎日新聞社は2026年12月3日、J-CASTニュー"
+      "summary": "文部科学省は、経営破綻の恐れがある私立大学を運営する学校法人に学生募集停止を勧告し、従わない場合は法人名を公表する制度を２０２８年度にも導入する方針を固めた。少子化で私大の半数近くが定員割れとなる中"
     },
     {
       "category": "経済",
-      "title": "今年の車「エルグランド」に決定",
-      "link": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
-      "published": "12/03 20:09",
+      "title": "丸亀製麺12/24ディナー休業 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
+      "published": "12/04 13:25",
       "source": "Yahoo!ニュース",
-      "summary": "“今年のクルマ”は「エルグランド」！ 日本カー・オブ・ザ・イヤー実行委員会は2026年12月3日、「2026-2027 日本カー・オブ・ザ・イヤー」の最終選考会を開催しました。"
+      "summary": "丸亀製麺が今年も12月24日のクリスマスイブに、一部のテナント店舗を除き、ディナー営業を休業する。従業員が家族や大切な人と過ごす時間をつくる「丸亀ファミリーナイト」という取り組みで、昨年に続いて2回目"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,22 +227,30 @@
     },
     {
       "category": "スポーツ",
-      "title": "体操・塚原光男さん死去 78歳",
-      "link": "https://news.yahoo.co.jp/pickup/6604956?source=rss",
-      "published": "12/03 20:06",
+      "title": "なぜ小園海斗を獲得 ロッテが説明",
+      "link": "https://news.yahoo.co.jp/pickup/6604993?source=rss",
+      "published": "12/04 09:27",
       "source": "Yahoo!ニュース",
-      "summary": "体操で五輪金メダル5個を獲得した塚原光男さんが1日に亡くなった。"
+      "summary": "球団が発表 ロッテは4日、小園海斗内野手の獲得を発表した。サブロー監督と松本尚樹球団本部長も球団を通じてコメントを発表。「現場とも意見交換を重ねたうえで彼本人としっかりと話し合いを行い今回の入団に至"
     },
     {
       "category": "IT",
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "published": "12/03 17:34",
+      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+      "published": "12/04 14:03",
       "source": "ITmedia",
-      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。"
+      "summary": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。"
     },
     {
       "category": "主要",
+      "title": "ロッテ「K.KOZONO」が2人に",
+      "link": "https://news.yahoo.co.jp/pickup/6605045?source=rss",
+      "published": "12/04 17:48",
+      "source": "Yahoo!ニュース",
+      "summary": "ロッテは２日、今季限りで広島から戦力外通告を受けた小園海斗内野手の獲得を発表した。 １１月１９日にはＤｅＮＡから戦力外通告を受けた小園健太投手を育成枠で獲得しており、２人目の「小園」となった。"
+    },
+    {
+      "category": "社会",
       "title": "在留資格「高度専門職」厳格化へ",
       "link": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
       "published": "12/03 22:45",
@@ -106,20 +258,12 @@
       "summary": "高度な知識や技能を持つ外国人の在留資格「高度専門職」について、政府が取得要件を厳格化させる方針を固めたことが関係者への取材で判明した。現在最低年収要件がない学術分野は最大700万円、最低年収要件が3"
     },
     {
-      "category": "社会",
-      "title": "消費減税巡り外食産業支援へ 政府",
-      "link": "https://news.yahoo.co.jp/pickup/6604962?source=rss",
-      "published": "12/03 21:26",
-      "source": "Yahoo!ニュース",
-      "summary": "政府が、飲食料品の消費税減税を巡り、税率が10％に維持されて客足鈍化の懸念を強める外食産業に対し、飲食店の集客の取り組みを支援することが分かった。飲食店が所属する商店街などのイベント開催や割引券発行"
-    },
-    {
       "category": "経済",
-      "title": "赤字のクールジャパン機構 廃止へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
-      "published": "12/03 18:30",
+      "title": "20代 3人に1人「職場で孤独」調査",
+      "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
+      "published": "12/04 12:19",
       "source": "Yahoo!ニュース",
-      "summary": "巨額の赤字を抱える官民ファンド「海外需要開拓支援機構」（クールジャパン機構、CJ機構）について、経済産業省の有識者会議は3日、「速やかに廃止」を求める最終とりまとめを公表した。新規投資もやめるよう求"
+      "summary": "出社回帰が進み、毎日上司や同僚と顔を合わせているのに、ふとした瞬間に言いようのない孤独感を覚える──。"
     },
     {
       "category": "AI・テクノロジー",
@@ -131,43 +275,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "広島が太田光獲得 球団初FA補強",
-      "link": "https://news.yahoo.co.jp/pickup/6604924?source=rss",
-      "published": "12/03 15:18",
+      "title": "PL学園募集中止へ 前田健太心境",
+      "link": "https://news.yahoo.co.jp/pickup/6604961?source=rss",
+      "published": "12/03 21:07",
       "source": "Yahoo!ニュース",
-      "summary": "広島は３日、楽天から国内フリーエージェント（ＦＡ）権を行使した太田光捕手（３０）を獲得したと発表した。９３年オフのＦＡ制度導入以降、１２球団で唯一、ＦＡ獲得がなかったカープが球団史を変えた。"
+      "summary": "楽天・前田健太投手（３８）が３日、広島・会沢翼捕手（３８）とともに大阪市北区の「ミズノオオサカ茶屋町」で行われたトーク交流イベント「オフにしか、聞けない話がある。」に参加し、母校のＰＬ学園高（大阪）"
     },
     {
       "category": "IT",
-      "title": "韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
-      "published": "12/03 13:20",
+      "title": "ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+      "published": "12/04 12:15",
       "source": "ITmedia",
-      "summary": "韓国大学入試の2日前。人工知能（AI）を活用した不正受験の懸念が広がる問題を取材するにあたり、スマートグラス（AI眼鏡）を体験してみようとレンタル業者に連絡を取った。事業主は、自身も受験生という高校3年の男子生徒だったのだ。"
+      "summary": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。"
     },
     {
       "category": "主要",
-      "title": "富岳への不正アクセス 理研が謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
-      "published": "12/03 22:42",
+      "title": "横須賀市長が辞職願「心身限界」",
+      "link": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
+      "published": "12/04 16:56",
       "source": "Yahoo!ニュース",
-      "summary": "理化学研究所は3日、スーパーコンピューター「富岳」が不正アクセスを受けた原因について、「ソフトウェアの脆弱（ぜいじゃく）性の悪用ではなく、複数の個別設定の組み合わせを突かれた」と明らかにした。文部科"
+      "summary": "神奈川県横須賀市の上地克明市長（72）が4日、市役所で記者会見を開き、市議会議長に同日辞職願を提出したことを明らかにした。自らの不適正な政治資金問題に体調不良が重なり、辞職の理由について「心身ともに"
     },
     {
       "category": "社会",
-      "title": "失業後の再就職 早期なら手当増へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
-      "published": "12/03 18:13",
+      "title": "記事で被害者住所を詳細記載 批判",
+      "link": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
+      "published": "12/03 22:26",
       "source": "Yahoo!ニュース",
-      "summary": "厚生労働省は3日、失業し再就職した際の雇用保険の手当を見直し、早期に再就職すれば受給できる総額が増える仕組みにする方針を固めた。現在は再就職を遅らせると総額が増えるケースがあり、次に向けた動きを鈍ら"
+      "summary": "東京・JR馬喰町駅で19歳の女性が突き落とされて死亡した事件をめぐり、毎日新聞が被害者の詳細な住所を報じていたとしてSNS上で批判が相次いでいる。毎日新聞社は2026年12月3日、J-CASTニュー"
     },
     {
       "category": "経済",
-      "title": "丸亀製麺 12/24のディナー休業",
-      "link": "https://news.yahoo.co.jp/pickup/6604938?source=rss",
-      "published": "12/03 17:29",
+      "title": "リニアトンネル掘削完了は25%程度",
+      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
+      "published": "12/03 22:36",
       "source": "Yahoo!ニュース",
-      "summary": "丸亀製麺はクリスマスイブの12月24日に全国の店舗でディナー営業を休業する「丸亀ファミリーナイト」を実施する。15時30分まで営業し、ラストオーダーは15時。ショッピングセンターを中心とした一部のテ"
+      "summary": "東京と名古屋を結ぶリニア中央新幹線の工事をめぐり、JR東海の丹羽俊介社長は3日、本線トンネルの掘削が完了した区間は「25%程度」だと明らかにした。大阪市内での記者会見で説明した。"
     },
     {
       "category": "AI・テクノロジー",
@@ -179,43 +323,27 @@
     },
     {
       "category": "スポーツ",
-      "title": "元巨人ディロン氏 ロッテコーチに",
-      "link": "https://news.yahoo.co.jp/pickup/6604905?source=rss",
-      "published": "12/03 12:47",
+      "title": "体操・塚原光男さん死去 78歳",
+      "link": "https://news.yahoo.co.jp/pickup/6604956?source=rss",
+      "published": "12/03 20:06",
       "source": "Yahoo!ニュース",
-      "summary": "球団発表 ロッテは3日、ジョー・ディロン氏のコーチ就任が決まったことを発表した。役職は後日発表されるが、1軍打撃部門となることも合わせて発表された。"
+      "summary": "体操で五輪金メダル5個を獲得した塚原光男さんが1日に亡くなった。"
     },
     {
       "category": "IT",
-      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "published": "12/03 13:06",
+      "title": "109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止　「VIVANT」公開の週末に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
+      "published": "12/04 11:59",
       "source": "ITmedia",
-      "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。"
+      "summary": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。"
     },
     {
       "category": "主要",
-      "title": "リニアトンネル掘削完了は25%程度",
-      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
-      "published": "12/03 22:36",
+      "title": "マンジャロ求め対馬に 現場は困惑",
+      "link": "https://news.yahoo.co.jp/pickup/6605037?source=rss",
+      "published": "12/04 16:46",
       "source": "Yahoo!ニュース",
-      "summary": "東京と名古屋を結ぶリニア中央新幹線の工事をめぐり、JR東海の丹羽俊介社長は3日、本線トンネルの掘削が完了した区間は「25%程度」だと明らかにした。大阪市内での記者会見で説明した。"
-    },
-    {
-      "category": "社会",
-      "title": "へき地で続く医療撤退 打開の試み",
-      "link": "https://news.yahoo.co.jp/pickup/6604929?source=rss",
-      "published": "12/03 16:44",
-      "source": "Yahoo!ニュース",
-      "summary": "山間部や離島などへき地での医療が困難になりつつある。医療機関の撤退が相次ぎ、地域住民は遠方まで診療を受けに行かねばならないが、高齢で運転免許を返納すると簡単に移動もできない。そんな苦境を打開するため"
-    },
-    {
-      "category": "経済",
-      "title": "シマノ会長 島野容三さんが死去",
-      "link": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
-      "published": "12/03 12:10",
-      "source": "Yahoo!ニュース",
-      "summary": "島野 容三さん（しまの・ようぞう＝シマノ会長兼最高経営責任者＝CEO＝）1日、自宅で死去、78歳。"
+      "summary": "糖尿病の治療薬「マンジャロ」をダイエット目的で入手しようと、韓国から九州最北端の離島・長崎県対馬市を訪れる人が相次いでいます。当初は韓国に近い島の北部に集中していましたが、12月に入り影響は島の南部"
     },
     {
       "category": "AI・テクノロジー",
@@ -226,12 +354,92 @@
       "summary": "京都銀行は2日、ウェブを使った消費者ローンの申し込みを処理しているNTTデータのシステムが不正アクセスを受け、顧客の個人情報が漏えいしたと発表した。対象は利用者の一部約1万人で、先月30日にサービス"
     },
     {
-      "category": "スポーツ",
-      "title": "巨人・浅野翔吾 育成選手で再出発",
-      "link": "https://news.yahoo.co.jp/pickup/6604890?source=rss",
-      "published": "12/03 11:39",
-      "source": "Yahoo!ニュース",
-      "summary": "都内の球団事務所で契約更改交渉 巨人の浅野翔吾外野手が3日、東京都内の球団事務所で契約更改交渉に臨み、育成選手として再契約を結んだ。今季年俸は1700万円だった。背番号は未定。（金額は推定）"
+      "category": "IT",
+      "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+      "published": "12/04 11:38",
+      "source": "ITmedia",
+      "summary": "富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。"
+    },
+    {
+      "category": "IT",
+      "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+      "published": "12/04 10:47",
+      "source": "ITmedia",
+      "summary": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。"
+    },
+    {
+      "category": "IT",
+      "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+      "published": "12/04 10:41",
+      "source": "ITmedia",
+      "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。"
+    },
+    {
+      "category": "IT",
+      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+      "published": "12/04 09:34",
+      "source": "ITmedia",
+      "summary": "Cloudflareは、全製品と社内インフラの耐量子暗号（PQC）への完全移行を従来計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の進展や米政府機関の共同声明を受けた措置だ。2027年初めには耐量子証明書「MTC」の無償発行を開始し、移行に伴うアップグレードも追加料金なしで提供する。"
+    },
+    {
+      "category": "IT",
+      "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
+      "published": "12/04 08:00",
+      "source": "ITmedia",
+      "summary": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は、AIを道具ではなく社員と呼ぶことが、管理職の行動をどう変えるかを検証した研究報告だ。"
+    },
+    {
+      "category": "IT",
+      "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト　主要5モデルのミス再発率は最大3割",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
+      "published": "12/04 08:00",
+      "source": "ITmedia",
+      "summary": "米テキサスA&M大学に所属する研究者らが発表した論文「Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)」は、実際に報告されたAIエージェントのセキュリティ事故をオフライン環境で再現し、報告で原因とされた要因が本当に被害を引き起こすのか、どの防御策が有効かを検証した研究報告だ。"
+    },
+    {
+      "category": "IT",
+      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
+      "published": "12/04 07:48",
+      "source": "ITmedia",
+      "summary": "NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言し、自社製AI半導体を搭載したコンピュータが中国へ密輸されているとの認識を公に認めた。超党派の議員から厳しい追及を受ける一方、トランプ大統領はSNSでフアン氏を「ベーブ・ルース」と称賛し擁護した。"
+    },
+    {
+      "category": "IT",
+      "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
+      "published": "12/03 19:00",
+      "source": "ITmedia",
+      "summary": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。"
+    },
+    {
+      "category": "IT",
+      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "published": "12/03 17:34",
+      "source": "ITmedia",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。"
+    },
+    {
+      "category": "IT",
+      "title": "韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
+      "published": "12/03 13:20",
+      "source": "ITmedia",
+      "summary": "韓国大学入試の2日前。人工知能（AI）を活用した不正受験の懸念が広がる問題を取材するにあたり、スマートグラス（AI眼鏡）を体験してみようとレンタル業者に連絡を取った。事業主は、自身も受験生という高校3年の男子生徒だったのだ。"
+    },
+    {
+      "category": "IT",
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "published": "12/03 13:06",
+      "source": "ITmedia",
+      "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。"
     },
     {
       "category": "IT",
@@ -242,196 +450,12 @@
       "summary": "米Qualcommの日本法人クアルコムジャパンは12月1日、ロボット開発拠点「Qualcomm Japan Robotics Center」の開所イベントを東京都内で開いた。登壇した米本社の幹部は、日本の産業界をフィジカルAIの「最良のパートナー」と位置付けた。"
     },
     {
-      "category": "主要",
-      "title": "M-1 ファイナリストの9組発表",
-      "link": "https://news.yahoo.co.jp/pickup/6604965?source=rss",
-      "published": "12/03 21:58",
-      "source": "Yahoo!ニュース",
-      "summary": "漫才日本一決定戦『M-1グランプリ2026』準決勝が3日、東京・NEW PIER HALLで行われ同日、史上最多となる1万2663組のエントリーの中から決勝進出を果たした9組が発表された。ジョックロ"
-    },
-    {
-      "category": "社会",
-      "title": "南鳥島レアアース開発 政府投資へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604918?source=rss",
-      "published": "12/03 15:00",
-      "source": "Yahoo!ニュース",
-      "summary": "政府が、南鳥島（東京都小笠原村）沖の海底にあるレアアース（希土類）の開発の加速に向け、2027年度からの5年間で3千億円規模を投じる方向で調整していることが3日分かった。レアアースを含む泥の採取に使"
-    },
-    {
-      "category": "経済",
-      "title": "日銀が追加利上げの公算 1.5%に",
-      "link": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
-      "published": "12/03 07:41",
-      "source": "Yahoo!ニュース",
-      "summary": "日銀は今月17、18両日に開く金融政策決定会合で、追加利上げを本格検討する。"
-    },
-    {
-      "category": "スポーツ",
-      "title": "MF鈴木唯人 圧巻カウンター弾",
-      "link": "https://news.yahoo.co.jp/pickup/6604868?source=rss",
-      "published": "12/03 08:43",
-      "source": "Yahoo!ニュース",
-      "summary": "DFBポカール3回戦、カイザースラウテルン対フライブルクの試合が現地時間12月2日に行われ、フライブルクが2-1で勝利した。フライブルクに所属する日本代表MF鈴木唯人は先発出場し、42分に先制ゴール"
-    },
-    {
       "category": "IT",
       "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
       "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
       "published": "12/03 12:00",
       "source": "ITmedia",
       "summary": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮いた時間が結局どうなっているのかを調べた研究報告だ。"
-    },
-    {
-      "category": "主要",
-      "title": "TBS山形純菜アナ 第1子妊娠報告",
-      "link": "https://news.yahoo.co.jp/pickup/6604963?source=rss",
-      "published": "12/03 21:31",
-      "source": "Yahoo!ニュース",
-      "summary": "ＴＢＳ山形純菜アナウンサーが第１子を妊娠したことを３日、インスタグラムで発表した。"
-    },
-    {
-      "category": "社会",
-      "title": "失効免許の流用 10府県警でも確認",
-      "link": "https://news.yahoo.co.jp/pickup/6604883?source=rss",
-      "published": "12/03 10:55",
-      "source": "Yahoo!ニュース",
-      "summary": "神奈川県警の警察署で、運転免許の更新手続きに来た人から回収した失効済み免許証（旧免許証）が警備公安部門の調査対象者の資料として流用されていた問題で、愛知、大阪、福岡など他の10府県警の署でも同様に旧"
-    },
-    {
-      "category": "スポーツ",
-      "title": "MLBがロックアウト突入 対立激化",
-      "link": "https://news.yahoo.co.jp/pickup/6604863?source=rss",
-      "published": "12/03 08:11",
-      "source": "Yahoo!ニュース",
-      "summary": "米大リーグ（MLB）機構は2日、MLB選手会と新労使協定で合意に至らず、ロックアウトに突入した。12月1日午後11時59分（日本時間午後1時59分）に旧労使協定が失効。各球団の年俸総額に上限を設ける"
-    },
-    {
-      "category": "IT",
-      "title": "不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
-      "published": "12/03 11:46",
-      "source": "ITmedia",
-      "summary": "再委託先であるアクルが提供する不正ログイン対策サービス「ASUKA Account Protection」に第三者が不正アクセスしたことが原因という。"
-    },
-    {
-      "category": "主要",
-      "title": "AI玩具 子に贈る前に考えたい点",
-      "link": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
-      "published": "12/03 21:00",
-      "source": "Yahoo!ニュース",
-      "summary": "AIぬいぐるみをクリスマスに贈るなら、楽しく話せるかだけでなく、安心して会話を終えられるかも確かめたいところです。米ニューヨーク州のホークル知事は11月24日、子ども向けAIチャットボット玩具の製造・"
-    },
-    {
-      "category": "スポーツ",
-      "title": "虎・上林が森下の「教育係」なぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6604838?source=rss",
-      "published": "12/02 21:23",
-      "source": "Yahoo!ニュース",
-      "summary": "阪神の藤川球児監督が、新加入の上林誠知外野手（31）に意外な役割を託した。12月1日に大阪市内で行われた入団会見で、FA移籍した上林について「森下の教育係を、お願いします。森下にはまだ教育係が必要です"
-    },
-    {
-      "category": "IT",
-      "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-      "published": "12/03 10:59",
-      "source": "ITmedia",
-      "summary": "OpenAIは、ChatGPTの常駐型AIエージェント「dots」の提供対象を日本を含む世界の「Plus」（月額20ドル）ユーザーへ拡大すると発表した。会話していない間もバックグラウンドで作業を継続し、新たに作業状況を確認できる「Activity」画面や1Password連携を追加。モバイルアプリのUIも刷新した。"
-    },
-    {
-      "category": "IT",
-      "title": "「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
-      "published": "12/03 10:34",
-      "source": "ITmedia",
-      "summary": "アプリから接続するポイント残高照会用の顧客情報管理システムのサーバが不正アクセスを受けた。"
-    },
-    {
-      "category": "IT",
-      "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-      "published": "12/03 09:51",
-      "source": "ITmedia",
-      "summary": "米国家安全保障局（NSA）は、最先端AIによる暗号研究の進展を受け、国家安全保障システムの耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。現在の暗号に直ちに広範な脅威をもたらすものではないと評価しつつ、計画的な移行を促している。"
-    },
-    {
-      "category": "IT",
-      "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
-      "published": "12/03 09:51",
-      "source": "ITmedia",
-      "summary": "オンラインチケット販売は1日夕から停止している。3日上映分のチケットは、劇場窓口と自動券売機で販売する。"
-    },
-    {
-      "category": "IT",
-      "title": "京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
-      "published": "12/03 09:10",
-      "source": "ITmedia",
-      "summary": "26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。"
-    },
-    {
-      "category": "IT",
-      "title": "Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-      "published": "12/03 08:33",
-      "source": "ITmedia",
-      "summary": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と70以上の言語に対応する音声翻訳モデル「Gemini 4 Live Translate」を発表した。応答開始までの時間を0.39秒に短縮し、映像から自発的に話し掛ける機能も追加。GeminiアプリやGoogle翻訳、スマートグラスなどに順次展開する。"
-    },
-    {
-      "category": "IT",
-      "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」　日本のロボットベンチャーがわざわざ独自チップを作った理由",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
-      "published": "12/03 08:30",
-      "source": "ITmedia",
-      "summary": "ドーナッツロボティクスが、ロボットをオフラインで自律稼働させる独自AIチップの試作品を発表した。高速化・省電力化に加え、セキュリティ耐性を高め、米中が先行するフィジカルAI市場での普及を目指す。"
-    },
-    {
-      "category": "IT",
-      "title": "NVIDIAのフアンCEO、GTCにサプライズ登壇　議会聴取の翌日に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003656/",
-      "published": "12/03 06:41",
-      "source": "ITmedia",
-      "summary": "NVIDIAのジェンスン・フアンCEOは、ワシントンD.C.で開催中の「GTC Washington, D.C.」のパネルディスカッションにサプライズ登壇し、数週間の不在を謝罪した。前日の1日には不倫疑惑や対中半導体輸出を巡り米下院の非公開聴取を受けており、3日には米上院銀行委員会の公聴会で証言する予定だ。"
-    },
-    {
-      "category": "IT",
-      "title": "Sakana AIのAIチャットがスマホアプリに　無料で利用可能、有料プランも予定",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
-      "published": "12/03 00:12",
-      "source": "ITmedia",
-      "summary": "Sakana AIは12月2日、公式のAIチャットアプリ「Sakana AIアプリ」をApp StoreとGoogle Playで公開した。Web版の「Sakana Chat」と同じ機能を備え、日本や米国など8カ国・地域で利用できる。ダウンロードと現在の機能は無料で、今後は有料プランも提供する予定。"
-    },
-    {
-      "category": "IT",
-      "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動　第1弾はトレカの価値を調べるツールなど",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003654/",
-      "published": "12/02 23:59",
-      "source": "ITmedia",
-      "summary": "メルカリは12月2日、AIを使って開発した新サービスをいち早く公開する場「mercari0」（メルカリゼロ）を立ち上げたと発表した。第1弾として、トレーディングカードの価値や損益を確認できる「T by mercari0」と、AIが商品を提案する「Q by mercari0」のβ版の提供を始めた"
-    },
-    {
-      "category": "IT",
-      "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
-      "published": "12/02 17:38",
-      "source": "ITmedia",
-      "summary": "捜査機関が裁判所の令状に基づき、電子データの提出を命じる「電磁的記録提供命令」を巡り、最高裁第1小法廷は、提供側にスマートフォンのロック解除のみを求めた運用は「違法」とする決定を出した。"
-    },
-    {
-      "category": "IT",
-      "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
-      "published": "12/02 17:20",
-      "source": "ITmedia",
-      "summary": "秘匿性の高い通信アプリを使ってクレジットカード情報などを公開し売買したとして、京都府警は12月2日、不正アクセス禁止法違反の疑いで高校生の少年（16）＝京都府精華町＝を逮捕した。"
-    },
-    {
-      "category": "IT",
-      "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
-      "published": "12/02 17:00",
-      "source": "ITmedia",
-      "summary": "HENNGEは出社1日あたりの手当を、導入時の5倍となる5000円まで引き上げた。義務化せず手当で出社を促す理由や出社率の変化、新宿への本社移転の狙いを同社に聞いた。"
     }
   ],
   "errors": [
