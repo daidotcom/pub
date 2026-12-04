@@ -1,21 +1,117 @@
 {
-  "updated": "2026-12-04T09:50:08.414879+00:00",
+  "updated": "2026-12-04T19:11:31.570678+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "ロシア核開発拠点で事故 5人死亡",
-      "link": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
-      "published": "12/04 18:39",
+      "title": "国宝 劇場版未公開シーンも放送へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605076?source=rss",
+      "published": "12/04 23:28",
       "source": "Yahoo!ニュース",
-      "summary": "ロシア国営原子力企業ロスアトム傘下の「ロシア核センター・全ロシア実験物理学研究所」は4日、中部ニジニーノブゴロド州の閉鎖都市サロフの施設内で3日に事故が発生したとSNSで発表した。"
+      "summary": "2027年1月2日（土）、3日（日）の2夜連続で日本テレビ系で放送される映画「国宝」が、完全ノーカットに加え、前編・後編の両方に劇場版未公開シーンを追加した「新春プレミアム拡大版」として放送されるこ"
     },
     {
       "category": "社会",
-      "title": "パーティーに高市氏 文科相認める",
-      "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
-      "published": "12/04 14:00",
+      "title": "若宮氏 落選中パーティー巡り釈明",
+      "link": "https://news.yahoo.co.jp/pickup/6605077?source=rss",
+      "published": "12/04 23:35",
       "source": "Yahoo!ニュース",
-      "summary": "関文部科学大臣は、4日、衆議院文部科学委員会の答弁で、2021年12月に開いた政治資金パーティーに、当時自民党政調会長を務めていた、高市総理大臣を講師として招いていたことを認めた。"
+      "summary": "若宮健嗣首相補佐官（国家安全保障担当）の資金管理団体が2025年、東京・永田町の憲政記念館で政治資金パーティーを開催していたことが4日、政治資金収支報告書で分かった。憲政記念館を管理する衆院事務局に"
+    },
+    {
+      "category": "経済",
+      "title": "楽天証券 情報漏れで被害補償検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "published": "12/04 18:52",
+      "source": "Yahoo!ニュース",
+      "summary": "［東京 ４日 ロイター］ - 楽天証券は４日、不正アクセスによる顧客情報の‌漏えいに関して、顧客の預⁠かり資産に被害が発生した場合は、顧客ごとの事情に​応じた被害補償を真摯に検討すると発表した。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "企業などパスキー導入 国内120超",
+      "link": "https://news.yahoo.co.jp/pickup/6605071?source=rss",
+      "published": "12/04 22:44",
+      "source": "Yahoo!ニュース",
+      "summary": "FIDOアライアンスとFIDO Japan WGは4日、国内でパスキーを導入する企業・サービスが前年の2倍以上となる120を超えたと発表した。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "FIFA会長選巡り寄付口座開設 JFA",
+      "link": "https://news.yahoo.co.jp/pickup/6605056?source=rss",
+      "published": "12/04 19:54",
+      "source": "Yahoo!ニュース",
+      "summary": "日本サッカー協会（ＪＦＡ）は４日、田嶋幸三名誉会長の国際サッカー連盟（ＦＩＦＡ）会長選挙に向けた活動を支援するため、専用の寄付口座を開設したと発表した。"
+    },
+    {
+      "category": "IT",
+      "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+      "published": "12/04 20:17",
+      "source": "ITmedia",
+      "summary": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。"
+    },
+    {
+      "category": "主要",
+      "title": "米11月雇用6000人減 予想下回る",
+      "link": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
+      "published": "12/04 23:08",
+      "source": "Yahoo!ニュース",
+      "summary": "米労働省が4日発表した11月の雇用統計（速報値、季節調整済み）によると、景気動向を敏感に示す非農業部門の就業者数は前月比6000人減となり、ロイター通信がまとめた市場予想（9万人増）を大幅に下回った"
+    },
+    {
+      "category": "社会",
+      "title": "6-8日 西日本中心に雨量多い予報",
+      "link": "https://news.yahoo.co.jp/pickup/6605072?source=rss",
+      "published": "12/04 22:52",
+      "source": "Yahoo!ニュース",
+      "summary": "この先は前線が本州付近に停滞し、九州から東北の広い範囲で天気がぐずつくでしょう。雨は強弱を繰り返しながら降ったりやんだりする見込みで、6日(日)から8日(火)頃にかけては、九州から北陸で警報級の大雨"
+    },
+    {
+      "category": "経済",
+      "title": "過熱する「NISAブーム」背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "published": "12/04 18:27",
+      "source": "Yahoo!ニュース",
+      "summary": "NISA口座数は約3048万に達し、今や約4人に1人が保有している計算だ。中でも30代の保有率が高く、生活を切り詰めてまで投資に回す「NISA貧乏」という言葉も話題だ。なぜ若い世代は、これほどまでに"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "LINEヤフーで情報流出 最長7年",
+      "link": "https://news.yahoo.co.jp/pickup/6605057?source=rss",
+      "published": "12/04 21:19",
+      "source": "Yahoo!ニュース",
+      "summary": "LINE（ライン）ヤフーは4日、ヤフーメールやスポーツナビなど九つのアプリで最長7年にわたり利用者のメールアドレスなどが流出していたと発表した。過去の記録を確認できず、件数は不明という。不正アクセス"
+    },
+    {
+      "category": "スポーツ",
+      "title": "ロッテ「K.KOZONO」が2人に",
+      "link": "https://news.yahoo.co.jp/pickup/6605045?source=rss",
+      "published": "12/04 17:48",
+      "source": "Yahoo!ニュース",
+      "summary": "ロッテは２日、今季限りで広島から戦力外通告を受けた小園海斗内野手の獲得を発表した。 １１月１９日にはＤｅＮＡから戦力外通告を受けた小園健太投手を育成枠で獲得しており、２人目の「小園」となった。"
+    },
+    {
+      "category": "IT",
+      "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+      "published": "12/04 18:48",
+      "source": "ITmedia",
+      "summary": "楽天証券は12月4日、顧客情報の漏えいに関する第3報で、預り資産に被害が出た場合に補償を検討するとした。一律の見舞金を支払うかどうかは、現時点で決まっていないという。"
+    },
+    {
+      "category": "主要",
+      "title": "防衛費総額 首相来週にも表明へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605073?source=rss",
+      "published": "12/04 23:07",
+      "source": "Yahoo!ニュース",
+      "summary": "高市早苗首相は、安全保障関連3文書改定に伴う2027年度から5年間の防衛費総額について、来週にも見解を表明する調整に入った。関係者が4日、明らかにした。政府の有識者会議から報告書を受け取った後の11"
+    },
+    {
+      "category": "社会",
+      "title": "国民民主党 浅野哲副代表を処分へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
+      "published": "12/04 17:52",
+      "source": "Yahoo!ニュース",
+      "summary": "国民民主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系の政治団体による衆院議員会館での政治資金パーティー開催を受け、利用を申請した浅野哲副代表を党として処分すると表明した。会館での政治資金パーテ"
     },
     {
       "category": "経済",
@@ -43,27 +139,27 @@
     },
     {
       "category": "IT",
-      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
-      "published": "12/04 18:19",
+      "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+      "published": "12/04 18:41",
       "source": "ITmedia",
-      "summary": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。"
+      "summary": "公式Webサイトへの不正アクセスと個人情報漏えいの可能性を受けた調査・対応のため、7日は一部の上映を除き休館する。"
     },
     {
       "category": "主要",
-      "title": "過熱する「NISAブーム」背景は",
-      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
-      "published": "12/04 18:27",
+      "title": "共同通信記者が市職員に暴力行為",
+      "link": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
+      "published": "12/04 22:36",
       "source": "Yahoo!ニュース",
-      "summary": "NISA口座数は約3048万に達し、今や約4人に1人が保有している計算だ。中でも30代の保有率が高く、生活を切り詰めてまで投資に回す「NISA貧乏」という言葉も話題だ。なぜ若い世代は、これほどまでに"
+      "summary": "共同通信社は4日、大阪支社社会部に所属する男性記者（34）が、取材中に神戸市職員に対して暴力行為に及んだと発表した。男性記者は事実関係を認めており、自宅待機を命じたという。"
     },
     {
       "category": "社会",
-      "title": "中低所得者支援 最大10万円で調整",
-      "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
-      "published": "12/04 12:46",
+      "title": "パーティーに高市氏 文科相認める",
+      "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
+      "published": "12/04 14:00",
       "source": "Yahoo!ニュース",
-      "summary": "食料品の消費税減税に合わせて導入される所得に応じた支援金制度をめぐり、政府は本格的に導入する2029年度以降、1人あたりの支給額を最大10万円程度とする方向で調整に入ったことが分かりました。"
+      "summary": "関文部科学大臣は、4日、衆議院文部科学委員会の答弁で、2021年12月に開いた政治資金パーティーに、当時自民党政調会長を務めていた、高市総理大臣を講師として招いていたことを認めた。"
     },
     {
       "category": "経済",
@@ -91,27 +187,27 @@
     },
     {
       "category": "IT",
-      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
-      "published": "12/04 15:59",
+      "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+      "published": "12/04 18:19",
       "source": "ITmedia",
-      "summary": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないという。"
+      "summary": "楽天証券は12月4日、顧客情報の漏えいの経緯と原因をまとめた第3報を発表した。マスキングしていない本番データを検証用の環境に置くときに、社内規定で求めている例外手続きを取っていなかったという。"
     },
     {
       "category": "主要",
-      "title": "住宅密集地で火災 大阪・藤井寺",
-      "link": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
-      "published": "12/04 18:06",
+      "title": "備蓄米の保管 3年に短縮する方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
+      "published": "12/04 22:29",
       "source": "Yahoo!ニュース",
-      "summary": "4日午後4時過ぎ、大阪府藤井寺市小山新町の住宅密集地で大規模な火災が発生し、消火活動が続いている。上空からは広範囲にわたって炎や煙が上がり、建物が骨組みだけになる様子や崩落する瞬間もとらえられた。消"
+      "summary": "農林水産省は、去年大量放出した備蓄米の運用方針を公表しました。保管期間を3年に短縮し、年間買い入れ量を27万トンに拡大します。"
     },
     {
       "category": "社会",
-      "title": "夫に期待せず済む 前向きな別居婚",
-      "link": "https://news.yahoo.co.jp/pickup/6605017?source=rss",
-      "published": "12/04 12:14",
+      "title": "中低所得者支援 最大10万円で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+      "published": "12/04 12:46",
       "source": "Yahoo!ニュース",
-      "summary": "「別居」と聞けば、離婚の前段階と思うかもしれない。だが近年、夫婦関係を良好に保つため、あえて別々に暮らす選択が広がっている。キャリアや自分の時間、互いの心の平穏を大切にし、「新婚別居」や「週末婚」を"
+      "summary": "食料品の消費税減税に合わせて導入される所得に応じた支援金制度をめぐり、政府は本格的に導入する2029年度以降、1人あたりの支給額を最大10万円程度とする方向で調整に入ったことが分かりました。"
     },
     {
       "category": "経済",
@@ -139,27 +235,27 @@
     },
     {
       "category": "IT",
-      "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
-      "published": "12/04 14:51",
+      "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "published": "12/04 15:59",
       "source": "ITmedia",
-      "summary": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
+      "summary": "NTTデータは12月4日、京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、京都銀行を含む8つの金融機関でサービスが止まっているとITmedia NEWSの取材に回答した。10月と11月に起きた別の不正アクセスとの関連はないという。"
     },
     {
       "category": "主要",
-      "title": "都ギフト8422万円分 不正利用被害",
-      "link": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
-      "published": "12/04 17:54",
+      "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
+      "link": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
+      "published": "12/04 22:05",
       "source": "Yahoo!ニュース",
-      "summary": "東京都は4日、子育て世帯向けにメール送信したデジタルギフト「QUOカードPay」のポイントについて、約1万1千人の計8734万円分が申請者以外に不正取得されていたと発表した。このうち8422万円分が"
+      "summary": "妻の遺体を遺棄したとして、三重県いなべ市の無職の夫が逮捕された事件で、妻が行方不明になったとみられる日の朝、夫が勤務先に30分遅刻して出勤していたことがわかりました。"
     },
     {
       "category": "社会",
-      "title": "日米財務相 円安に「高い警戒感」",
-      "link": "https://news.yahoo.co.jp/pickup/6604999?source=rss",
-      "published": "12/04 10:18",
+      "title": "夫に期待せず済む 前向きな別居婚",
+      "link": "https://news.yahoo.co.jp/pickup/6605017?source=rss",
+      "published": "12/04 12:14",
       "source": "Yahoo!ニュース",
-      "summary": "片山さつき財務相とベセント米財務長官は3日夜、オンラインで会談した。"
+      "summary": "「別居」と聞けば、離婚の前段階と思うかもしれない。だが近年、夫婦関係を良好に保つため、あえて別々に暮らす選択が広がっている。キャリアや自分の時間、互いの心の平穏を大切にし、「新婚別居」や「週末婚」を"
     },
     {
       "category": "経済",
@@ -187,35 +283,35 @@
     },
     {
       "category": "IT",
-      "title": "AWSとOpenAIが協力してFDEを展開へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-      "published": "12/04 14:08",
+      "title": "暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
+      "published": "12/04 14:51",
       "source": "ITmedia",
-      "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。"
+      "summary": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
     },
     {
       "category": "主要",
-      "title": "国民民主党 浅野哲副代表を処分へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
-      "published": "12/04 17:52",
+      "title": "ウイカ 妊娠したのは双子と明かす",
+      "link": "https://news.yahoo.co.jp/pickup/6605067?source=rss",
+      "published": "12/04 22:05",
       "source": "Yahoo!ニュース",
-      "summary": "国民民主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系の政治団体による衆院議員会館での政治資金パーティー開催を受け、利用を申請した浅野哲副代表を党として処分すると表明した。会館での政治資金パーテ"
+      "summary": "俳優のファーストサマーウイカ（36）が4日、TBSラジオ「ファーストサマーウイカのとん・じん・ち！」(金曜後8・00)に出演し、妊娠を公表。その後、Xで双子を妊娠していることを明かした。"
     },
     {
       "category": "社会",
-      "title": "破綻恐れ 私大へ募集停止勧告可に",
-      "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
-      "published": "12/04 08:44",
+      "title": "日米財務相 円安に「高い警戒感」",
+      "link": "https://news.yahoo.co.jp/pickup/6604999?source=rss",
+      "published": "12/04 10:18",
       "source": "Yahoo!ニュース",
-      "summary": "文部科学省は、経営破綻の恐れがある私立大学を運営する学校法人に学生募集停止を勧告し、従わない場合は法人名を公表する制度を２０２８年度にも導入する方針を固めた。少子化で私大の半数近くが定員割れとなる中"
+      "summary": "片山さつき財務相とベセント米財務長官は3日夜、オンラインで会談した。"
     },
     {
       "category": "経済",
-      "title": "丸亀製麺12/24ディナー休業 狙い",
-      "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
-      "published": "12/04 13:25",
+      "title": "20代 3人に1人「職場で孤独」調査",
+      "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
+      "published": "12/04 12:19",
       "source": "Yahoo!ニュース",
-      "summary": "丸亀製麺が今年も12月24日のクリスマスイブに、一部のテナント店舗を除き、ディナー営業を休業する。従業員が家族や大切な人と過ごす時間をつくる「丸亀ファミリーナイト」という取り組みで、昨年に続いて2回目"
+      "summary": "出社回帰が進み、毎日上司や同僚と顔を合わせているのに、ふとした瞬間に言いようのない孤独感を覚える──。"
     },
     {
       "category": "AI・テクノロジー",
@@ -235,35 +331,19 @@
     },
     {
       "category": "IT",
-      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
-      "published": "12/04 14:03",
+      "title": "AWSとOpenAIが協力してFDEを展開へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "published": "12/04 14:08",
       "source": "ITmedia",
-      "summary": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。"
+      "summary": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。"
     },
     {
       "category": "主要",
-      "title": "ロッテ「K.KOZONO」が2人に",
-      "link": "https://news.yahoo.co.jp/pickup/6605045?source=rss",
-      "published": "12/04 17:48",
+      "title": "タイで娘殺され19年 時効撤廃訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6605050?source=rss",
+      "published": "12/04 18:29",
       "source": "Yahoo!ニュース",
-      "summary": "ロッテは２日、今季限りで広島から戦力外通告を受けた小園海斗内野手の獲得を発表した。 １１月１９日にはＤｅＮＡから戦力外通告を受けた小園健太投手を育成枠で獲得しており、２人目の「小園」となった。"
-    },
-    {
-      "category": "社会",
-      "title": "在留資格「高度専門職」厳格化へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
-      "published": "12/03 22:45",
-      "source": "Yahoo!ニュース",
-      "summary": "高度な知識や技能を持つ外国人の在留資格「高度専門職」について、政府が取得要件を厳格化させる方針を固めたことが関係者への取材で判明した。現在最低年収要件がない学術分野は最大700万円、最低年収要件が3"
-    },
-    {
-      "category": "経済",
-      "title": "20代 3人に1人「職場で孤独」調査",
-      "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
-      "published": "12/04 12:19",
-      "source": "Yahoo!ニュース",
-      "summary": "出社回帰が進み、毎日上司や同僚と顔を合わせているのに、ふとした瞬間に言いようのない孤独感を覚える──。"
+      "summary": "タイ北部スコータイで2007年11月、大阪市出身の川下智子さん（当時27歳）が殺害された事件で、智子さんの遺族は4日、首都バンコクでルタポン法相と面会し、事件の早期解決と公訴時効の撤廃を求めた。時効"
     },
     {
       "category": "AI・テクノロジー",
@@ -283,51 +363,19 @@
     },
     {
       "category": "IT",
+      "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+      "published": "12/04 14:03",
+      "source": "ITmedia",
+      "summary": "スマートフォンのマイナンバーカードを使って本人確認できる仕組み「Digital Credentials API」（DC API）を、フリマアプリ「メルカリ」のWeb版に導入した。"
+    },
+    {
+      "category": "IT",
       "title": "ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
       "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
       "published": "12/04 12:15",
       "source": "ITmedia",
       "summary": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。"
-    },
-    {
-      "category": "主要",
-      "title": "横須賀市長が辞職願「心身限界」",
-      "link": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
-      "published": "12/04 16:56",
-      "source": "Yahoo!ニュース",
-      "summary": "神奈川県横須賀市の上地克明市長（72）が4日、市役所で記者会見を開き、市議会議長に同日辞職願を提出したことを明らかにした。自らの不適正な政治資金問題に体調不良が重なり、辞職の理由について「心身ともに"
-    },
-    {
-      "category": "社会",
-      "title": "記事で被害者住所を詳細記載 批判",
-      "link": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
-      "published": "12/03 22:26",
-      "source": "Yahoo!ニュース",
-      "summary": "東京・JR馬喰町駅で19歳の女性が突き落とされて死亡した事件をめぐり、毎日新聞が被害者の詳細な住所を報じていたとしてSNS上で批判が相次いでいる。毎日新聞社は2026年12月3日、J-CASTニュー"
-    },
-    {
-      "category": "経済",
-      "title": "リニアトンネル掘削完了は25%程度",
-      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
-      "published": "12/03 22:36",
-      "source": "Yahoo!ニュース",
-      "summary": "東京と名古屋を結ぶリニア中央新幹線の工事をめぐり、JR東海の丹羽俊介社長は3日、本線トンネルの掘削が完了した区間は「25%程度」だと明らかにした。大阪市内での記者会見で説明した。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "米グーグルがDC新設 2.7兆円投資",
-      "link": "https://news.yahoo.co.jp/pickup/6604886?source=rss",
-      "published": "12/03 11:18",
-      "source": "Yahoo!ニュース",
-      "summary": "【ラスベガス共同】米IT大手グーグルは2日、南部ジョージア州に170億ドル（約2兆7千億円）を投じ、データセンター（DC）を新設すると発表した。人工知能（AI）の普及でデータセンター建設が相次ぎ、電"
-    },
-    {
-      "category": "スポーツ",
-      "title": "体操・塚原光男さん死去 78歳",
-      "link": "https://news.yahoo.co.jp/pickup/6604956?source=rss",
-      "published": "12/03 20:06",
-      "source": "Yahoo!ニュース",
-      "summary": "体操で五輪金メダル5個を獲得した塚原光男さんが1日に亡くなった。"
     },
     {
       "category": "IT",
@@ -336,22 +384,6 @@
       "published": "12/04 11:59",
       "source": "ITmedia",
       "summary": "12月4日?6日上映分の新規チケット販売を停止。4日は「VIVANT」の公開日だが、109シネマズでのこの週末の当日券購入の可能性は封じられた。"
-    },
-    {
-      "category": "主要",
-      "title": "マンジャロ求め対馬に 現場は困惑",
-      "link": "https://news.yahoo.co.jp/pickup/6605037?source=rss",
-      "published": "12/04 16:46",
-      "source": "Yahoo!ニュース",
-      "summary": "糖尿病の治療薬「マンジャロ」をダイエット目的で入手しようと、韓国から九州最北端の離島・長崎県対馬市を訪れる人が相次いでいます。当初は韓国に近い島の北部に集中していましたが、12月に入り影響は島の南部"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "京都銀行 1万人超個人情報漏えい",
-      "link": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
-      "published": "12/02 19:13",
-      "source": "Yahoo!ニュース",
-      "summary": "京都銀行は2日、ウェブを使った消費者ローンの申し込みを処理しているNTTデータのシステムが不正アクセスを受け、顧客の個人情報が漏えいしたと発表した。対象は利用者の一部約1万人で、先月30日にサービス"
     },
     {
       "category": "IT",
@@ -432,30 +464,6 @@
       "published": "12/03 13:20",
       "source": "ITmedia",
       "summary": "韓国大学入試の2日前。人工知能（AI）を活用した不正受験の懸念が広がる問題を取材するにあたり、スマートグラス（AI眼鏡）を体験してみようとレンタル業者に連絡を取った。事業主は、自身も受験生という高校3年の男子生徒だったのだ。"
-    },
-    {
-      "category": "IT",
-      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "published": "12/03 13:06",
-      "source": "ITmedia",
-      "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。"
-    },
-    {
-      "category": "IT",
-      "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-      "published": "12/03 12:35",
-      "source": "ITmedia",
-      "summary": "米Qualcommの日本法人クアルコムジャパンは12月1日、ロボット開発拠点「Qualcomm Japan Robotics Center」の開所イベントを東京都内で開いた。登壇した米本社の幹部は、日本の産業界をフィジカルAIの「最良のパートナー」と位置付けた。"
-    },
-    {
-      "category": "IT",
-      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-      "published": "12/03 12:00",
-      "source": "ITmedia",
-      "summary": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮いた時間が結局どうなっているのかを調べた研究報告だ。"
     }
   ],
   "errors": [
