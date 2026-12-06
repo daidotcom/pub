@@ -1,13 +1,61 @@
 {
-  "updated": "2026-12-05T19:20:41.733304+00:00",
+  "updated": "2026-12-06T01:16:30.411735+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "15歳の渡辺大睦 スノボW杯初優勝",
-      "link": "https://news.yahoo.co.jp/pickup/6605189?source=rss",
-      "published": "12/05 23:54",
+      "title": "福岡県などに線状降水帯直前予測",
+      "link": "https://news.yahoo.co.jp/pickup/6605211?source=rss",
+      "published": "12/06 10:01",
       "source": "Yahoo!ニュース",
-      "summary": "スノーボードのワールドカップ（W杯）は5日、北京でビッグエア第2戦の決勝が行われ、男子は15歳の渡辺大睦（キャラファクトリー）が合計183.75点でW杯初優勝を果たした。荻原大翔（TOKIOインカラ"
+      "summary": "6日午前、福岡管区気象台は福岡県気象解説情報（大雨・落雷・突風）を発表しました。福岡地方、筑豊地方、筑後地方では、6日夕方にかけて土砂災害に厳重に警戒してください。また、北九州地方、筑豊地方、筑後地"
+    },
+    {
+      "category": "社会",
+      "title": "九州-北陸 12月として異例の大雨",
+      "link": "https://news.yahoo.co.jp/pickup/6605194?source=rss",
+      "published": "12/06 07:45",
+      "source": "Yahoo!ニュース",
+      "summary": "6日(日)は活動が活発な前線や低気圧の影響で、九州や中国地方で12月としては記録的な大雨となっています。前線は西日本から東日本をゆっくり南下した後、8日(火)にかけて太平洋側の沿岸付近にほとんど停滞"
+    },
+    {
+      "category": "経済",
+      "title": "条例違反の不動産広告 悩む自治体",
+      "link": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
+      "published": "12/06 08:19",
+      "source": "Yahoo!ニュース",
+      "summary": "「完全未公開物件」「3LDK 6,980万円」。街を歩いていると、電柱や三角コーンに貼られたこうした不動産広告を目にすることがあります。一見すると何の変哲もない物件情報に見えますが、そのほとんどが条"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AI大手2社 ネットの脆弱性に声明",
+      "link": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
+      "published": "12/06 10:03",
+      "source": "Yahoo!ニュース",
+      "summary": "【ニューヨーク共同】米人工知能（AI）開発企業のアンソロピックとオープンAIは5日、インターネットの安全性に関わる暗号技術に脆弱性をそれぞれ発見したとの共同声明を発表した。両社はすぐに脅威にならない"
+    },
+    {
+      "category": "スポーツ",
+      "title": "走り込み増 工藤氏指揮の注目点は",
+      "link": "https://news.yahoo.co.jp/pickup/6605206?source=rss",
+      "published": "12/06 09:25",
+      "source": "Yahoo!ニュース",
+      "summary": "元MVP捕手の中尾孝義氏…走り込みは課題対策でもある「打者に軸ができる」 プロ野球の中日に工藤公康監督が誕生した。63歳の新監督は、高校こそ地元・名古屋電気（現・愛工大名電）出身ながら現役、指導者時"
+    },
+    {
+      "category": "IT",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "12/06 07:42",
+      "source": "ITmedia",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。"
+    },
+    {
+      "category": "主要",
+      "title": "元広陵中井氏 一時家から出られず",
+      "link": "https://news.yahoo.co.jp/pickup/6605209?source=rss",
+      "published": "12/06 09:38",
+      "source": "Yahoo!ニュース",
+      "summary": "＜インタビュー 1＞ 元広陵（広島）監督の中井哲之氏（64）が5日までに単独インタビューに応じ、株式会社KIKUZAKI電気の野球事業部特別顧問就任への思いを語った。"
     },
     {
       "category": "社会",
@@ -19,11 +67,11 @@
     },
     {
       "category": "経済",
-      "title": "ジャパネット 正社員月給15%上げ",
-      "link": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
-      "published": "12/05 20:17",
+      "title": "大型クロマグロ漁獲枠 25%増決定",
+      "link": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
+      "published": "12/05 21:39",
       "source": "Yahoo!ニュース",
-      "summary": "通販大手ジャパネットホールディングス（ＨＤ、長崎県佐世保市）は４日、全グループ会社の正社員の月給を来年１月から平均１５％引き上げると発表した。新卒の初任給（総合職・地域限定なし）は４万６５００円引き"
+      "summary": "太平洋クロマグロの資源管理について話し合う「中西部太平洋まぐろ類委員会（WCPFC）」の年次会合が5日、閉幕した。"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,11 +83,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "JFA SCOグループとの契約を終了",
-      "link": "https://news.yahoo.co.jp/pickup/6605187?source=rss",
-      "published": "12/05 23:26",
+      "title": "上田綺世 PKで公式戦3戦連続得点",
+      "link": "https://news.yahoo.co.jp/pickup/6605200?source=rss",
+      "published": "12/06 08:17",
       "source": "Yahoo!ニュース",
-      "summary": "JFAが公式発表 日本サッカー協会（JFA）は12月5日、株式会社SCOグループとのパートナー契約を終了すると発表した。"
+      "summary": "リーグ・アン第13節が現地時間で5日に行われ、リールとオセールが対戦した。"
     },
     {
       "category": "IT",
@@ -51,27 +99,27 @@
     },
     {
       "category": "主要",
-      "title": "ウ侵攻で露兵60万人超死亡 英推計",
-      "link": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-      "published": "12/05 23:09",
+      "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+      "published": "12/06 09:23",
       "source": "Yahoo!ニュース",
-      "summary": "【ロンドン共同】英国外での情報活動を担う英秘密情報局（MI6）のメトレウェリ長官は5日、ウクライナへの侵攻開始以降に160万人以上のロシア兵が死傷し、うち60万人以上が死亡したとの推計を明らかにした"
+      "summary": "「水産練り製品（かまぼこ）製造」の倒産・休廃業解散動向 正月のおせち料理に欠かせない「かまぼこ」業界の苦境が続いている。かまぼこを中心にちくわ、はんぺん、さつま揚げなど水産練り製品メーカー（かまぼこ"
     },
     {
       "category": "社会",
-      "title": "うつろ舟伝説 新史料発見が相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6605158?source=rss",
-      "published": "12/05 19:38",
+      "title": "裏金議員 パーティー再開が相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
+      "published": "12/05 21:40",
       "source": "Yahoo!ニュース",
-      "summary": "難破船か、はたまたＵＦＯ（未確認飛行物体）か――。江戸時代後期、常陸国（現在の茨城県）の海岸に円盤形の「うつろ舟」が漂着したと伝える古文書が国内各地に残る。昨年以降、新史料が相次いで見つかり、謎多き"
+      "summary": "自民党派閥裏金事件に関与した現職国会議員63人のうち38人の関係政治団体が2025年、政治資金パーティーを計132回開催したことが5日、政治資金収支報告書で分かった。東京地検特捜部の捜査が終結した2"
     },
     {
       "category": "経済",
-      "title": "タフグミに強固な支持 好調の要因",
-      "link": "https://news.yahoo.co.jp/pickup/6605162?source=rss",
-      "published": "12/05 19:47",
+      "title": "ジャパネット 正社員月給15%上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+      "published": "12/05 20:17",
       "source": "Yahoo!ニュース",
-      "summary": "カバヤ食品のグミブランド「タフグミ」は前期（3月期）、売上高が前年比約20％増となり、ブランドとして初めて100億円の大台を突破した。インテージSRI＋によると同期間、3年連続でグミ市場単品売上金額"
+      "summary": "通販大手ジャパネットホールディングス（ＨＤ、長崎県佐世保市）は４日、全グループ会社の正社員の月給を来年１月から平均１５％引き上げると発表した。新卒の初任給（総合職・地域限定なし）は４万６５００円引き"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,11 +131,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "なでしこJ ブラジルとの激闘制す",
-      "link": "https://news.yahoo.co.jp/pickup/6605163?source=rss",
-      "published": "12/05 20:05",
+      "title": "MLB75発のモレル移籍先 オリ浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6605192?source=rss",
+      "published": "12/06 07:30",
       "source": "Yahoo!ニュース",
-      "summary": "[12.5 国際親善試合 日本 4-3 ブラジル JFEス] 日本女子代表(なでしこジャパン)は5日、岡山県のJFE晴れの国スタジアムで行われた国際親善試合でブラジル女子代表と対戦し、4-3で勝利。"
+      "summary": "オリックスが新外国人として、前メッツのクリストファー・モレル内野手（２７）＝１８３センチ、９１キロ、右投右打＝の獲得に動いていることが５日、分かった。ＮＰＢの他球団も興味を示していた長距離砲について"
     },
     {
       "category": "IT",
@@ -99,19 +147,19 @@
     },
     {
       "category": "主要",
-      "title": "ファンモンの公演にDJケミカル氏",
-      "link": "https://news.yahoo.co.jp/pickup/6605183?source=rss",
-      "published": "12/05 23:00",
+      "title": "建設や医療にAI重点導入 政府案",
+      "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
+      "published": "12/06 09:17",
       "source": "Yahoo!ニュース",
-      "summary": "FUNKY MONKEY BΛBY’Sが5日、江東区のトヨタアリーナ東京でデビュー20周年イヤーを締めくくる公演を開いた。アンコールで、2013年の解散時に音楽活動を引退し、実家の寺の住職となったD"
+      "summary": "政府が、ＡＩ（人工知能）の活用に向けて策定する行動計画「ＡＸ（ＡＩトランスフォーメーション）社会実装加速化プラン」の概要案が判明した。建設や医療・介護、物流など社会の基盤となる分野で重点的に導入を進"
     },
     {
       "category": "社会",
-      "title": "首相 公務含め普段はメイク自費",
-      "link": "https://news.yahoo.co.jp/pickup/6605155?source=rss",
-      "published": "12/05 18:57",
+      "title": "うつろ舟伝説 新史料発見が相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6605158?source=rss",
+      "published": "12/05 19:38",
       "source": "Yahoo!ニュース",
-      "summary": "高市総理大臣は自身の資金管理団体から100万円を超えるメイク費用などを支出していたことについて去年の自民党総裁選挙にかかった費用を明確にするためだったと釈明しました。"
+      "summary": "難破船か、はたまたＵＦＯ（未確認飛行物体）か――。江戸時代後期、常陸国（現在の茨城県）の海岸に円盤形の「うつろ舟」が漂着したと伝える古文書が国内各地に残る。昨年以降、新史料が相次いで見つかり、謎多き"
     },
     {
       "category": "経済",
@@ -131,11 +179,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "卓球混合団体W杯 日本初Vに王手",
-      "link": "https://news.yahoo.co.jp/pickup/6605140?source=rss",
-      "published": "12/05 17:19",
+      "title": "JFA SCOグループとの契約を終了",
+      "link": "https://news.yahoo.co.jp/pickup/6605187?source=rss",
+      "published": "12/05 23:26",
       "source": "Yahoo!ニュース",
-      "summary": "■卓球 ITTF混合団体ワールドカップ2026 準決勝 日本－韓国（日本時間5日、中国・成都）前回準優勝の日本は準決勝で韓国に8－6で勝利し、2大会連続の決勝進出を決めた。翌6日の決勝で初優勝を目指"
+      "summary": "JFAが公式発表 日本サッカー協会（JFA）は12月5日、株式会社SCOグループとのパートナー契約を終了すると発表した。"
     },
     {
       "category": "IT",
@@ -147,19 +195,19 @@
     },
     {
       "category": "主要",
-      "title": "ドクさん 胎児性水俣病患者と対談",
-      "link": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
-      "published": "12/05 22:43",
+      "title": "AKB再人気けん引 伊藤百花の1年",
+      "link": "https://news.yahoo.co.jp/pickup/6605207?source=rss",
+      "published": "12/06 09:15",
       "source": "Yahoo!ニュース",
-      "summary": "ベトナム戦争で米軍が使った枯れ葉剤の影響とされる結合双生児「ベトちゃん・ドクちゃん」の弟グエン・ドクさん（４５）と、公害の原点とされる水俣病の胎児性患者の坂本しのぶさん（７０）が５日、熊本県水俣市で"
+      "summary": "ＡＫＢ４８の伊藤百花が、６日に２３歳の誕生日を迎えた。飛躍の１年を振り返るとともに、２０２７年に向けての意気込みを語った。"
     },
     {
       "category": "社会",
-      "title": "子育てしやすい支援 何が必要?",
-      "link": "https://news.yahoo.co.jp/pickup/6605120?source=rss",
-      "published": "12/05 14:02",
+      "title": "首相 公務含め普段はメイク自費",
+      "link": "https://news.yahoo.co.jp/pickup/6605155?source=rss",
+      "published": "12/05 18:57",
       "source": "Yahoo!ニュース",
-      "summary": "【あなたの考えや体験を、コメント欄にお書きください】どんな支援があれば、子育てしやすくなると思いますか？自民党は少子化対策として、現行の児童手当なども含め、第3子以降の子どもへの給付を1000万円規"
+      "summary": "高市総理大臣は自身の資金管理団体から100万円を超えるメイク費用などを支出していたことについて去年の自民党総裁選挙にかかった費用を明確にするためだったと釈明しました。"
     },
     {
       "category": "経済",
@@ -179,11 +227,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "闘病中のウインバリアシオン急死",
-      "link": "https://news.yahoo.co.jp/pickup/6605143?source=rss",
-      "published": "12/05 17:19",
+      "title": "なでしこJ ブラジルとの激闘制す",
+      "link": "https://news.yahoo.co.jp/pickup/6605163?source=rss",
+      "published": "12/05 20:05",
       "source": "Yahoo!ニュース",
-      "summary": "２０１１年のダービー、菊花賞でオルフェーヴルの２着に入るなど、長く活躍し人気を集めたウインバリアシオン（牡１８歳）が１２月５日に急死したことが分かった。同馬をけい養していた青森県・スプリングファーム"
+      "summary": "[12.5 国際親善試合 日本 4-3 ブラジル JFEス] 日本女子代表(なでしこジャパン)は5日、岡山県のJFE晴れの国スタジアムで行われた国際親善試合でブラジル女子代表と対戦し、4-3で勝利。"
     },
     {
       "category": "IT",
@@ -195,35 +243,35 @@
     },
     {
       "category": "主要",
-      "title": "へたれガンダム度々受難 守る人々",
-      "link": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
-      "published": "12/05 22:37",
+      "title": "前橋のクマ 排水路出て人襲ったか",
+      "link": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
+      "published": "12/06 08:52",
       "source": "Yahoo!ニュース",
-      "summary": "福島市郊外の田園風景の中に、ぽつんと大きなガンダムが現れる。東京・お台場にあった巨大なガンダムとは雰囲気がちょっと違う。高さは約２メートル、下半身に目を向けると少しがに股だ。なぜこんな場所に、へたれ"
+      "summary": "けさ、群馬県前橋市の住宅街で、住民2人がクマに襲われ、けがをしました。現場付近の排水路に設置したわなの木の板が突き破られていて、前橋市は、クマが外に逃げ出して住民を襲ったとみています。"
     },
     {
       "category": "社会",
-      "title": "美容医療巡り財務省提言 医師疑問",
-      "link": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
-      "published": "12/05 13:30",
+      "title": "子育てしやすい支援 何が必要?",
+      "link": "https://news.yahoo.co.jp/pickup/6605120?source=rss",
+      "published": "12/05 14:02",
       "source": "Yahoo!ニュース",
-      "summary": "医学部を卒業した若手医師が2年間の初期研修を終えた後、内科や外科などの分野には進まず、直接、美容医療の道に進む。この選択は「直美（ちょくび）」と呼ばれ、ここ10年でその数は10倍以上に増加したといい"
+      "summary": "【あなたの考えや体験を、コメント欄にお書きください】どんな支援があれば、子育てしやすくなると思いますか？自民党は少子化対策として、現行の児童手当なども含め、第3子以降の子どもへの給付を1000万円規"
     },
     {
       "category": "経済",
-      "title": "料理人に下積み必要?職人ら見解",
-      "link": "https://news.yahoo.co.jp/pickup/6605132?source=rss",
-      "published": "12/05 16:05",
+      "title": "ビットコイン 約3年ぶり安値",
+      "link": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
+      "published": "12/05 14:15",
       "source": "Yahoo!ニュース",
-      "summary": "8月、東京・麻布十番の夏祭りで大規模な食中毒が発生した。提供されたラーメンを食べた後に吐き気や発熱などの体調不良を訴える人が続出し、78人の患者が認定。店は閉店に追い込まれる事態となった。この件をめ"
+      "summary": "【ニューヨーク時事】代表的な暗号資産（仮想通貨）のビットコイン（BTC）相場は4日の取引で急落し、節目の1BTC＝5万ドル（約800万円）を割り込み、一時4万1000ドル台まで下落した。"
     },
     {
       "category": "スポーツ",
-      "title": "田中希実が1万m初V 北京世陸内定",
-      "link": "https://news.yahoo.co.jp/pickup/6605134?source=rss",
-      "published": "12/05 16:30",
+      "title": "阿部詩ぼう然 まさかの反則負け",
+      "link": "https://news.yahoo.co.jp/pickup/6605159?source=rss",
+      "published": "12/05 19:18",
       "source": "Yahoo!ニュース",
-      "summary": "◇陸上 日本選手権1万メートル（2026年12月5日 東京・世田谷区立総合運動場陸上競技場） 女子は田中希実（豊田自動織機）が日本歴代2位となる30分38秒82で初優勝を飾った。来年9月に行われる世"
+      "summary": "＜柔道：グランドスラム（GS）東京＞◇5日◇東京体育館◇女子52キロ級決勝 阿部詩（26＝パーク24）が24年パリ五輪（オリンピック）2回戦で敗れたディヨラ・ケルディヨロワ（ウズベキスタン）と約2年"
     },
     {
       "category": "IT",
@@ -235,27 +283,27 @@
     },
     {
       "category": "主要",
-      "title": "裏金議員 パーティー再開が相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
-      "published": "12/05 21:40",
+      "title": "元少佐の銃殺刑を執行 アメリカ軍",
+      "link": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
+      "published": "12/06 08:03",
       "source": "Yahoo!ニュース",
-      "summary": "自民党派閥裏金事件に関与した現職国会議員63人のうち38人の関係政治団体が2025年、政治資金パーティーを計132回開催したことが5日、政治資金収支報告書で分かった。東京地検特捜部の捜査が終結した2"
+      "summary": "【ワシントン共同】米陸軍は5日、南部テキサス州のフォートフッド陸軍基地で、殺人罪などで死刑判決を受けたニダル・マリク・ハサン元少佐（56）の銃殺刑を執行した。米軍による死刑執行は1961年以来で、所"
     },
     {
       "category": "社会",
-      "title": "出産基本単価 50万円台半ばで検討",
-      "link": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
-      "published": "12/05 08:42",
+      "title": "美容医療巡り財務省提言 医師疑問",
+      "link": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
+      "published": "12/05 13:30",
       "source": "Yahoo!ニュース",
-      "summary": "出産する人の経済的な負担を軽くする新制度で、医療機関に支払われる分娩（ぶんべん）1件当たりの基本単価について、厚生労働省が50万円台半ばとする案を検討していることがわかった。医療現場が求める水準を下"
+      "summary": "医学部を卒業した若手医師が2年間の初期研修を終えた後、内科や外科などの分野には進まず、直接、美容医療の道に進む。この選択は「直美（ちょくび）」と呼ばれ、ここ10年でその数は10倍以上に増加したといい"
     },
     {
       "category": "経済",
-      "title": "ビットコイン 約3年ぶり安値",
-      "link": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
-      "published": "12/05 14:15",
+      "title": "ホンダ社長に49歳の四竈氏昇格へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
+      "published": "12/05 12:07",
       "source": "Yahoo!ニュース",
-      "summary": "【ニューヨーク時事】代表的な暗号資産（仮想通貨）のビットコイン（BTC）相場は4日の取引で急落し、節目の1BTC＝5万ドル（約800万円）を割り込み、一時4万1000ドル台まで下落した。"
+      "summary": "ホンダが四竈真人取締役（49）を社長に昇格させる人事を固めたことが5日、分かった。三部敏宏社長（65）は会長に就く方向で調整している。中国など新興メーカーの台頭や次世代車開発が新たな競争軸となるなど"
     },
     {
       "category": "スポーツ",
@@ -275,27 +323,19 @@
     },
     {
       "category": "主要",
-      "title": "大型クロマグロ漁獲枠 25%増決定",
-      "link": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
-      "published": "12/05 21:39",
+      "title": "気球から落下し死亡 スタッフか",
+      "link": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
+      "published": "12/06 07:43",
       "source": "Yahoo!ニュース",
-      "summary": "太平洋クロマグロの資源管理について話し合う「中西部太平洋まぐろ類委員会（WCPFC）」の年次会合が5日、閉幕した。"
+      "summary": "神奈川県清川村で開催中のイルミネーションのイベントで、気球から男性1人が落下し、死亡しました。"
     },
     {
       "category": "社会",
-      "title": "高市氏への個人献金 3年で3.5倍に",
-      "link": "https://news.yahoo.co.jp/pickup/6605091?source=rss",
-      "published": "12/05 08:32",
+      "title": "出産基本単価 50万円台半ばで検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
+      "published": "12/05 08:42",
       "source": "Yahoo!ニュース",
-      "summary": "高市早苗首相の政治資金は収入面で個人献金の比重が高いのが特徴だ。"
-    },
-    {
-      "category": "経済",
-      "title": "ホンダ社長に49歳の四竈氏昇格へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
-      "published": "12/05 12:07",
-      "source": "Yahoo!ニュース",
-      "summary": "ホンダが四竈真人取締役（49）を社長に昇格させる人事を固めたことが5日、分かった。三部敏宏社長（65）は会長に就く方向で調整している。中国など新興メーカーの台頭や次世代車開発が新たな競争軸となるなど"
+      "summary": "出産する人の経済的な負担を軽くする新制度で、医療機関に支払われる分娩（ぶんべん）1件当たりの基本単価について、厚生労働省が50万円台半ばとする案を検討していることがわかった。医療現場が求める水準を下"
     },
     {
       "category": "IT",
@@ -304,14 +344,6 @@
       "published": "12/04 14:51",
       "source": "ITmedia",
       "summary": "Coinbaseの耐量子暗号対応メンバーは年末にかけ、社内の誰にでも声をかけ、今の作業を止めて協力してもらえる。一方で、「差し迫った脅威はなく、Coinbaseも暗号資産も安全」とも強調している。"
-    },
-    {
-      "category": "主要",
-      "title": "阿部詩ぼう然 まさかの反則負け",
-      "link": "https://news.yahoo.co.jp/pickup/6605159?source=rss",
-      "published": "12/05 19:18",
-      "source": "Yahoo!ニュース",
-      "summary": "＜柔道：グランドスラム（GS）東京＞◇5日◇東京体育館◇女子52キロ級決勝 阿部詩（26＝パーク24）が24年パリ五輪（オリンピック）2回戦で敗れたディヨラ・ケルディヨロワ（ウズベキスタン）と約2年"
     },
     {
       "category": "IT",
@@ -368,38 +400,6 @@
       "published": "12/04 10:41",
       "source": "ITmedia",
       "summary": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。"
-    },
-    {
-      "category": "IT",
-      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
-      "published": "12/04 09:34",
-      "source": "ITmedia",
-      "summary": "Cloudflareは、全製品と社内インフラの耐量子暗号（PQC）への完全移行を従来計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の進展や米政府機関の共同声明を受けた措置だ。2027年初めには耐量子証明書「MTC」の無償発行を開始し、移行に伴うアップグレードも追加料金なしで提供する。"
-    },
-    {
-      "category": "IT",
-      "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
-      "published": "12/04 08:00",
-      "source": "ITmedia",
-      "summary": "米ボストン大学とボストン・コンサルティング・グループ（BCG）に所属する研究者らが発表した論文「Putting AI on the Org Chart: Evidence on Delegation and Accountability」は、AIを道具ではなく社員と呼ぶことが、管理職の行動をどう変えるかを検証した研究報告だ。"
-    },
-    {
-      "category": "IT",
-      "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト　主要5モデルのミス再発率は最大3割",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
-      "published": "12/04 08:00",
-      "source": "ITmedia",
-      "summary": "米テキサスA&M大学に所属する研究者らが発表した論文「Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)」は、実際に報告されたAIエージェントのセキュリティ事故をオフライン環境で再現し、報告で原因とされた要因が本当に被害を引き起こすのか、どの防御策が有効かを検証した研究報告だ。"
-    },
-    {
-      "category": "IT",
-      "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
-      "published": "12/04 07:48",
-      "source": "ITmedia",
-      "summary": "NVIDIAのジェンスン・フアンCEOは12月3日、米上院銀行委員会の公聴会で証言し、自社製AI半導体を搭載したコンピュータが中国へ密輸されているとの認識を公に認めた。超党派の議員から厳しい追及を受ける一方、トランプ大統領はSNSでフアン氏を「ベーブ・ルース」と称賛し擁護した。"
     }
   ],
   "errors": [
