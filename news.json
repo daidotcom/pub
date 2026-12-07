@@ -1,8 +1,128 @@
 {
-  "updated": "2026-12-07T00:19:20.803092+00:00",
+  "updated": "2026-12-07T09:01:23.386606+00:00",
   "articles": [
     {
       "category": "主要",
+      "title": "Tウッズ867日ぶり復帰戦 手応え",
+      "link": "https://news.yahoo.co.jp/pickup/6605383?source=rss",
+      "published": "12/07 17:50",
+      "source": "Yahoo!ニュース",
+      "summary": "＜ヒーローワールドチャレンジ 最終日◇6日◇ アルバニーGC（バハマ）◇7449ヤード・パー72＞867日ぶりの復帰戦は、最後までプレーした19人のうち19位だった。ホスト大会を終えたタイガー・ウッ"
+    },
+    {
+      "category": "社会",
+      "title": "急速にAI普及「情報教育」拡充へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605368?source=rss",
+      "published": "12/07 16:24",
+      "source": "Yahoo!ニュース",
+      "summary": "およそ10年に一度改定される新しい学習指導要領について、きょう（7日）、文部科学省の中央教育審議会で答申案が示されました。"
+    },
+    {
+      "category": "経済",
+      "title": "玩具市場が好調 キダルト需要とは",
+      "link": "https://news.yahoo.co.jp/pickup/6605374?source=rss",
+      "published": "12/07 17:06",
+      "source": "Yahoo!ニュース",
+      "summary": "クリスマス商戦の主役は子どもから大人に？ クリスマスに買いたい、贈りたいおもちゃの人気投票で、6万円超の高額プラモデルが1位に輝いた。38年前のアニメ映画に登場した「ν（ニュー）ガンダム」のプラモデ"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "INFOBAR ZERO 予想上回る予約数",
+      "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
+      "published": "12/07 14:46",
+      "source": "Yahoo!ニュース",
+      "summary": "KDDIが12月25日に発売を予定するSIMロックフリー携帯電話「INFOBAR ZERO」について、予想を上回る反響が集まっている。同社は公式サイトで、「現在、大変多くの反響をいただいており、ご予"
+    },
+    {
+      "category": "スポーツ",
+      "title": "山田哲人が1年を回顧「悔しい」",
+      "link": "https://news.yahoo.co.jp/pickup/6605373?source=rss",
+      "published": "12/07 16:33",
+      "source": "Yahoo!ニュース",
+      "summary": "ヤクルトの山田哲人内野手が７日、都内で契約更改に臨み、現状維持の推定５億円でサインした。"
+    },
+    {
+      "category": "IT",
+      "title": "カゴヤの電源障害、一部顧客のデータ消失　「復旧は困難」「今後の対応を検討」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003780/",
+      "published": "12/07 13:27",
+      "source": "ITmedia",
+      "summary": "顧客に生じた影響を踏まえ、今後の具体的な対応について検討する。対応が決まり次第案内する。"
+    },
+    {
+      "category": "主要",
+      "title": "錦鯉 M-1決勝進出者へ独特エール",
+      "link": "https://news.yahoo.co.jp/pickup/6605382?source=rss",
+      "published": "12/07 17:45",
+      "source": "Yahoo!ニュース",
+      "summary": "お笑いコンビ・錦鯉が７日、都内で行われたコーエーテクモゲームス「進撃の巨人３」（１０日発売）完成発表会に出席。今年のＭ―１決勝（２０日）に挑む芸人たちへエールを贈った。"
+    },
+    {
+      "category": "社会",
+      "title": "新給付 世帯最大で年間28万円方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
+      "published": "12/07 14:04",
+      "source": "Yahoo!ニュース",
+      "summary": "高市早苗首相は7日、所得連動型の現金給付制度「就業者負担軽減支援金」を巡り、本格導入する2029年度以降は夫婦共働きで子ども2人の世帯に対し、年間最大28万円程度を支給する方針を表明した。内訳は、現"
+    },
+    {
+      "category": "経済",
+      "title": "米株の23時間取引開始 活性化狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6605351?source=rss",
+      "published": "12/07 13:46",
+      "source": "Yahoo!ニュース",
+      "summary": "【ニューヨーク共同】米国のニューヨーク証券取引所の電子取引所や、ハイテク株主体のナスダックは6日午後9時（日本時間7日午前11時）から時間外取引を延長する形で、米国株の「23時間取引」を開始した。時"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "またAIか 読書感想文に教師ため息",
+      "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
+      "published": "12/07 14:03",
+      "source": "Yahoo!ニュース",
+      "summary": "生成ＡＩ（人工知能）が広まり、教育現場にも影響を及ぼしている。中でも教師らを困らせているのは、自分の考えを文章にまとめる「読書感想文」。ＡＩ任せで書かれた感想文もあり、評価や課題のあり方を巡り、現場"
+    },
+    {
+      "category": "スポーツ",
+      "title": "日ハム 長谷川威展と育成契約",
+      "link": "https://news.yahoo.co.jp/pickup/6605362?source=rss",
+      "published": "12/07 15:21",
+      "source": "Yahoo!ニュース",
+      "summary": "球団発表 日本ハムは7日、前ソフトバンクの長谷川威展投手と育成選手契約を締結したことを発表した。2023年以来の古巣復帰となる。"
+    },
+    {
+      "category": "IT",
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "published": "12/07 12:00",
+      "source": "ITmedia",
+      "summary": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。"
+    },
+    {
+      "category": "主要",
+      "title": "馬喰町駅事件 中国が「遺憾の意」",
+      "link": "https://news.yahoo.co.jp/pickup/6605385?source=rss",
+      "published": "12/07 17:41",
+      "source": "Yahoo!ニュース",
+      "summary": "【北京＝三塚聖平】中国外務省の毛寧報道官は7日の記者会見で、東京のJR馬喰町駅のホームで女子大生が中国人留学生に突き落とされて死亡した事件に関し、「誰もが見たくない悲劇であり、われわれはこれに対して"
+    },
+    {
+      "category": "社会",
+      "title": "高齢者医療 3割負担の対象拡大へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605349?source=rss",
+      "published": "12/07 12:54",
+      "source": "Yahoo!ニュース",
+      "summary": "政府、与党は、70歳以上の高齢者で医療費の窓口負担が3割となる対象を拡大する方向で検討に入った。現在は原則1～2割で、「単身世帯で年収383万円以上」などの場合に3割となるが、所得基準を引き下げる案"
+    },
+    {
+      "category": "経済",
+      "title": "居心地の良いコーヒー店 なぜ好調",
+      "link": "https://news.yahoo.co.jp/pickup/6605343?source=rss",
+      "published": "12/07 12:34",
+      "source": "Yahoo!ニュース",
+      "summary": "コーヒー豆や人件費の高騰で、カフェの経営環境は厳しい。値上げをすれば客離れが懸念され、客の滞在時間が長くなれば売り上げを伸ばしにくい。しかし、コーヒー1杯1000円を超える店もある「椿屋珈琲」は好調だ"
+    },
+    {
+      "category": "AI・テクノロジー",
       "title": "闇サイト「楽天会員情報」流出か",
       "link": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
       "published": "12/07 08:46",
@@ -10,20 +130,44 @@
       "summary": "楽天証券の情報漏洩が問題視されている。年収や資産保有額などが流出したことで、別の犯罪被害を誘発する恐れがあるからだ。ダークウェブ（闇サイト群）にはメールアドレスや氏名などのさまざまな個人情報が流出し"
     },
     {
-      "category": "社会",
-      "title": "外交機密の管理 米英並みに厳格化",
-      "link": "https://news.yahoo.co.jp/pickup/6605313?source=rss",
-      "published": "12/07 07:35",
+      "category": "スポーツ",
+      "title": "DeNA 東に4年総額20億円規模提示",
+      "link": "https://news.yahoo.co.jp/pickup/6605327?source=rss",
+      "published": "12/07 09:33",
       "source": "Yahoo!ニュース",
-      "summary": "外務省は２０２７年度、機微な情報にアクセスできる職員や場所を制限し、情報管理を米国や英国並みの水準に引き上げる。安全保障に関わるような情報の運用を厳格化することで、同盟国・同志国と情報交換しやすくす"
+      "summary": "DeNAが今オフの契約更改に向けた交渉で、東克樹投手（31）に対して4年総額20億円規模の大型契約を提示していることが分かった。9年目の今季はチーム最多の12勝を挙げた絶対的エース。早ければ来季中に"
+    },
+    {
+      "category": "IT",
+      "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
+      "published": "12/07 11:05",
+      "source": "ITmedia",
+      "summary": "松井証券は12月4日、楽天証券からの11月の国内株移管額が、1?11月の単月平均の6倍弱に上っていると、ITmedia NEWSの取材に対し明らかにした。"
+    },
+    {
+      "category": "主要",
+      "title": "クマ巡る抗議電話 前橋市職員疲弊",
+      "link": "https://news.yahoo.co.jp/pickup/6605378?source=rss",
+      "published": "12/07 16:56",
+      "source": "Yahoo!ニュース",
+      "summary": "封鎖された地下排水路から脱出、新たに2人が襲われるなど被害が拡大 群馬・前橋市で11月17日に人を襲って以降、20日あまりにわたって市内に潜伏していたクマが6日、緊急銃猟によって駆除された。市では先"
+    },
+    {
+      "category": "社会",
+      "title": "九州北部 再び警報級の大雨に警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6605342?source=rss",
+      "published": "12/07 11:42",
+      "source": "Yahoo!ニュース",
+      "summary": "昨日6日(日)に記録的な大雨が降った九州では、今日7日(月)の午後は再び雨が強まり、警報級の大雨になる所もあるでしょう。これまでの大雨で地盤が緩んでいる所や川が増水している所もあります。土砂災害や低"
     },
     {
       "category": "経済",
-      "title": "ローソン なぜ値段変えず毎回増量",
-      "link": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
-      "published": "12/07 09:06",
+      "title": "パチンコ店 大手と中小で格差顕著",
+      "link": "https://news.yahoo.co.jp/pickup/6605341?source=rss",
+      "published": "12/07 11:38",
       "source": "Yahoo!ニュース",
-      "summary": "ローソンの380円のタオルが、約1メートルから約2メートルになった。幅は約34センチのまま。商品名は「盛りすぎ！頭巻きに最適ロングタオル ブラック 増量」だ。頭に巻いたら、余った分はどこまで垂れるの"
+      "summary": "～ 全国269社「パチンコホール」業績動向調査 ～ 市場規模が約16兆2,000億円のパチンコ・パチスロ業界（日本生産性本部「レジャー白書2026」）で、全国の主なパチンコホール運営の269社の20"
     },
     {
       "category": "AI・テクノロジー",
@@ -43,35 +187,35 @@
     },
     {
       "category": "IT",
-      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
-      "published": "12/07 07:56",
+      "title": "ダークウェブ上に「楽天会員情報」流出か　メアドや氏名…トクリュウや詐欺に悪用の懸念",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003764/",
+      "published": "12/07 10:56",
       "source": "ITmedia",
-      "summary": "GoogleとMozillaは、AIによる暗号解析研究の進展を受け、Webブラウザ「Chrome」と「Firefox」の耐量子暗号（PQC）への移行を加速する方針を発表した。Googleは2027年3月15日以降、暗号規格「P-256」を使う認証局（CA）の証明書をChromeで信頼しない方針で、両社とも新証明書「MTC」の導入を進める。"
+      "summary": "楽天証券の情報漏洩が問題視されている。年収や資産保有額などが流出したことで、別の犯罪被害を誘発する恐れがあるからだ。パスワードなどの情報を狙った詐欺行為の増加に発展することも懸念される。"
     },
     {
       "category": "主要",
-      "title": "イオン熊本爆発 ガス遮断不作動か",
-      "link": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
-      "published": "12/07 08:10",
+      "title": "VIVANTリュウの声 堺の声を変換",
+      "link": "https://news.yahoo.co.jp/pickup/6605375?source=rss",
+      "published": "12/07 16:46",
       "source": "Yahoo!ニュース",
-      "summary": "熊本地震後に起きたイオンモール熊本（熊本県嘉島町）の爆発事故で、LPガスを館内に供給する屋外タンクに設置され、一定の揺れを感知すると供給を止める遮断弁が作動していなかった可能性があることがわかった。"
+      "summary": "TBSの人気ドラマ、日曜劇場「VIVANT」の劇場版が、4日から公開された。 7月26日開幕の第2シーズンでは、俳優堺雅人（53）が主人公の乃木憂助、別人格「F」に加え、新たにリュウ・ミンシュエン（"
     },
     {
       "category": "社会",
-      "title": "妻が事故 小泉進次郎氏「おわび」",
-      "link": "https://news.yahoo.co.jp/pickup/6605302?source=rss",
-      "published": "12/06 23:21",
+      "title": "旧統一の後継本部 9千万円の4LDK",
+      "link": "https://news.yahoo.co.jp/pickup/6605339?source=rss",
+      "published": "12/07 11:40",
       "source": "Yahoo!ニュース",
-      "summary": "フリーアナウンサーの滝川クリステルさんが運転する車が2人をはね重軽傷を負わせた事故で、夫の小泉進次郎防衛大臣は「多大なるご心配とご迷惑をおかけしておりますことを、深くお詫び申し上げます」とコメントを"
+      "summary": "清算手続き中の世界平和統一家庭連合（旧統一教会）の実務上の後継団体である一般財団法人「孝情教育文化財団」の本部として東京都世田谷区の住宅街に登記された建物は、11月に約9千万円で購入していたことが7"
     },
     {
       "category": "経済",
-      "title": "1着10万円も 飲食が服を売る理由",
-      "link": "https://news.yahoo.co.jp/pickup/6605270?source=rss",
-      "published": "12/06 19:01",
+      "title": "私鉄駅員への暴力減 対策効果か",
+      "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
+      "published": "12/07 11:02",
       "source": "Yahoo!ニュース",
-      "summary": "ここにきて、飲食とアパレルブランドのコラボが加熱しています。スターバックスはビームスと9万9000円の革ジャンを、ピザーラはベイフローとピザをモチーフにしたニットなどを発売。今年はドムドムハンバーガー"
+      "summary": "日本民営鉄道協会は7日までに、大手私鉄16社の駅員や乗務員が2026年度上半期に受けた暴力行為は、計59件で前年の同じ時期と比べて約42％減少したと発表した。協会は、駅構内での警備員の巡回強化や駅係"
     },
     {
       "category": "AI・テクノロジー",
@@ -91,35 +235,35 @@
     },
     {
       "category": "IT",
-      "title": "SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
-      "published": "12/07 05:00",
+      "title": "家事代行のベアーズ、基幹システムに不正アクセス　18万人超の個人情報漏えい　口座や鍵管理情報も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+      "published": "12/07 10:26",
       "source": "ITmedia",
-      "summary": "Josysは、企業が利用する複数のクラウドサービス（SaaS）を一元管理するサービス。2026年6月時点で1000以上の組織が利用しているという。"
+      "summary": "漏えいした情報は氏名、住所、電話番号、メールアドレス、生年月日、口座情報、鍵管理情報、同社スタッフ用ログイン情報。"
     },
     {
       "category": "主要",
-      "title": "福岡刺殺 凶器は事務所のハサミか",
-      "link": "https://news.yahoo.co.jp/pickup/6605316?source=rss",
-      "published": "12/07 08:08",
+      "title": "子のSNS 一律の年齢制限は見送り",
+      "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
+      "published": "12/07 16:16",
       "source": "Yahoo!ニュース",
-      "summary": "11月、福岡市西区の駐輪場で男性が刺され死亡した事件で、警察が、別の暴行事件で逮捕した男を強盗殺人容疑で7日にも再逮捕する方針を固めたことが捜査関係者への取材でわかりました。"
+      "summary": "子どもや若者のインターネットの利用環境をめぐり、こども家庭庁の有識者会議は7日、報告書の骨子をまとめた。多様化するリスクを類型化し、保護者がどう関わるべきかなどを示した。事業者に対しては利用者の年齢"
     },
     {
       "category": "社会",
-      "title": "高市内閣支持率55.5%に下落 JNN",
-      "link": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
-      "published": "12/06 23:09",
+      "title": "制服に「パーカー」各地で導入",
+      "link": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
+      "published": "12/07 10:27",
       "source": "Yahoo!ニュース",
-      "summary": "最新のJNNの世論調査で、高市内閣の支持率が前回の調査から9.4ポイント下落して、55.5％でした。一方、「支持しない」と答えた人は前回から8.3ポイント上昇して、40.8％でした。"
+      "summary": "教室でパーカーを着て授業を受ける。一昔前なら校則違反でしたが、今は各都道府県で導入が進んでいます。福岡県の星琳高校は今年度から、防寒着としてパーカーを導入。石川県立金沢向陽高校では9月29日から着用が"
     },
     {
       "category": "経済",
-      "title": "シニア向け一人参加ツアー 人気",
-      "link": "https://news.yahoo.co.jp/pickup/6605259?source=rss",
-      "published": "12/06 17:05",
+      "title": "カルビー 就活生限定ファンミ開催",
+      "link": "https://news.yahoo.co.jp/pickup/6605334?source=rss",
+      "published": "12/07 10:46",
       "source": "Yahoo!ニュース",
-      "summary": "一人暮らしをしているシニアの数は、933万5000人。日本の人口の1割弱を占めていて、今後1000万人を超える可能性もあります。"
+      "summary": "カルビーは12月6日、本社（東京都千代田区）で就活生限定のファンミーティングを初開催して、商品を大盤振る舞いしたほか社員や参加者同士の対話を促し活字では伝えにくい社風や楽しさを伝達した。"
     },
     {
       "category": "AI・テクノロジー",
@@ -139,83 +283,35 @@
     },
     {
       "category": "IT",
-      "title": "「Yahoo!メール」件名など誤って外部送信　「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
-      "published": "12/07 05:00",
+      "title": "GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+      "published": "12/07 07:56",
       "source": "ITmedia",
-      "summary": "トークン情報が外部送信されていたのは、「Yahoo! JAPAN」「Yahoo!天気」「Yahoo!ニュース」「Yahoo!フリマ」など。ユーザーのメールアドレス、電話番号などが、外部の広告効果測定サービスに送信されていた。"
+      "summary": "GoogleとMozillaは、AIによる暗号解析研究の進展を受け、Webブラウザ「Chrome」と「Firefox」の耐量子暗号（PQC）への移行を加速する方針を発表した。Googleは2027年3月15日以降、暗号規格「P-256」を使う認証局（CA）の証明書をChromeで信頼しない方針で、両社とも新証明書「MTC」の導入を進める。"
     },
     {
       "category": "主要",
-      "title": "小4自由研究 珍しい天文現象発見",
-      "link": "https://news.yahoo.co.jp/pickup/6605317?source=rss",
-      "published": "12/07 07:58",
+      "title": "首相 文科相を罷免する予定はない",
+      "link": "https://news.yahoo.co.jp/pickup/6605366?source=rss",
+      "published": "12/07 15:54",
       "source": "Yahoo!ニュース",
-      "summary": "いくつもの流れ星が、数秒から10秒ほどの間に同じ方向に飛ぶ「流星クラスター」という珍しい天文現象が今夏、小学生の自由研究で見つかった。地球と逆向きに太陽を回っていた未知の小惑星から来た可能性があると"
+      "summary": "高市総理大臣は7日、参議院で消費税減税法案を審議する特別委員会に出席し、野党が、関文部科学大臣について、政治資金パーティーの開催を巡って「国会で虚偽答弁をした」と訴え「罷免するべきではないか」とただ"
     },
     {
       "category": "社会",
-      "title": "中国富裕層向け移民ビジネス 実態",
-      "link": "https://news.yahoo.co.jp/pickup/6605291?source=rss",
-      "published": "12/06 21:28",
+      "title": "妻が事故 小泉進次郎氏「おわび」",
+      "link": "https://news.yahoo.co.jp/pickup/6605302?source=rss",
+      "published": "12/06 23:21",
       "source": "Yahoo!ニュース",
-      "summary": "最短1年で永住許可申請が可能な在留資格「高度専門職」で、また、〝抜け穴〟が露見した。偽の書類を提出して高度専門職を得たとして、元中国籍の男ら3人が警視庁に逮捕された。6月には、国際犯罪組織の幹部が、"
+      "summary": "フリーアナウンサーの滝川クリステルさんが運転する車が2人をはね重軽傷を負わせた事故で、夫の小泉進次郎防衛大臣は「多大なるご心配とご迷惑をおかけしておりますことを、深くお詫び申し上げます」とコメントを"
     },
     {
       "category": "経済",
-      "title": "居酒屋倒産 過去最多ペースの実情",
-      "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
-      "published": "12/06 16:50",
+      "title": "ローソン なぜ値段変えず毎回増量",
+      "link": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
+      "published": "12/07 09:06",
       "source": "Yahoo!ニュース",
-      "summary": "「物価高」が居酒屋を直撃している。食材や飲料などの仕入れ値が高騰し、賃料の値上げも追い打ちをかける。東京商工リサーチによると、2026年1〜10月の居酒屋の倒産は183件に上り、同期間として過去最多"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "歌声のAI模倣検出 YouTube新技術",
-      "link": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
-      "published": "12/05 17:23",
-      "source": "Yahoo!ニュース",
-      "summary": "米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプショ"
-    },
-    {
-      "category": "スポーツ",
-      "title": "J1町田 キーパーが劇的同点弾",
-      "link": "https://news.yahoo.co.jp/pickup/6605292?source=rss",
-      "published": "12/06 21:38",
-      "source": "Yahoo!ニュース",
-      "summary": "後半アディショナルタイム1分台で谷晃生がゴール前に入った FC町田ゼルビアは12月6日、J1リーグ第18節でファジアーノ岡山と対戦し、1-1で引き分けた。後半アディショナルタイムにGK谷晃生がコーナ"
-    },
-    {
-      "category": "IT",
-      "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
-      "published": "12/07 05:00",
-      "source": "ITmedia",
-      "summary": "パスワードの暗号化・ハッシュ化の有無は明らかにしていない。"
-    },
-    {
-      "category": "主要",
-      "title": "マヂラブ野田 M-1会見のMC謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6605311?source=rss",
-      "published": "12/07 07:28",
-      "source": "Yahoo!ニュース",
-      "summary": "「すっかりその事を忘れていました」と告白 お笑いコンビ・マヂカルラブリーの野田クリスタルが6日、3日に開催された漫才頂上決戦『M-1グランプリ2026』の決勝進出者発表会見のMCについて謝罪した。"
-    },
-    {
-      "category": "社会",
-      "title": "共産が綱領改定へ 志位氏語る狙い",
-      "link": "https://news.yahoo.co.jp/pickup/6605264?source=rss",
-      "published": "12/06 18:13",
-      "source": "Yahoo!ニュース",
-      "summary": "共産党の志位和夫議長は5日までに時事通信のインタビューに応じた。 来年1月の党大会で予定する綱領改定について、旧ソ連型社会主義と決別し、「人間の自由」を前面に打ち出すと説明。立憲民主党との選挙協力は"
-    },
-    {
-      "category": "経済",
-      "title": "日銀 1.5%程度に今月利上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
-      "published": "12/06 16:08",
-      "source": "Yahoo!ニュース",
-      "summary": "日銀が17、18日に開く次回の金融政策決定会合で、政策金利を現在の1.25％程度から1.5％程度に引き上げる方針を政府に伝えたことが6日、分かった。現在の金融環境はまだ緩和的とみて、原油高や円安で物"
+      "summary": "ローソンの380円のタオルが、約1メートルから約2メートルになった。幅は約34センチのまま。商品名は「盛りすぎ！頭巻きに最適ロングタオル ブラック 増量」だ。頭に巻いたら、余った分はどこまで垂れるの"
     },
     {
       "category": "スポーツ",
@@ -227,43 +323,43 @@
     },
     {
       "category": "IT",
+      "title": "SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+      "published": "12/07 05:00",
+      "source": "ITmedia",
+      "summary": "Josysは、企業が利用する複数のクラウドサービス（SaaS）を一元管理するサービス。2026年6月時点で1000以上の組織が利用しているという。"
+    },
+    {
+      "category": "主要",
+      "title": "新宿レディースクリニック会 破産",
+      "link": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
+      "published": "12/07 15:32",
+      "source": "Yahoo!ニュース",
+      "summary": "（医）社団新宿レディースクリニック会（新宿区）は12月3日、東京地裁より破産開始決定を受けたことを破産管財人がホームページで発表した。破産管財人には松尾幸太郎弁護士（桜川協和法律事務所、港区虎ノ門1"
+    },
+    {
+      "category": "IT",
+      "title": "「Yahoo!メール」件名など誤って外部送信　「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+      "published": "12/07 05:00",
+      "source": "ITmedia",
+      "summary": "トークン情報が外部送信されていたのは、「Yahoo! JAPAN」「Yahoo!天気」「Yahoo!ニュース」「Yahoo!フリマ」など。ユーザーのメールアドレス、電話番号などが、外部の広告効果測定サービスに送信されていた。"
+    },
+    {
+      "category": "IT",
+      "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+      "published": "12/07 05:00",
+      "source": "ITmedia",
+      "summary": "パスワードの暗号化・ハッシュ化の有無は明らかにしていない。"
+    },
+    {
+      "category": "IT",
       "title": "ダイソー、26万件超の顧客情報漏えい　別注申込データ約6年分　システムの管理者権限を不正取得される",
       "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
       "published": "12/07 05:00",
       "source": "ITmedia",
       "summary": "漏えいしたのは、2021年2月18日?26年11月30日にDAISO店舗で商品の別注を申し込んだ顧客のうち26万6080件分の氏名、電話番号、メールアドレス（任意で登録した一部の客のみ）と、注文した商品名・数量・受取店舗名。"
-    },
-    {
-      "category": "主要",
-      "title": "西日本中心に季節外れの大雨予想",
-      "link": "https://news.yahoo.co.jp/pickup/6605310?source=rss",
-      "published": "12/07 07:05",
-      "source": "Yahoo!ニュース",
-      "summary": "今日7日(月)は二十四節気の「大雪(たいせつ)」ですが、暦とは裏腹に、季節外れの大雨となるでしょう。西日本を中心に午後になると活発な雨雲や雷雲がかかりやすくなります。九州は南部で激しい雨が降っており"
-    },
-    {
-      "category": "社会",
-      "title": "43歳保護司 更生を支え続ける理由",
-      "link": "https://news.yahoo.co.jp/pickup/6605241?source=rss",
-      "published": "12/06 14:42",
-      "source": "Yahoo!ニュース",
-      "summary": "罪を犯した人を支援し、更生に導く「保護司」。いま、深刻な高齢化と担い手不足に直面しています。平均年齢が65歳、4割が70歳以上となる中、43歳の若き保護司に密着。かつて深い後悔をしたことがありますが"
-    },
-    {
-      "category": "経済",
-      "title": "米国株 1日23時間取引を開始へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
-      "published": "12/06 15:18",
-      "source": "Yahoo!ニュース",
-      "summary": "【ニューヨーク時事】米国のナスダックなどの証券取引所は6日、株式の1日23時間取引を始める。"
-    },
-    {
-      "category": "スポーツ",
-      "title": "菊池雄星 結婚した時に貯金ゼロ",
-      "link": "https://news.yahoo.co.jp/pickup/6605278?source=rss",
-      "published": "12/06 20:03",
-      "source": "Yahoo!ニュース",
-      "summary": "エンゼルス・菊池雄星投手（３５）が６日、岩手・花巻市内の自身がプロデュースした屋内野球施設「Ｋｉｎｇ ｏｆ ｔｈｅ Ｈｉｌｌ」で開催された「ＢＡＳＥＢＡＬＬ ＣＯＮＦＥＲＥＮＣＥ ２０２６ ＷＩＮＴ"
     },
     {
       "category": "IT",
@@ -274,68 +370,12 @@
       "summary": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。"
     },
     {
-      "category": "主要",
-      "title": "三菱自 ダカール・ラリー復帰検討",
-      "link": "https://news.yahoo.co.jp/pickup/6605309?source=rss",
-      "published": "12/07 06:55",
-      "source": "Yahoo!ニュース",
-      "summary": "三菱自動車は、世界一過酷なラリーとされる「ダカール・ラリー」に約２０年ぶりに復帰する検討に入った。復活したスポーツ用多目的車（ＳＵＶ）「パジェロ」をベースとした車両で２０２９年以降に参戦する見通し。"
-    },
-    {
-      "category": "社会",
-      "title": "国会 消費減税採決へ大詰めの攻防",
-      "link": "https://news.yahoo.co.jp/pickup/6605237?source=rss",
-      "published": "12/06 14:26",
-      "source": "Yahoo!ニュース",
-      "summary": "週明けの国会は、高市政権が最重要課題と位置付ける消費税減税関連法案の採決を巡る攻防が大詰めを迎える。"
-    },
-    {
-      "category": "経済",
-      "title": "若年層でNISA取り崩す動き なぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
-      "published": "12/06 13:41",
-      "source": "Yahoo!ニュース",
-      "summary": "日本国内においてNISA（少額投資非課税制度）やiDeCo（個人型確定拠出年金）の普及が進み、個人の資産形成への関心が高まっている。その一方で、若年層を中心に、早期にNISAの資産を取り崩す動きも見"
-    },
-    {
-      "category": "スポーツ",
-      "title": "前田健太 米挑戦表明の織田に言及",
-      "link": "https://news.yahoo.co.jp/pickup/6605256?source=rss",
-      "published": "12/06 16:37",
-      "source": "Yahoo!ニュース",
-      "summary": "楽天・前田健太投手が６日、都内で「ＭＥＧＵＲＩ 契約発表会見」に出席し、米球界に挑戦する日本人選手について語った。"
-    },
-    {
       "category": "IT",
       "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
       "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
       "published": "12/06 07:42",
       "source": "ITmedia",
       "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。"
-    },
-    {
-      "category": "主要",
-      "title": "「なりすまし」で血縁ない子出生",
-      "link": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
-      "published": "12/07 06:45",
-      "source": "Yahoo!ニュース",
-      "summary": "関西地方に住む50代の法律婚夫婦の間に、父母と血がつながっていない子どもが生まれていたことが判明した。"
-    },
-    {
-      "category": "スポーツ",
-      "title": "福岡国際マラソン中止 相沢晃動揺",
-      "link": "https://news.yahoo.co.jp/pickup/6605246?source=rss",
-      "published": "12/06 15:17",
-      "source": "Yahoo!ニュース",
-      "summary": "6日号砲予定だった福岡国際マラソンは、大雨による悪天候の影響により史上初の中止となった。"
-    },
-    {
-      "category": "IT",
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-      "published": "12/05 09:29",
-      "source": "ITmedia",
-      "summary": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。"
     }
   ],
   "errors": [
