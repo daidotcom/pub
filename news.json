@@ -1,37 +1,85 @@
 {
-  "updated": "2026-12-08T08:15:53.915949+00:00",
+  "updated": "2026-12-08T20:35:39.272911+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "交番襲撃死刑判決 被告は無言貫く",
-      "link": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
-      "published": "12/08 16:57",
+      "title": "ニパウイルス疑い2人死亡 インド",
+      "link": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
+      "published": "12/08 23:40",
       "source": "Yahoo!ニュース",
-      "summary": "富山市の交番襲撃事件で富山地裁はきょう、元自衛官の島津慧大被告に対し、死刑を言い渡しました。富山地裁前から中継です。"
+      "summary": "【AFP＝時事】インド南部で、ニパウイルスへの感染が疑われる2人が死亡したことを受け、当局は「多数」の人を隔離した。地元当局が8日、明らかにした。汚染された飲料が感染源となった可能性があるという。"
     },
     {
       "category": "社会",
-      "title": "都に税収偏在 隣接3県知事の訴え",
-      "link": "https://news.yahoo.co.jp/pickup/6605479?source=rss",
-      "published": "12/08 15:10",
+      "title": "扶養家族数応じ医療保険料増 検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
+      "published": "12/08 21:39",
       "source": "Yahoo!ニュース",
-      "summary": "税収の格差を巡り、東京都に隣接する神奈川、埼玉、千葉の３県知事が７日、それぞれ読売新聞のインタビューに応じた。インターネット通販などの拡大で「本社のある東京都に税収を持っていかれてしまっている」と危"
+      "summary": "会社員や公務員の公的医療保険料を巡り、扶養する家族の人数に応じて増額できるようにする制度の導入を厚生労働省が検討していることが分かった。単身者らを減額することが可能となる。実施の要否や増額幅は、健康"
     },
     {
       "category": "経済",
-      "title": "物価高倒産 初の年間1000件突破",
-      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
-      "published": "12/08 13:51",
+      "title": "共同通信記者が記事盗用やねつ造",
+      "link": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
+      "published": "12/08 21:16",
       "source": "Yahoo!ニュース",
-      "summary": "「物価高倒産」の動向（2026年1-11月） 燃料や原材料などの「仕入価格の上昇」を価格転嫁できず、収益性が悪化して経営が行き詰まる「物価高（インフレ）倒産」の増加が続いている。2026年1-11月"
+      "summary": "共同通信社は8日、他の報道機関の記事を盗用し、取材先の発言を捏造（ねつぞう）して原稿を作成したとして、東京支社新潟支局の20代の男性記者を7日付で諭旨解雇の懲戒処分にしたと発表した。原稿は外部に配信"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "ミルク作り20秒 ベビーテック進化",
-      "link": "https://news.yahoo.co.jp/pickup/6605466?source=rss",
-      "published": "12/08 12:10",
+      "title": "新潟県の婚活システム 情報漏えい",
+      "link": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
+      "published": "12/08 21:52",
       "source": "Yahoo!ニュース",
-      "summary": "育児の負担を軽減してくれるグッズやサービスをさす「ベビーテック」。夫婦共働きの世帯の増加にともない様々な商品が登場しています。"
+      "summary": "新潟県は8日、県が運営する婚活マッチングシステム「ハートマッチにいがた」のサーバーに不正アクセスがあり、退会者を含む会員全員分のデータ、6529件の個人情報が漏えいしたと発表しました。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "元中日ブライト健太氏 うつ病語る",
+      "link": "https://news.yahoo.co.jp/pickup/6605518?source=rss",
+      "published": "12/08 21:55",
+      "source": "Yahoo!ニュース",
+      "summary": "現役を引退した元中日のブライト健太氏が８日、名古屋市の中京テレビ本社でトークイベントを行い、約２００人のファンに近況を報告した。９月３０日に戦力外通告を受け、１０月１５日にＳＮＳで引退を報告。同時に"
+    },
+    {
+      "category": "IT",
+      "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴　「Grokがペイウォールを回避して記事を出力」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+      "published": "12/08 22:34",
+      "source": "ITmedia",
+      "summary": "The New York Timesは、SpaceXのAI部門SpaceX Super Intelligenceを著作権侵害で連邦地裁に提訴した。AIアシスタント「Grok」の学習に数百万件の記事が無断利用され、有料記事のペイウォールを回避して全文出力する事例もあったと主張。損害賠償やモデルの破棄を求めている。"
+    },
+    {
+      "category": "主要",
+      "title": "PASMO Androidへの移行機能停止",
+      "link": "https://news.yahoo.co.jp/pickup/6605526?source=rss",
+      "published": "12/08 23:31",
+      "source": "Yahoo!ニュース",
+      "summary": "パスモは12月8日、SEIBU PRINCE CLUBの会員情報漏えいにPASMO ID番号が含まれていたことを確認し、PASMOカードからAndroid版モバイルPASMOへ移行する機能を停止した"
+    },
+    {
+      "category": "社会",
+      "title": "仏で同性婚 家裁の有効判断に喜び",
+      "link": "https://news.yahoo.co.jp/pickup/6605510?source=rss",
+      "published": "12/08 20:46",
+      "source": "Yahoo!ニュース",
+      "summary": "神戸家裁尼崎支部が家事審判で「日本でも婚姻が有効に成立している」と判断した日本人とフランス人の女性同性カップルと弁護団が8日、オンラインで記者会見を開き、カップルは「（裁判所に）前向きな答えをもらえ"
+    },
+    {
+      "category": "経済",
+      "title": "はなまるうどん関東1号店 閉店へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
+      "published": "12/08 18:51",
+      "source": "Yahoo!ニュース",
+      "summary": "渋谷公園通り沿いの「はなまるうどん 渋谷公園通り店」（渋谷区宇田川町）が12月13日で閉店する。経営は吉野家ホールディングス傘下の「はなまる」（中央区）。（シブヤ経済新聞）"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "ご当地Suicaを3県で導入へ JR東",
+      "link": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
+      "published": "12/08 19:36",
+      "source": "Yahoo!ニュース",
+      "summary": "JR東日本は8日、各地域に根ざしたサービスに活用できる「ご当地Suica（スイカ）」を2027年3月13日から順次導入すると発表した。まず群馬県で始め、4月1日から宮城、長野の2県にも広げる。容易に"
     },
     {
       "category": "スポーツ",
@@ -43,43 +91,43 @@
     },
     {
       "category": "IT",
-      "title": "AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
-      "published": "12/08 16:40",
+      "title": "Amazon、階段も上れる配達ロボットの試験運用開始　配達員の「最後の数歩」を支援",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/",
+      "published": "12/08 22:01",
       "source": "ITmedia",
-      "summary": "スマートバンクは12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。開発のきっかけや、AIによる意図しない購入への備えを同社に聞いた。"
+      "summary": "Amazonは、配達員を支援する配達ロボットの小規模な実証実験を実施していると発表した。3月に買収したスイスのフィジカルAI企業RIVRの技術を活用し、4本脚の先に車輪を備えたロボットが階段や縁石を越えて配送車から玄関先まで荷物を運ぶ。安全確保のため1台ごとに専任スタッフが同行する。"
     },
     {
       "category": "主要",
-      "title": "シンプソンズ 20年ぶり新作映画",
-      "link": "https://news.yahoo.co.jp/pickup/6605489?source=rss",
-      "published": "12/08 16:45",
+      "title": "立憲 民主改革に再結集呼びかけ",
+      "link": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
+      "published": "12/08 23:12",
       "source": "Yahoo!ニュース",
-      "summary": "アメリカのテレビ史上最長寿アニメーションシリーズ「ザ・シンプソンズ」の20年ぶりとなる劇場版最新作『劇場版ザ・シンプソンズvsザ・フューチャー』が、2027年に日本公開されることが決定した。あわせて"
+      "summary": "民主改革の会の小川淳也代表と立憲民主党の水岡俊一代表が8日、国会図書館で会談し、水岡氏は両党の「再結集」を呼びかけた。民主改革には衆院で統一会派を組む公明党との連携を重視するべきだとの意見もあり、年"
     },
     {
       "category": "社会",
-      "title": "人権週間 語られない守る側の得",
-      "link": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
-      "published": "12/08 13:38",
+      "title": "9日一気に冬の寒さ 服装選び注意",
+      "link": "https://news.yahoo.co.jp/pickup/6605503?source=rss",
+      "published": "12/08 19:37",
       "source": "Yahoo!ニュース",
-      "summary": "12月4日から10日は人権週間。1949年から続くこの啓発は、今年で78回目になる。今年の重点目標は「『誰か』のこと じゃない。」だ。裏を返せば、人権はいま、多くの人にとって「誰かのこと」になっている"
+      "summary": "明日9日(水)は、前線が南下し、東北から九州にかけて最高気温が大幅に低くなるでしょう。特に関東甲信では今日8日(火)より10℃以上低くなる所もあり、季節外れの暖かさから一転、冬の寒さが戻りそうです。"
     },
     {
       "category": "経済",
-      "title": "オルツ粉飾事件 前社長に実刑判決",
-      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
-      "published": "12/08 12:10",
+      "title": "ドンキがコラボ募集 飲食店の利点",
+      "link": "https://news.yahoo.co.jp/pickup/6605495?source=rss",
+      "published": "12/08 18:05",
       "source": "Yahoo!ニュース",
-      "summary": "人工知能（AI）開発会社「オルツ」（東京都港区、上場廃止）の粉飾決算事件で、金融商品取引法違反（有価証券報告書の虚偽記載など）罪に問われた前社長日置友輔被告（36）の判決が8日、東京地裁であった。"
+      "summary": "ドン・キホーテが12月4日、全国の飲食店に商品の共同開発を呼びかけた。2027年4月から2年間、食料品の消費税率は1％に下がる一方、店内飲食は10％に据え置かれる予定だ。「今日は外食を控えて、何か買っ"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "家系ラーメンアプリ 毎月赤字の訳",
-      "link": "https://news.yahoo.co.jp/pickup/6605458?source=rss",
-      "published": "12/08 11:56",
+      "title": "情報漏えいが前年の13倍 民間調査",
+      "link": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
+      "published": "12/08 18:03",
       "source": "Yahoo!ニュース",
-      "summary": "「ユーザーが増えるほど財布からお金が出ていく。貯金が全くできなくなりました」――そう語るのは、家系ラーメンの情報共有に特化したアプリ「家系ラーメンマニア」の開発者のKさんだ。同アプリは、家系ラーメン"
+      "summary": "調査会社のMM総研（東京）は8日、企業・団体へのサイバー攻撃により今年発生した情報漏えいの件数が11月末時点で6億6600万件と、前年1年間の13．4倍に上ったと発表した。"
     },
     {
       "category": "スポーツ",
@@ -91,43 +139,43 @@
     },
     {
       "category": "IT",
-      "title": "SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
-      "published": "12/08 16:35",
+      "title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」　人間の関与度を示す「Liner Notes」導入へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+      "published": "12/08 21:30",
       "source": "ITmedia",
-      "summary": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。"
+      "summary": "音楽生成AIを手掛けるSunoは、YouTubeが完全AI生成楽曲を収益化対象から除外する方針を示したことを受け、AIと人間の創造性に関する4原則を発表した。YouTubeの決定の趣旨に同意しつつ、収益化は人間の労力と意図で判断すべきと主張。今後数週間で、人間の関与度を示す「Liner Notes」機能やバッジを導入する。"
     },
     {
       "category": "主要",
-      "title": "札幌市ごみ袋変更へ シマエナガ柄",
-      "link": "https://news.yahoo.co.jp/pickup/6605488?source=rss",
-      "published": "12/08 16:32",
+      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+      "published": "12/08 23:03",
       "source": "Yahoo!ニュース",
-      "summary": "札幌市は指定ごみ袋をレジ袋としても利用できるようごみ袋のデザインを変更することがＨＴＢの取材でわかりました。"
+      "summary": "時間無制限のカニ食べ放題が開始30分で一方的に終了 しゃぶしゃぶ専門チェーン「しゃぶ葉」のカニ食べ放題コースで、在庫不足により追加注文ができず、返金もされなかったというSNS投稿がネット上で話題を呼"
     },
     {
       "category": "社会",
-      "title": "小泉防衛相 妻の事故を会見で陳謝",
-      "link": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
-      "published": "12/08 12:21",
+      "title": "特攻隊員の妹 米兵遺族に謝りたい",
+      "link": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
+      "published": "12/08 17:15",
       "source": "Yahoo!ニュース",
-      "summary": "おととい、フリーアナウンサーの滝川クリステルさんが運転する車が2人をはねて重軽傷を負わせた事故について、夫の小泉防衛大臣がけさ、陳謝しました。"
+      "summary": "「兄の戦死を知り気が狂ったように泣いた母は、床にふすようになり半年後に亡くなりました。兄と母の合同葬なんて、こんな悲しいことはありません」"
     },
     {
       "category": "経済",
-      "title": "個人向け社債発行額 初3兆円超え",
-      "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
-      "published": "12/08 10:11",
+      "title": "馬喰町駅ドア設置「前倒し」JR東",
+      "link": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
+      "published": "12/08 17:59",
       "source": "Yahoo!ニュース",
-      "summary": "「金利ある世界」の本格到来を受け、利回り上昇で投資妙味が増した個人投資家向け社債の発行が拡大している。"
+      "summary": "JR馬喰町駅（東京都中央区）で女子大学生がホーム上から線路に突き落とされて死亡した事件を受け、JR東日本の喜勢陽一社長は8日の記者会見で、従来は2028年度末までとしていた同駅へのホームドア設置を前"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "硤合さんの硤 記事でなぜひらがな",
-      "link": "https://news.yahoo.co.jp/pickup/6605398?source=rss",
-      "published": "12/07 20:02",
+      "title": "KARTE 情報流出2億件超す可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
+      "published": "12/08 15:59",
       "source": "Yahoo!ニュース",
-      "summary": "2026年のノーベル化学賞に東京理科大の硤合憲三（そあい・けんそう）栄誉教授が選ばれました。大変喜ばしいニュースですが、これを報じるインターネットの記事を眺めていると、硤合さんの「硤」の字がひらがな"
+      "summary": "新興ＩＴ企業「プレイド」（東京）が手がけるマーケティング支援サービス「ＫＡＲＴＥ（カルテ）」の不正アクセスの被害が広がっている。流出した利用者情報は計２億件を超える可能性があり、今秋以降、相次ぐ情報"
     },
     {
       "category": "スポーツ",
@@ -141,12 +189,20 @@
       "category": "IT",
       "title": "国内で漏えいした情報の件数、1年で13倍超に　約6.7億件、約96％が下半期に集中",
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
-      "published": "12/08 16:00",
+      "published": "12/08 18:07",
       "source": "ITmedia",
       "summary": "調査会社のＭＭ総研が12月8日、2026年に国内の組織から漏えいした。もしくはその可能性がある情報の数が、25年比で13.4倍近くに増えているとのリサーチ結果を発表した。22年は890万件、23年は1588万件、24年は2358万件、25年は4953万件だったところ、26年は11月末時点で6億6596万件に上った。"
     },
     {
       "category": "主要",
+      "title": "冬の夜注意 歩行者の「蒸発現象」",
+      "link": "https://news.yahoo.co.jp/pickup/6605523?source=rss",
+      "published": "12/08 22:52",
+      "source": "Yahoo!ニュース",
+      "summary": "歩行者が突然消える「蒸発現象」。日が短くなる12月、思わぬ事故を招くこの現象にどう備えればいいのでしょうか。"
+    },
+    {
+      "category": "社会",
       "title": "「私的訓練」で死亡 陸幕長が言及",
       "link": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
       "published": "12/08 16:26",
@@ -154,28 +210,20 @@
       "summary": "荒井陸上幕僚長は8日午後の記者会見で、複数の隊員が「私的な訓練」を行い、参加した20代の隊員が死亡したことについて、「隊員のご冥福を心よりお祈り申し上げる」とした上で、「捜査中かどうかも含め答えを差"
     },
     {
-      "category": "社会",
-      "title": "「私的訓練」隊員死亡 防衛相言及",
-      "link": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
-      "published": "12/08 11:26",
-      "source": "Yahoo!ニュース",
-      "summary": "長野県松本市の山中で９月、陸上自衛隊の複数の隊員らによる私的な「訓練」が企画され、参加した２０歳代の男性３等陸尉が死亡した事件を巡り、小泉防衛相は８日の閣議後記者会見で、「亡くなられた隊員のご冥福を"
-    },
-    {
       "category": "経済",
-      "title": "10月の実質賃金 10カ月連続プラス",
-      "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
-      "published": "12/08 09:28",
+      "title": "パルクローゼット 約960万件流出",
+      "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
+      "published": "12/08 14:14",
       "source": "Yahoo!ニュース",
-      "summary": "物価の変動を反映した10月の実質賃金は10カ月連続でプラスとなりました。"
+      "summary": "パルグループホールディングスは12月8日、連結子会社のパルが運営する通販サイト「パルクローゼット（PAL CLOSET）」が第三者による不正アクセスを受け、会員の個人情報約960万件（アカウント数）"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "子のSNS 一律の年齢制限は見送り",
-      "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
-      "published": "12/07 16:16",
+      "title": "ミルク作り20秒 ベビーテック進化",
+      "link": "https://news.yahoo.co.jp/pickup/6605466?source=rss",
+      "published": "12/08 12:10",
       "source": "Yahoo!ニュース",
-      "summary": "子どもや若者のインターネットの利用環境をめぐり、こども家庭庁の有識者会議は7日、報告書の骨子をまとめた。多様化するリスクを類型化し、保護者がどう関わるべきかなどを示した。事業者に対しては利用者の年齢"
+      "summary": "育児の負担を軽減してくれるグッズやサービスをさす「ベビーテック」。夫婦共働きの世帯の増加にともない様々な商品が登場しています。"
     },
     {
       "category": "スポーツ",
@@ -187,14 +235,22 @@
     },
     {
       "category": "IT",
-      "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
-      "published": "12/08 13:20",
+      "title": "AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "published": "12/08 16:40",
       "source": "ITmedia",
-      "summary": "スリコやチャオパニックなど多数のブランドを展開するパル社の通販サイト「PAL CLOSET」に不正アクセス。退会者を含む会員情報約960万件（うち約408万件は注文情報）が外部へ流出した。"
+      "summary": "スマートバンクは12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。開発のきっかけや、AIによる意図しない購入への備えを同社に聞いた。"
     },
     {
       "category": "主要",
+      "title": "関文科相側 寄付金巡り記載不一致",
+      "link": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
+      "published": "12/08 22:30",
+      "source": "Yahoo!ニュース",
+      "summary": "関芳弘文部科学相が2021年衆院選に際し、自身が代表の自民党支部から受領したとしていた寄付金500万円が、支部の政治資金収支報告書に記載されていないことが8日分かった。選挙運動費用収支報告書には記載"
+    },
+    {
+      "category": "社会",
       "title": "防衛費巡る攻防 首相は「板挟み」",
       "link": "https://news.yahoo.co.jp/pickup/6605486?source=rss",
       "published": "12/08 16:24",
@@ -202,28 +258,20 @@
       "summary": "アメリカのヘグセス国防長官の防衛費“増額要求”に対し、木原官房長官は「防衛力整備は主体的判断に基づいて行う」との考えを強調しました。"
     },
     {
-      "category": "社会",
-      "title": "長射程弾搭載の潜水艦 建造着手へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
-      "published": "12/08 10:08",
-      "source": "Yahoo!ニュース",
-      "summary": "政府は、長射程ミサイルの垂直発射装置（ＶＬＳ）を搭載した大型潜水艦について２０３１年度までに初号艦の建造に着手する方向で調整に入った。政府は月内に改定する安全保障３文書で原子力潜水艦の保有検討を掲げ"
-    },
-    {
       "category": "経済",
-      "title": "万博バスを販売のEVMJ社 破産へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
-      "published": "12/07 23:21",
+      "title": "物価高倒産 初の年間1000件突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+      "published": "12/08 13:51",
       "source": "Yahoo!ニュース",
-      "summary": "2025年の大阪・関西万博で使われた電気自動車（EV）バスで不具合が相次いだ問題で、バスを販売した北九州市の自動車メーカーが民事再生手続きを断念したことが7日、関係者への取材で判明した。今後は破産手"
+      "summary": "「物価高倒産」の動向（2026年1-11月） 燃料や原材料などの「仕入価格の上昇」を価格転嫁できず、収益性が悪化して経営が行き詰まる「物価高（インフレ）倒産」の増加が続いている。2026年1-11月"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "INFOBAR ZERO 予想上回る予約数",
-      "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
-      "published": "12/07 14:46",
+      "title": "家系ラーメンアプリ 毎月赤字の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6605458?source=rss",
+      "published": "12/08 11:56",
       "source": "Yahoo!ニュース",
-      "summary": "KDDIが12月25日に発売を予定するSIMロックフリー携帯電話「INFOBAR ZERO」について、予想を上回る反響が集まっている。同社は公式サイトで、「現在、大変多くの反響をいただいており、ご予"
+      "summary": "「ユーザーが増えるほど財布からお金が出ていく。貯金が全くできなくなりました」――そう語るのは、家系ラーメンの情報共有に特化したアプリ「家系ラーメンマニア」の開発者のKさんだ。同アプリは、家系ラーメン"
     },
     {
       "category": "スポーツ",
@@ -235,43 +283,35 @@
     },
     {
       "category": "IT",
-      "title": "楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
-      "published": "12/08 12:26",
+      "title": "SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "published": "12/08 16:35",
       "source": "ITmedia",
-      "summary": "ダークウェブでは、国内外の大手企業から「情報を盗んだ」と称して、真偽不明のデータを売り出す投稿が後を絶たない。"
+      "summary": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。"
     },
     {
       "category": "主要",
-      "title": "KARTE 情報流出2億件超す可能性",
-      "link": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
-      "published": "12/08 15:59",
+      "title": "世田谷殺害 長女が不審者巡り相談",
+      "link": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
+      "published": "12/08 22:25",
       "source": "Yahoo!ニュース",
-      "summary": "新興ＩＴ企業「プレイド」（東京）が手がけるマーケティング支援サービス「ＫＡＲＴＥ（カルテ）」の不正アクセスの被害が広がっている。流出した利用者情報は計２億件を超える可能性があり、今秋以降、相次ぐ情報"
-    },
-    {
-      "category": "社会",
-      "title": "中国に過剰納税 共同通信が認める",
-      "link": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-      "published": "12/07 22:05",
-      "source": "Yahoo!ニュース",
-      "summary": "共同通信社が中国政府に対して、約1000万円分の税金を過剰に支払った末、返還を求めない方針であることが分かった。「 週刊文春 」の取材に、同社の沢井俊光社長が「経営判断です」などと述べ、事実関係を認"
+      "summary": "東京・世田谷区の一家4人殺害事件で、事件の2日前に、亡くなった長女が近くの公園に「変なお兄ちゃんがいる」と周囲に相談していたことが新たに分かりました。"
     },
     {
       "category": "経済",
-      "title": "テスラとSpaceX合併協議打ち切り",
-      "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
-      "published": "12/07 21:27",
+      "title": "オルツ粉飾事件 前社長に実刑判決",
+      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
+      "published": "12/08 12:10",
       "source": "Yahoo!ニュース",
-      "summary": "(文中の誤字を修正して再送します)Akash Sriram Aditya Soni(ロイター)[７日 ロイター] - 米電気自動車（ＥＶ）大手テスラと宇宙開発企業スペースＸは７日、企業価値評価（バリ"
+      "summary": "人工知能（AI）開発会社「オルツ」（東京都港区、上場廃止）の粉飾決算事件で、金融商品取引法違反（有価証券報告書の虚偽記載など）罪に問われた前社長日置友輔被告（36）の判決が8日、東京地裁であった。"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "またAIか 読書感想文に教師ため息",
-      "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
-      "published": "12/07 14:03",
+      "title": "硤合さんの硤 記事でなぜひらがな",
+      "link": "https://news.yahoo.co.jp/pickup/6605398?source=rss",
+      "published": "12/07 20:02",
       "source": "Yahoo!ニュース",
-      "summary": "生成ＡＩ（人工知能）が広まり、教育現場にも影響を及ぼしている。中でも教師らを困らせているのは、自分の考えを文章にまとめる「読書感想文」。ＡＩ任せで書かれた感想文もあり、評価や課題のあり方を巡り、現場"
+      "summary": "2026年のノーベル化学賞に東京理科大の硤合憲三（そあい・けんそう）栄誉教授が選ばれました。大変喜ばしいニュースですが、これを報じるインターネットの記事を眺めていると、硤合さんの「硤」の字がひらがな"
     },
     {
       "category": "スポーツ",
@@ -283,35 +323,19 @@
     },
     {
       "category": "IT",
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
-      "published": "12/08 12:19",
+      "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+      "published": "12/08 13:20",
       "source": "ITmedia",
-      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。"
+      "summary": "スリコやチャオパニックなど多数のブランドを展開するパル社の通販サイト「PAL CLOSET」に不正アクセス。退会者を含む会員情報約960万件（うち約408万件は注文情報）が外部へ流出した。"
     },
     {
       "category": "主要",
-      "title": "兵庫県職員の自己都合退職 急増",
-      "link": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
-      "published": "12/08 15:30",
+      "title": "授業で児童に「踏み絵」させる",
+      "link": "https://news.yahoo.co.jp/pickup/6605516?source=rss",
+      "published": "12/08 21:49",
       "source": "Yahoo!ニュース",
-      "summary": "兵庫県庁で、知事部局の自己都合退職者が2年連続で100人を超えたことが県への取材で判明した。以前は年50～70人台で推移しており、急増している。県人事課は転職市場の活性化が要因だと説明するが、現場か"
-    },
-    {
-      "category": "経済",
-      "title": "焼き肉など 円安で「国産シフト」",
-      "link": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
-      "published": "12/07 20:12",
-      "source": "Yahoo!ニュース",
-      "summary": "炭火でじっくり焼き上げられるのは、国産の和牛ロース肉。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "闇サイト「楽天会員情報」流出か",
-      "link": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
-      "published": "12/07 08:46",
-      "source": "Yahoo!ニュース",
-      "summary": "楽天証券の情報漏洩が問題視されている。年収や資産保有額などが流出したことで、別の犯罪被害を誘発する恐れがあるからだ。ダークウェブ（闇サイト群）にはメールアドレスや氏名などのさまざまな個人情報が流出し"
+      "summary": "岡山市の市立小学校で11月、20代の男性教諭が社会科授業の際、江戸時代にキリスト教徒を見分けるために使われた「踏み絵」を拡大コピーして床に置いて、児童に踏ませていたことがわかった。"
     },
     {
       "category": "スポーツ",
@@ -323,27 +347,27 @@
     },
     {
       "category": "IT",
+      "title": "楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
+      "published": "12/08 12:26",
+      "source": "ITmedia",
+      "summary": "ダークウェブでは、国内外の大手企業から「情報を盗んだ」と称して、真偽不明のデータを売り出す投稿が後を絶たない。"
+    },
+    {
+      "category": "IT",
+      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "published": "12/08 12:19",
+      "source": "ITmedia",
+      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。"
+    },
+    {
+      "category": "IT",
       "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
       "published": "12/08 12:00",
       "source": "ITmedia",
       "summary": "米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor Demand」は、AIコーディング支援ツールの企業導入が、技術職の採用や雇用構造に与える因果効果を分析した研究報告だ。"
-    },
-    {
-      "category": "主要",
-      "title": "パルクローゼット 約960万件流出",
-      "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
-      "published": "12/08 14:14",
-      "source": "Yahoo!ニュース",
-      "summary": "パルグループホールディングスは12月8日、連結子会社のパルが運営する通販サイト「パルクローゼット（PAL CLOSET）」が第三者による不正アクセスを受け、会員の個人情報約960万件（アカウント数）"
-    },
-    {
-      "category": "スポーツ",
-      "title": "阪神の来季スローガン「虎道極」",
-      "link": "https://news.yahoo.co.jp/pickup/6605389?source=rss",
-      "published": "12/07 18:18",
-      "source": "Yahoo!ニュース",
-      "summary": "阪神は7日、来季のスローガンが「虎道極（こどうきわむ）」に決定したと発表した。"
     },
     {
       "category": "IT",
@@ -424,30 +448,6 @@
       "published": "12/08 07:46",
       "source": "ITmedia",
       "summary": "イーロン・マスク氏がCEOを務めるSpaceXとTeslaは、合併に向けた協議を打ち切ったとSECへの提出文書で明らかにした。両社の特別委員会が協議してきたが、評価額や価格などの条件で合意できなかった。SpaceXは今後も独自の戦略とミッションの遂行に注力するとしている。"
-    },
-    {
-      "category": "IT",
-      "title": "Cygames「ウマ娘」「グラブル」などメンテで緊急停止　サーバ管理会社への不正アクセスで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
-      "published": "12/08 07:38",
-      "source": "ITmedia",
-      "summary": "データセンター事業を手掛けるNHNテコラス（前身はライブドア）がデータセンター内で運用する管理サーバに不正アクセスの痕跡が見つかったため、サービスへの影響を調べている。情報流出の有無などは明らかにしていない。"
-    },
-    {
-      "category": "IT",
-      "title": "SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
-      "published": "12/07 19:06",
-      "source": "ITmedia",
-      "summary": "オロが、SaaSやIT資産の管理サービス「applog」が不正アクセスを受け、情報が漏えいしたと発表した。同社はapplogの提供を停止しており、再開は未定。"
-    },
-    {
-      "category": "IT",
-      "title": "生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
-      "published": "12/07 18:46",
-      "source": "ITmedia",
-      "summary": "メンバーズは12月3日、生成AIの活用状況に関する企業向け調査の結果を発表した。工数削減の実感が7割を超える一方で売上増は4.9％にとどまり、成果と結び付く取り組みとして経営の定期確認など3つを挙げた。"
     }
   ],
   "errors": [
