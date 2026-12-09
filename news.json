@@ -1,29 +1,125 @@
 {
-  "updated": "2026-12-09T05:07:24.176654+00:00",
+  "updated": "2026-12-09T19:01:35.389696+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "広島2人死亡 1人が院長撃ち自殺か",
-      "link": "https://news.yahoo.co.jp/pickup/6605582?source=rss",
-      "published": "12/09 13:33",
+      "title": "道新記者 3/13まで勾留延長決定",
+      "link": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+      "published": "12/10 00:41",
       "source": "Yahoo!ニュース",
-      "summary": "9日午前9時15分ごろ、広島市安佐南区伴東の歯科医院で、医院関係者から「拳銃で撃たれた」と119番があった。"
+      "summary": "ロシア当局に拘束されている北海道新聞の今井裕紀記者について、モスクワの裁判所は9日、勾留期限を来年3月13日まで延長する決定を出しました。今井記者本人も出廷し、「私はジャーナリストだ」と訴えました。"
     },
     {
       "category": "社会",
-      "title": "法相指示でも動かず 検察改革の壁",
-      "link": "https://news.yahoo.co.jp/pickup/6605560?source=rss",
-      "published": "12/09 11:28",
+      "title": "会期末迫る国会 関氏への追及続く",
+      "link": "https://news.yahoo.co.jp/pickup/6605642?source=rss",
+      "published": "12/09 22:24",
       "source": "Yahoo!ニュース",
-      "summary": "「指示を出してもまったく動かない。そういうことがずっと続いてました」法務大臣として検察改革に取り組もうとした参院議員の森雅子氏は、検察官出身の幹部らに指示を出しても、なかなか動いてもらえなかったと振"
+      "summary": "いまの国会の会期末が3日後と迫る中、きょうも国会では関文部科学大臣に対する追及が続いています。高市内閣が「最優先」に位置づける食料品の消費税減税法案は成立するのでしょうか。"
     },
     {
       "category": "経済",
-      "title": "三井住友信託銀 5年ルール廃止へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
-      "published": "12/09 13:57",
+      "title": "空港で障害 宅配便など遅れる恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
+      "published": "12/09 20:41",
       "source": "Yahoo!ニュース",
-      "summary": "三井住友信託銀行は、住宅ローン（変動型）の毎月の返済額を5年間据え置く「5年ルール」と、5年後の返済額の引き上げをそれまでの1.25倍に抑える「125%ルール」の適用を、2027年6月以降の新たな融"
+      "summary": "日本郵便は9日、羽田空港など複数の空港で搭乗手続きシステムにトラブルが発生し、航空便の欠航や遅延が相次いだ影響で、航空機で輸送する郵便物や宅配便「ゆうパック」の配達が一部地域で遅れる見込みだと発表し"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "Claudeで暗号解読手法開発 禁止",
+      "link": "https://news.yahoo.co.jp/pickup/6605617?source=rss",
+      "published": "12/09 17:44",
+      "source": "Yahoo!ニュース",
+      "summary": "米Anthropicは12月8日（現地時間）、広く使われる暗号を破る新たな手法の開発や、既存の解読手法の改良にAI「Claude」を使うことを禁止したと発表した。改定した利用ポリシーは同日から適用し"
+    },
+    {
+      "category": "スポーツ",
+      "title": "天皇杯 J2横浜FCがJ1首位破り8強",
+      "link": "https://news.yahoo.co.jp/pickup/6605645?source=rss",
+      "published": "12/09 22:32",
+      "source": "Yahoo!ニュース",
+      "summary": "◆天皇杯 ▽４回戦 横浜ＦＣ２―２（PK４―３）ＦＣ東京（９日・ニッパツ三ツ沢球技場） Ｊ２の横浜ＦＣはホームでＦＣ東京を２―２で突入したＰＫ戦で勝利し、クラブ史上初めて天皇杯で準々決勝進出を決めた"
+    },
+    {
+      "category": "IT",
+      "title": "全国の空港で手荷物・搭乗ゲートに障害　ANAのシステムに不具合【復旧】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
+      "published": "12/09 19:22",
+      "source": "ITmedia",
+      "summary": "全日本空輸（ANA）の旅客システムに不具合が発生した。空港の手荷物受託システムや搭乗口の改札機などで応答が遅くなり、国内線31便が遅延し、2便が欠航した。障害は収束傾向にあるが、具体的な復旧時期は未定という。"
+    },
+    {
+      "category": "主要",
+      "title": "アレフが資産隠しか 元幹部が証言",
+      "link": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
+      "published": "12/09 23:51",
+      "source": "Yahoo!ニュース",
+      "summary": "地下鉄サリン事件などを引き起こしたオウム真理教。その後継団体「アレフ」で、教祖・松本智津夫元死刑囚の次男とみられる人物が実権を握り、関連会社の資産を教団の資産として報告しないよう信者らに指導していた"
+    },
+    {
+      "category": "社会",
+      "title": "伊達政宗の白装束 逸話は本当?",
+      "link": "https://news.yahoo.co.jp/pickup/6605623?source=rss",
+      "published": "12/09 18:35",
+      "source": "Yahoo!ニュース",
+      "summary": "大河ドラマ「豊臣兄弟！」では、小田原征伐に遅参した伊達政宗が白装束で現れ、死を覚悟していることを伝えた。白装束の逸話は、昭和６２年（１９８７）に放送された大河ドラマ「独眼竜政宗」でも描かれた有名な話"
+    },
+    {
+      "category": "経済",
+      "title": "クロマグロ漁獲枠拡大 安くなる?",
+      "link": "https://news.yahoo.co.jp/pickup/6605634?source=rss",
+      "published": "12/09 20:05",
+      "source": "Yahoo!ニュース",
+      "summary": "“黒いダイヤ”とも呼ばれ、多くの日本人を魅了する「クロマグロ」。日本の漁獲枠が2027年から拡大されることが国際会議で正式決定しました。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "テレビ専用インスタ 日本でも提供",
+      "link": "https://news.yahoo.co.jp/pickup/6605571?source=rss",
+      "published": "12/09 12:14",
+      "source": "Yahoo!ニュース",
+      "summary": "スマホをリモコンとして活用 Instagramは米国時間の8日、テレビ専用アプリを日本でも提供開始すると発表した。このアプリは昨年12月に米国でテストを開始したもので、今回、日本を含む7ヶ国で提供す"
+    },
+    {
+      "category": "スポーツ",
+      "title": "プロ野球助っ人 なぜドミニカ勢増",
+      "link": "https://news.yahoo.co.jp/pickup/6605636?source=rss",
+      "published": "12/09 20:28",
+      "source": "Yahoo!ニュース",
+      "summary": "プロ野球で近年、外国人選手の出身国・地域の勢力図が変わってきている。かつては米国出身者が中心だったが、今年は人口１１００万人超のドミニカ共和国出身が４割弱を占めた。なぜドミニカ勢の日本進出が進んでい"
+    },
+    {
+      "category": "IT",
+      "title": "英国、16歳未満のSNS利用禁止へ　2027年5月から　違反企業には罰金最大37億円",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
+      "published": "12/09 18:06",
+      "source": "ITmedia",
+      "summary": "英政府が2027年5月26日から16歳未満のSNS利用を禁止し、違反したプラットフォームには最大1800万ポンド（約37億6000万円）または全世界の収益の10％相当の罰金が科せられる。"
+    },
+    {
+      "category": "主要",
+      "title": "≠ME新体制14人を披露 展望語る",
+      "link": "https://news.yahoo.co.jp/pickup/6605646?source=rss",
+      "published": "12/09 23:48",
+      "source": "Yahoo!ニュース",
+      "summary": "■≠ME新体制 記者発表会 アイドルグループ・≠ME（ノットイコールミー）が9日、都内で新体制記者発表会を開催した。プロデューサーを務める指原莉乃とともに、きのう発表された新メンバー3人を含めた新体"
+    },
+    {
+      "category": "社会",
+      "title": "出産無償化 妊婦に約2万円給付案",
+      "link": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
+      "published": "12/09 17:38",
+      "source": "Yahoo!ニュース",
+      "summary": "出産費用無償化に向けて政府が検討している新制度の大枠が判明した。分娩の基本料は公的医療保険から1件当たり55万円程度を医療機関に直接支払い、妊婦の負担をなくす。お祝い膳など有料サービスに充てられるよ"
+    },
+    {
+      "category": "経済",
+      "title": "JALとANAのシステム障害が復旧",
+      "link": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
+      "published": "12/09 19:24",
+      "source": "Yahoo!ニュース",
+      "summary": "羽田空港など、国内の複数の空港で起きていた日本航空の搭乗手続きのシステム障害が復旧しました。"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,43 +131,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "横浜・織田翔希 年内に進路決断へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605547?source=rss",
-      "published": "12/09 09:25",
+      "title": "現役ドラフト DeNA関根が燕へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605618?source=rss",
+      "published": "12/09 17:51",
       "source": "Yahoo!ニュース",
-      "summary": "米球界挑戦を表明している横浜高の織田翔希投手（18）が年内に進路を決断する見通しであることが8日、分かった。米球界関係者によれば、「この数週間以内に結論を出すようだ。年内には決めると聞いている」とい"
+      "summary": "9日に現役ドラフトが行われ、ヤクルトはDeNA関根大気外野手（31）を獲得した。同制度は、出場機会に恵まれない選手の移籍を活性化することを目的に、22年12月に初開催。橋本星哉捕手（26）はロッテに"
     },
     {
       "category": "IT",
-      "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
-      "published": "12/09 13:54",
+      "title": "Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数【復旧】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+      "published": "12/09 16:30",
       "source": "ITmedia",
-      "summary": "松井証券は12月4日、楽天証券からの11月の国内株移管額が、1?11月の単月平均の6倍弱に上っていると、ITmedia NEWSの取材に対し明らかにした。"
+      "summary": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。"
     },
     {
       "category": "主要",
-      "title": "皇室典範 元宮内庁研究職の見解",
-      "link": "https://news.yahoo.co.jp/pickup/6605579?source=rss",
-      "published": "12/09 12:44",
+      "title": "北村総一朗さん死去 追悼の投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6605648?source=rss",
+      "published": "12/09 22:42",
       "source": "Yahoo!ニュース",
-      "summary": "宮内庁書陵部で2019年から2023年にかけて編修課長を務めた 鹿内浩胤氏 が、月刊「文藝春秋」1月号（12月10日発売）に寄稿。10月24日に施行された改正皇室典範について「2つの重大な構造的欠陥"
+      "summary": "【あなたの考えや体験を、コメント欄にお書きください】「踊る大捜査線」の湾岸署署長役など、数々の役柄で親しまれた俳優の北村総一朗さんが亡くなりました。皆さんの心に残っている北村さんの出演作や役柄はあり"
     },
     {
       "category": "社会",
-      "title": "消費減税 与党「逆転可決」の構え",
-      "link": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
-      "published": "12/09 08:26",
+      "title": "13日を超える連続勤務 規制方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
+      "published": "12/09 17:04",
       "source": "Yahoo!ニュース",
-      "summary": "消費税減税関連法案は、現在審議中の参院特別委員会で与党が過半数に満たず、野党の賛同も見込めないため、否決される公算が大きくなっている。"
+      "summary": "48日連続の勤務が可能になっている現在の労働基準法を見直し、原則13日を超える連続勤務を規制する方針であることが厚生労働省への取材で分かりました。今後、具体的な制度を議論し、労働基準法を改正する方針"
     },
     {
       "category": "経済",
-      "title": "丸源ラーメン フードコート狙う訳",
-      "link": "https://news.yahoo.co.jp/pickup/6605566?source=rss",
-      "published": "12/09 12:17",
+      "title": "いなば猫用フード かび毒を検出",
+      "link": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
+      "published": "12/09 18:39",
       "source": "Yahoo!ニュース",
-      "summary": "物語コーポレーションが展開する「丸源ラーメン」は12月15日、岐阜県本巣市のモレラ岐阜に全国初となるフードコート店舗をオープンする。一方、業績好調の「どうとんぼり神座」もフードコートへの出店を進めてお"
+      "summary": "農林水産省が11月27日に公表したペットフードの検査結果で、いなばペットフードの猫用フードから、国の基準値（1μg/g）の2倍を超える2.1μg/gのかび毒「デオキシニバレノール」が検出されたことが"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,27 +179,27 @@
     },
     {
       "category": "スポーツ",
-      "title": "錣山部屋にトリリンガル15歳入門",
-      "link": "https://news.yahoo.co.jp/pickup/6605529?source=rss",
-      "published": "12/09 06:10",
+      "title": "現役ドラフト 12球団の獲得一覧",
+      "link": "https://news.yahoo.co.jp/pickup/6605615?source=rss",
+      "published": "12/09 17:48",
       "source": "Yahoo!ニュース",
-      "summary": "大相撲の錣山親方（元小結豊真将）が８日、茨城・古河市の市立古河第二中学を訪れ、同校３年の早川來兎（１５）の入門会見を行った。来年３月に行われる春場所の新弟子検査を受ける予定。"
+      "summary": "出場機会に恵まれない選手を他球団が獲得するＮＰＢの第５回「現役ドラフト」が９日、オンライン（非公開）で実施された。"
     },
     {
       "category": "IT",
-      "title": "SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
-      "published": "12/09 13:53",
+      "title": "不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
+      "published": "12/09 16:22",
       "source": "ITmedia",
-      "summary": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。"
+      "summary": "10日に事前購入した客には「お持ち帰りポップコーン」をプレゼントする。"
     },
     {
       "category": "主要",
-      "title": "「闇ジビエ」横行 業界団体も懸念",
-      "link": "https://news.yahoo.co.jp/pickup/6605577?source=rss",
-      "published": "12/09 12:29",
+      "title": "三原則 緊急時の核持ち込み容認へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+      "published": "12/09 22:16",
       "source": "Yahoo!ニュース",
-      "summary": "ことし、関西でも人の住む地域で出没が相次いだクマやイノシシなどの野生動物は、厄介者として扱われることも多い存在です。"
+      "summary": "政府が年内に改定する国家安全保障戦略のうち、核政策の基本方針「非核三原則」に関する記述の原案が判明した。核兵器の持ち込みを巡り、一時寄港や領域の通過を認めなければ、国民の生命、身体、財産や日本の領域"
     },
     {
       "category": "社会",
@@ -115,11 +211,11 @@
     },
     {
       "category": "経済",
-      "title": "ナンジャタウン 休園延長で謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6605573?source=rss",
-      "published": "12/09 12:02",
+      "title": "三井住友信託銀 5年ルール廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
+      "published": "12/09 13:57",
       "source": "Yahoo!ニュース",
-      "summary": "2日より臨時休園中のナンジャタウンは9日、施設改修工事の過程で安全管理上の問題が確認されたことを受け、安全を万全に期するため、休園期間を延長することを発表した。"
+      "summary": "三井住友信託銀行は、住宅ローン（変動型）の毎月の返済額を5年間据え置く「5年ルール」と、5年後の返済額の引き上げをそれまでの1.25倍に抑える「125%ルール」の適用を、2027年6月以降の新たな融"
     },
     {
       "category": "AI・テクノロジー",
@@ -131,27 +227,27 @@
     },
     {
       "category": "スポーツ",
-      "title": "元中日ブライト健太氏 うつ病語る",
-      "link": "https://news.yahoo.co.jp/pickup/6605518?source=rss",
-      "published": "12/08 21:55",
+      "title": "張本勲さんお別れ会に王貞治氏",
+      "link": "https://news.yahoo.co.jp/pickup/6605597?source=rss",
+      "published": "12/09 16:03",
       "source": "Yahoo!ニュース",
-      "summary": "現役を引退した元中日のブライト健太氏が８日、名古屋市の中京テレビ本社でトークイベントを行い、約２００人のファンに近況を報告した。９月３０日に戦力外通告を受け、１０月１５日にＳＮＳで引退を報告。同時に"
+      "summary": "巨人などで活躍し、今年９月９日に８６歳で死去した張本勲さんの「お別れの会」が９日、都内のホテルで開催された。プロ野球歴代最多の通算３０８５安打を記録した「安打製造機」で、引退後は球界のご意見番として"
     },
     {
       "category": "IT",
-      "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
-      "published": "12/09 12:00",
+      "title": "国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+      "published": "12/09 15:56",
       "source": "ITmedia",
-      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
+      "summary": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。"
     },
     {
       "category": "主要",
-      "title": "NHK 訪問の中止も含め効率性検証",
-      "link": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
-      "published": "12/09 12:15",
+      "title": "私的訓練 3尉の遺族ら「つらい」",
+      "link": "https://news.yahoo.co.jp/pickup/6605643?source=rss",
+      "published": "12/09 22:08",
       "source": "Yahoo!ニュース",
-      "summary": "NHKの古賀信行経営委員長は8日の参院総務委員会で、受信契約を結ぶための戸別訪問営業の外部委託を9月に再開したことについて「やめることも含めて（再開から）半年後に決めるというのが執行部の態度だ」と述"
+      "summary": "陸上自衛隊の3等陸尉が9月、長野県松本市の山中であった私的な訓練に参加後、死亡した事件で、3尉の遺族と代理人弁護士が9日夜、東京都内で記者会見した。遺族らは、「全身傷だらけで、かわいそうで仕方ない」"
     },
     {
       "category": "社会",
@@ -163,11 +259,11 @@
     },
     {
       "category": "経済",
-      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
-      "published": "12/08 23:03",
+      "title": "「闇ジビエ」横行 業界団体も懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6605577?source=rss",
+      "published": "12/09 12:29",
       "source": "Yahoo!ニュース",
-      "summary": "コース時間100分のカニ食べ放題が開始30分で一方的に終了 しゃぶしゃぶ専門チェーン「しゃぶ葉」のカニ食べ放題コースで、在庫不足により追加注文ができず、返金もされなかったというSNS投稿がネット上で"
+      "summary": "ことし、関西でも人の住む地域で出没が相次いだクマやイノシシなどの野生動物は、厄介者として扱われることも多い存在です。"
     },
     {
       "category": "AI・テクノロジー",
@@ -179,35 +275,35 @@
     },
     {
       "category": "スポーツ",
-      "title": "SB 広島からFAの森下暢仁を獲得",
-      "link": "https://news.yahoo.co.jp/pickup/6605460?source=rss",
-      "published": "12/08 12:03",
+      "title": "立命館守山高アメフト部 活動停止",
+      "link": "https://news.yahoo.co.jp/pickup/6605594?source=rss",
+      "published": "12/09 15:37",
       "source": "Yahoo!ニュース",
-      "summary": "球団発表 ソフトバンクは8日、広島から国内フリーエージェント（FA）権を行使していた森下暢仁投手を獲得したと発表した。背番号は広島時代と同じ「18」。今オフのFA市場で注目を集めた29歳右腕は、来季"
+      "summary": "立命館守山高校（滋賀・守山市）は９日、強豪として知られるアメリカンフットボール部で、複数の部員が飲酒やパチンコ店への出入りを繰り返していたとして、部の活動を無期限で停止したと発表しました。１３日に出"
     },
     {
       "category": "IT",
-      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-      "published": "12/09 12:00",
+      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "published": "12/09 15:27",
       "source": "ITmedia",
-      "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
+      "summary": ""
     },
     {
       "category": "主要",
-      "title": "テレビ専用インスタ 日本でも提供",
-      "link": "https://news.yahoo.co.jp/pickup/6605571?source=rss",
-      "published": "12/09 12:14",
+      "title": "8階から誤って転落したか 6歳死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
+      "published": "12/09 21:07",
       "source": "Yahoo!ニュース",
-      "summary": "スマホをリモコンとして活用 Instagramは米国時間の8日、テレビ専用アプリを日本でも提供開始すると発表した。このアプリは昨年12月に米国でテストを開始したもので、今回、日本を含む7ヶ国で提供す"
+      "summary": "9日午前10時半ごろ、横浜市中区曙町のマンションで「ビルの前で（子どもが）うつぶせで倒れている」と車両で通行していた男性から110番通報があった。神奈川県警伊勢佐木署によると、マンションに住んでいる"
     },
     {
-      "category": "社会",
-      "title": "関文科相側 寄付金巡り記載不一致",
-      "link": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
-      "published": "12/08 22:30",
+      "category": "経済",
+      "title": "江東区に巨大DC計画 住民ら不安",
+      "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
+      "published": "12/09 10:40",
       "source": "Yahoo!ニュース",
-      "summary": "関芳弘文部科学相が2021年衆院選に際し、自身が代表の自民党支部から受領したとしていた寄付金500万円が、支部の政治資金収支報告書に記載されていないことが8日分かった。選挙運動費用収支報告書には記載"
+      "summary": "AI需要やクラウドサービスの拡大を背景に、全国各地でデータセンターの新設計画が相次いでいるが、一部地域では事業者と周辺住民との間で紛争が起きている。最近でも2026年3月に、千葉県印西市の千葉ニュー"
     },
     {
       "category": "AI・テクノロジー",
@@ -219,35 +315,35 @@
     },
     {
       "category": "スポーツ",
-      "title": "大谷のアニメカード 1億円超落札",
-      "link": "https://news.yahoo.co.jp/pickup/6605453?source=rss",
-      "published": "12/08 11:43",
+      "title": "横浜・織田翔希 年内に進路決断へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605547?source=rss",
+      "published": "12/09 09:25",
       "source": "Yahoo!ニュース",
-      "summary": "衝撃価格で落札されたアニメ風カード ドジャースの大谷翔平投手のカードが、また新たな歴史を生み出した。米大手ベースボールカード会社「Topps（トップス）」が7日（日本時間8日）、X（旧ツイッター）を"
+      "summary": "米球界挑戦を表明している横浜高の織田翔希投手（18）が年内に進路を決断する見通しであることが8日、分かった。米球界関係者によれば、「この数週間以内に結論を出すようだ。年内には決めると聞いている」とい"
     },
     {
       "category": "IT",
-      "title": "Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
-      "published": "12/09 11:32",
+      "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "published": "12/09 14:33",
       "source": "ITmedia",
-      "summary": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。"
+      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。"
     },
     {
       "category": "主要",
-      "title": "浜岡原発データ不正「最も深刻」",
-      "link": "https://news.yahoo.co.jp/pickup/6605570?source=rss",
-      "published": "12/09 12:06",
+      "title": "都築が芸能界引退 相方2人が声明",
+      "link": "https://news.yahoo.co.jp/pickup/6605638?source=rss",
+      "published": "12/09 20:46",
       "source": "Yahoo!ニュース",
-      "summary": "中部電力・浜岡原発のデータ改ざん問題を巡り、9日、原子力規制庁は不正の深刻度について、4段階のうち最も重い評価の「重大な事態」とする方針を示しました。"
+      "summary": "ワタナベエンターテインメントは9日、謹慎処分中のお笑いトリオ「四千頭身」都築拓紀（29）について、本人の申し出により芸能界を引退するとを発表した。相方の後藤拓実、石橋遼大のコメントも発表され、今後は"
     },
     {
-      "category": "社会",
-      "title": "扶養家族数応じ医療保険料増 検討",
-      "link": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
-      "published": "12/08 21:39",
+      "category": "経済",
+      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+      "published": "12/08 23:03",
       "source": "Yahoo!ニュース",
-      "summary": "会社員や公務員の公的医療保険料を巡り、扶養する家族の人数に応じて増額できるようにする制度の導入を厚生労働省が検討していることが分かった。単身者らを減額することが可能となる。実施の要否や増額幅は、健康"
+      "summary": "コース時間100分のカニ食べ放題が開始30分で一方的に終了 しゃぶしゃぶ専門チェーン「しゃぶ葉」のカニ食べ放題コースで、在庫不足により追加注文ができず、返金もされなかったというSNS投稿がネット上で"
     },
     {
       "category": "AI・テクノロジー",
@@ -259,11 +355,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "伊藤光氏 コーチ補佐でDeNA復帰",
-      "link": "https://news.yahoo.co.jp/pickup/6605456?source=rss",
-      "published": "12/08 11:43",
+      "title": "錣山部屋にトリリンガル15歳入門",
+      "link": "https://news.yahoo.co.jp/pickup/6605529?source=rss",
+      "published": "12/09 06:10",
       "source": "Yahoo!ニュース",
-      "summary": "ＤｅＮＡは８日、今季楽天に所属し、今季限りで現役引退を表明した伊藤光氏が、２軍野手育成コーチ補佐に就任することを発表した。"
+      "summary": "大相撲の錣山親方（元小結豊真将）が８日、茨城・古河市の市立古河第二中学を訪れ、同校３年の早川來兎（１５）の入門会見を行った。来年３月に行われる春場所の新弟子検査を受ける予定。"
+    },
+    {
+      "category": "IT",
+      "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
+      "published": "12/09 13:54",
+      "source": "ITmedia",
+      "summary": "松井証券は12月4日、楽天証券からの11月の国内株移管額が、1?11月の単月平均の6倍弱に上っていると、ITmedia NEWSの取材に対し明らかにした。"
+    },
+    {
+      "category": "IT",
+      "title": "SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "published": "12/09 13:53",
+      "source": "ITmedia",
+      "summary": "SBI証券が、他社からの国内株移管額が急増しているとITmedia NEWSの取材に対し明らかにした。"
+    },
+    {
+      "category": "IT",
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "published": "12/09 12:00",
+      "source": "ITmedia",
+      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。"
+    },
+    {
+      "category": "IT",
+      "title": "企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "published": "12/09 12:00",
+      "source": "ITmedia",
+      "summary": "米カーネギーメロン大学やJetBrains、米カリフォルニア大学アーバイン校に所属する研究者らが発表した論文「The AI Era’s Lines of Code? A Case Study on What an Engineer’s Token Spend Measures」は、AIコーディングエージェントにおけるエンジニアのトークン消費量と、コミット数で測った成果との関係を検証した研究報告だ。"
     },
     {
       "category": "IT",
@@ -274,68 +402,12 @@
       "summary": "対象期間は2008年から2026年で、ゲスト購入の顧客や退会済みの顧客も含む。"
     },
     {
-      "category": "主要",
-      "title": "「私的訓練」で死亡 遺族が会見へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605565?source=rss",
-      "published": "12/09 11:53",
-      "source": "Yahoo!ニュース",
-      "summary": "長野県松本市の山中で陸上自衛隊の隊員らによる私的な「訓練」に参加した20代の男性3等陸尉が死亡した事件で、この3尉の遺族4人が9日午後7時から東京都内で記者会見する。代理人弁護士が9日、明らかにした"
-    },
-    {
-      "category": "社会",
-      "title": "「私的訓練」で死亡 陸幕長が言及",
-      "link": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
-      "published": "12/08 16:26",
-      "source": "Yahoo!ニュース",
-      "summary": "荒井陸上幕僚長は8日午後の記者会見で、複数の隊員が「私的な訓練」を行い、参加した20代の隊員が死亡したことについて、「隊員のご冥福を心よりお祈り申し上げる」とした上で、「捜査中かどうかも含め答えを差"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "KARTE 情報流出2億件超す可能性",
-      "link": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
-      "published": "12/08 15:59",
-      "source": "Yahoo!ニュース",
-      "summary": "新興ＩＴ企業「プレイド」（東京）が手がけるマーケティング支援サービス「ＫＡＲＴＥ（カルテ）」の不正アクセスの被害が広がっている。流出した利用者情報は計２億件を超える可能性があり、今秋以降、相次ぐ情報"
-    },
-    {
-      "category": "スポーツ",
-      "title": "SNSで炎上の小園海斗 記者の思い",
-      "link": "https://news.yahoo.co.jp/pickup/6605442?source=rss",
-      "published": "12/08 09:04",
-      "source": "Yahoo!ニュース",
-      "summary": "今季、球界を揺るがせた「ゾンビたばこ」事件。一連の騒動を経て、広島を戦力外となっていたWBC代表・小園海斗のロッテ入団が発表された。紆余曲折を経ての新チームへの加入を、高校時代から小園を知る記者はど"
-    },
-    {
       "category": "IT",
       "title": "モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
       "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
       "published": "12/09 09:15",
       "source": "ITmedia",
       "summary": "氏名や住所、暗号化されたログインパスワード、クレジットカード番号の一部などが含まれる。"
-    },
-    {
-      "category": "主要",
-      "title": "江東区に巨大DC計画 住民ら不安",
-      "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
-      "published": "12/09 10:40",
-      "source": "Yahoo!ニュース",
-      "summary": "AI需要やクラウドサービスの拡大を背景に、全国各地でデータセンターの新設計画が相次いでいるが、一部地域では事業者と周辺住民との間で紛争が起きている。最近でも2026年3月に、千葉県印西市の千葉ニュー"
-    },
-    {
-      "category": "スポーツ",
-      "title": "U17W杯 日本は2大会連続8強敗退",
-      "link": "https://news.yahoo.co.jp/pickup/6605426?source=rss",
-      "published": "12/08 06:12",
-      "source": "Yahoo!ニュース",
-      "summary": "【FIFA U-17ワールドカップ2026】U-17日本代表 0－1 U-17フランス代表（日本時間12月7日／アスパイア・ゾーン ピッチ5） U-17日本代表は12月7日、「FIFA U-17ワー"
-    },
-    {
-      "category": "IT",
-      "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-      "published": "12/09 08:45",
-      "source": "ITmedia",
-      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。"
     },
     {
       "category": "IT",
@@ -392,46 +464,6 @@
       "published": "12/08 18:07",
       "source": "ITmedia",
       "summary": "調査会社のＭＭ総研が12月8日、2026年に国内の組織から漏えいした。もしくはその可能性がある情報の数が、25年比で13.4倍近くに増えているとのリサーチ結果を発表した。22年は890万件、23年は1588万件、24年は2358万件、25年は4953万件だったところ、26年は11月末時点で6億6596万件に上った。"
-    },
-    {
-      "category": "IT",
-      "title": "AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
-      "published": "12/08 16:40",
-      "source": "ITmedia",
-      "summary": "スマートバンクは12月8日、ウォレットアプリ「ワンバンク」で、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供を始めた。開発のきっかけや、AIによる意図しない購入への備えを同社に聞いた。"
-    },
-    {
-      "category": "IT",
-      "title": "「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
-      "published": "12/08 13:20",
-      "source": "ITmedia",
-      "summary": "スリコやチャオパニックなど多数のブランドを展開するパル社の通販サイト「PAL CLOSET」に不正アクセス。退会者を含む会員情報約960万件（うち約408万件は注文情報）が外部へ流出した。"
-    },
-    {
-      "category": "IT",
-      "title": "楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
-      "published": "12/08 12:26",
-      "source": "ITmedia",
-      "summary": "ダークウェブでは、国内外の大手企業から「情報を盗んだ」と称して、真偽不明のデータを売り出す投稿が後を絶たない。"
-    },
-    {
-      "category": "IT",
-      "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
-      "published": "12/08 12:19",
-      "source": "ITmedia",
-      "summary": "Anthropicのダリオ・アモデイCEOは、中国を含む世界規模でのAI開発の一時停止が検証可能な形で実現するなら賛成する考えをXで示した。ただ実現性は極めて低いとし、民主主義国の法規制や対中輸出規制を組み合わせた開発の減速を改めて提案。安全規制への姿勢を巡る批判にも反論し、立法への積極関与を表明した。"
-    },
-    {
-      "category": "IT",
-      "title": "「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
-      "published": "12/08 12:00",
-      "source": "ITmedia",
-      "summary": "米マサチューセッツ工科大学（MIT）とMicrosoft Researchに所属する研究者らが発表した論文「AI-Assisted Programming and Labor Demand」は、AIコーディング支援ツールの企業導入が、技術職の採用や雇用構造に与える因果効果を分析した研究報告だ。"
     }
   ],
   "errors": [
