@@ -1,29 +1,77 @@
 {
-  "updated": "2026-12-15T23:18:12.612451+00:00",
+  "updated": "2026-12-16T10:19:39.032285+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "日米首脳が会談 G20で首相訪米中",
-      "link": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
-      "published": "12/16 08:02",
+      "title": "「マキバオー」新作アニメが決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606479?source=rss",
+      "published": "12/16 18:42",
       "source": "Yahoo!ニュース",
-      "summary": "G20首脳会議に合わせてアメリカを訪問中の高市総理大臣は、米中首脳会談を前にトランプ大統領と会談しました。"
+      "summary": "つの丸原作によるTVアニメ「みどりのマキバオー」の放送30周年を記念した新作アニメの制作が決定。これに合わせ、“30周年記念ビジュアル”も公開された。"
     },
     {
       "category": "社会",
-      "title": "3尉死亡 陸自トップが対応を釈明",
-      "link": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
-      "published": "12/15 22:36",
+      "title": "妻の事故時SP不在は防衛相の判断",
+      "link": "https://news.yahoo.co.jp/pickup/6606480?source=rss",
+      "published": "12/16 19:16",
       "source": "Yahoo!ニュース",
-      "summary": "長野県松本市の山中で行われた陸上自衛隊員らによる私的な「訓練」後に20歳代の3等陸尉の男性が死亡した事件で、陸自トップの荒井正芳陸上幕僚長は15日、事件直後の対応について「格闘技等を含む部外のイベン"
+      "summary": "小泉進次郎防衛相（45）の妻でフリーアナウンサーの滝川クリステル（49）が運転する車が長男（6）と警備員の男性をはねた事故。当時、小泉氏のSPが同行していなかった問題を巡り、SPの不在は小泉氏の判断"
     },
     {
       "category": "経済",
-      "title": "ローソン アバター接客を大幅増へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
-      "published": "12/16 00:20",
+      "title": "勤務時間外の連絡制限 実現する?",
+      "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
+      "published": "12/16 19:09",
       "source": "Yahoo!ニュース",
-      "summary": "ローソンが、コンビニ店内のモニターを通じてリモート勤務のスタッフが対応する「アバター接客」を2028年2月までに全国で千店程度への拡大を目指す方針であることが15日、分かった。現行の約180店から5"
+      "summary": "勤務時間外の業務連絡を制限する「つながらない権利」について、厚生労働省は12月9日の審議会で、企業に連絡ルールの明確化を求める指針（ガイドライン）案を示した。経営側も賛成しており、実現の公算は大きい。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "EU AIによる解雇禁止へ法案提案",
+      "link": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
+      "published": "12/16 11:52",
+      "source": "Yahoo!ニュース",
+      "summary": "欧州連合（EU）の行政を担う欧州委員会は15日、AI（人工知能）による解雇の禁止などを盛り込んだクオリティージョブ法案を提案した。デジタル技術による労働管理が強まっていることに対応し、働き手を守る。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "湘南乃海「義兄弟対決」が実現",
+      "link": "https://news.yahoo.co.jp/pickup/6606473?source=rss",
+      "published": "12/16 18:08",
+      "source": "Yahoo!ニュース",
+      "summary": "大相撲の冬巡業が16日、埼玉・蓮田市で行われ、東十両6枚目の湘南乃海（28＝高田川）が義兄となる佐田の海（39＝境川）と対戦した。花相撲で顔を合わせ、寄り切った。"
+    },
+    {
+      "category": "IT",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "published": "12/16 12:29",
+      "source": "ITmedia",
+      "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。"
+    },
+    {
+      "category": "主要",
+      "title": "DeNA大貫「頭真っ白」育成打診時",
+      "link": "https://news.yahoo.co.jp/pickup/6606474?source=rss",
+      "published": "12/16 18:23",
+      "source": "Yahoo!ニュース",
+      "summary": "ＤｅＮＡ・大貫晋一投手が１６日、横浜スタジアムで契約更改し６３００万円から減額制限（１億円以下は２５％）を超える約７０％減の年俸１９００万円でサインした。２３年の８８００万円から４年連続となるダウン"
+    },
+    {
+      "category": "社会",
+      "title": "クマ対策 狩猟税免除の対象拡大へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606471?source=rss",
+      "published": "12/16 17:54",
+      "source": "Yahoo!ニュース",
+      "summary": "クマによる人身被害が増加する中、政府、与党が緊急銃猟や被害防止のために捕獲を行うハンターが納める「狩猟税」を免除する特例措置を新設する方針であることが16日、関係者への取材で分かった。5年間の時限的"
+    },
+    {
+      "category": "経済",
+      "title": "日本郵政社長 親子合併案に言及",
+      "link": "https://news.yahoo.co.jp/pickup/6606469?source=rss",
+      "published": "12/16 17:49",
+      "source": "Yahoo!ニュース",
+      "summary": "日本郵政の根岸一行社長は16日の記者会見で、政府内で議論されている日本郵便との親子合併案について「こちらから求めるというより、決まったものには適切に対応する姿勢だ」と強調した。"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,43 +83,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "ゴルフや馬術 32年五輪で除外危機",
-      "link": "https://news.yahoo.co.jp/pickup/6606389?source=rss",
-      "published": "12/16 06:22",
+      "title": "りくりゅう プロポーズは「ない」",
+      "link": "https://news.yahoo.co.jp/pickup/6606455?source=rss",
+      "published": "12/16 16:34",
       "source": "Yahoo!ニュース",
-      "summary": "2032年ブリスベン・オリンピック（五輪）で、ゴルフやホッケー、馬術などが除外される可能性が出てきた。"
+      "summary": "２月のミラノ・コルティナ五輪のフィギュアスケート・ペアで日本史上初の金メダルを獲得した三浦璃来さん（２４）と木原龍一さん（３４）が１６日、結婚したことをＳＮＳで発表した。同日、ＹｏｕＴｕｂｅチャンネ"
     },
     {
       "category": "IT",
-      "title": "コーセー、顧客の氏名や肌年齢など漏えい　オンラインカウンセリングサービスに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/",
-      "published": "12/16 07:47",
+      "title": "「年賀状離れ」加速か　2027年は企業の約7割が「出さない」　個人情報リスク懸念も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
+      "published": "12/16 12:08",
       "source": "ITmedia",
-      "summary": "利用者の氏名やメールアドレス、肌解析に使った画像や肌年齢などが漏えいした。"
+      "summary": "東京商工リサーチが4935社を対象に実施した調査で、2027年の年賀状を出す企業は32.6％、出さない理由は「必要性を感じないから」（54.3％）が最多だった。"
     },
     {
       "category": "主要",
-      "title": "一部自衛官の「私的訓練」常態化",
-      "link": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
-      "published": "12/16 07:52",
+      "title": "子が夜泣き 眠れぬ母が集うカフェ",
+      "link": "https://news.yahoo.co.jp/pickup/6606478?source=rss",
+      "published": "12/16 18:14",
       "source": "Yahoo!ニュース",
-      "summary": "長野県松本市の山中で９月、陸上自衛隊員らの「私的訓練」で２０歳代の男性３等陸尉が死亡した。読売新聞の取材では、一部の自衛官の間で民間の私的訓練への参加が常態化していることが確認された。こうした訓練は"
+      "summary": "子どもの夜泣きで、親も泣きたくなる夜があります。 抱っこしても、授乳しても、泣きやまない。 家族が寝静まった深夜、誰にも頼れず、ひとりで子どもと向き合う時間。「母親だから、自分が頑張らなければ」そん"
     },
     {
       "category": "社会",
-      "title": "維新 非核三原則「堅持」案に反発",
-      "link": "https://news.yahoo.co.jp/pickup/6606364?source=rss",
-      "published": "12/15 21:14",
+      "title": "奨学金利率上昇 想定外の返済負担",
+      "link": "https://news.yahoo.co.jp/pickup/6606456?source=rss",
+      "published": "12/16 16:29",
       "source": "Yahoo!ニュース",
-      "summary": "年内に予定する安保3文書の改定をめぐり、日本維新の会は非核三原則を「政策上の方針として堅持する」とした政府案に反発しました。"
+      "summary": "日本学生支援機構の提供する奨学金の利率が上昇している。日銀の利上げなどを受け、長期金利が上がっているためだ。「超低金利」が終わるとは思わず数年前に利用を決め、高い利率で返済が始まる大学生を苦しめる事"
     },
     {
       "category": "経済",
-      "title": "就航わずか3年 トキエア経営破綻",
-      "link": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
-      "published": "12/15 23:57",
+      "title": "韓国訪日客 初の年間1千万人超え",
+      "link": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
+      "published": "12/16 17:24",
       "source": "Yahoo!ニュース",
-      "summary": "新潟空港（新潟市）を拠点とする独立系の地域航空会社「トキエア」（同）は１５日、民事再生法の適用を東京地裁に申請した。利用率が伸び悩み、就航からわずか約３年で経営破綻した。負債総額は約９３億円。今後は"
+      "summary": "日本政府観光局は16日、今年1～11月の訪日外国人客（インバウンド）を発表した。韓国人客が初めて1千万人を突破し、国・地域別で過去最高だった中国の年間記録も塗り替えた。"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,43 +131,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "織田 松井監督と対面後の胸中語る",
-      "link": "https://news.yahoo.co.jp/pickup/6606388?source=rss",
-      "published": "12/16 06:09",
+      "title": "香川真司が手術 C大阪また痛手",
+      "link": "https://news.yahoo.co.jp/pickup/6606449?source=rss",
+      "published": "12/16 15:35",
       "source": "Yahoo!ニュース",
-      "summary": "今秋のドラフト会議で巨人から1位指名を受けた横浜高校の織田翔希（18）が14日、巨人・松井秀喜監督（52）らとの面談を終え、TBSのインタビューに応じた。アメリカ挑戦を表明してから約2か月、揺れる胸"
+      "summary": "J1・C大阪は16日、元日本代表MF香川真司(37)が左腓骨筋腱脱臼のため手術を受けたことを発表した。 クラブは「香川真司選手が負傷した箇所の手術を行いましたので、お知らせいたします」と報告。左腓骨"
     },
     {
       "category": "IT",
-      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "published": "12/16 07:37",
+      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "published": "12/16 12:01",
       "source": "ITmedia",
-      "summary": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。"
+      "summary": "プログラミング未経験の税理士がAIで記帳ツールを約1カ月で自作した。稼働後は不具合が相次ぎ、7月だけで修正や改善に約100時間。“保守地獄”に陥っても手入力に戻らなかった理由と立て直しの過程を聞いた。"
     },
     {
       "category": "主要",
-      "title": "ワトフォード次期監督 森保氏浮上",
-      "link": "https://news.yahoo.co.jp/pickup/6606397?source=rss",
-      "published": "12/16 07:50",
+      "title": "アスベスト労災認定 年千人超続く",
+      "link": "https://news.yahoo.co.jp/pickup/6606472?source=rss",
+      "published": "12/16 18:07",
       "source": "Yahoo!ニュース",
-      "summary": "サッカー日本代表の森保一監督（５８）が、イングランド２部（チャンピオンシップ）ワトフォードの次期監督候補に浮上していることが１５日、わかった。１８８１年に創設され１４５年の歴史を誇る同クラブには、日"
+      "summary": "建設現場や工場でアスベスト（石綿）を吸って肺がんや中皮腫などになり、2025年度に労災認定された人は前年度より18.1%多い1346人だった。石綿肺も合わせると計1396人。厚生労働省が16日発表し"
     },
     {
       "category": "社会",
-      "title": "蓮池透さん死去 家族会元事務局長",
-      "link": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
-      "published": "12/15 21:09",
+      "title": "EV車の重さに応じ税負担増 方針",
+      "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
+      "published": "12/16 15:14",
       "source": "Yahoo!ニュース",
-      "summary": "北朝鮮による拉致被害者の蓮池薫さんの兄、蓮池透（はすいけ・とおる）さんが亡くなったことがわかりました。71歳でした。"
+      "summary": "政府・与党は、電気自動車（ＥＶ）やプラグインハイブリッド車（ＰＨＶ）などについて、２０２８年５月から車体の重さに応じて税負担を増やす方針を固めた。自動車重量税の特例加算分として、最大年９４００円を上"
     },
     {
       "category": "経済",
-      "title": "森永製菓 おっとっとなど値上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6606383?source=rss",
-      "published": "12/15 23:45",
+      "title": "塩パン 韓国スタイルで再ブーム",
+      "link": "https://news.yahoo.co.jp/pickup/6606462?source=rss",
+      "published": "12/16 17:20",
       "source": "Yahoo!ニュース",
-      "summary": "森永製菓は15日、「おっとっと」や「チョコモナカジャンボ」を含む菓子や食品、アイスなど計75品目を来年2月1日出荷分から約3～16％値上げすると発表した。原材料費や包装資材費、物流費の上昇が要因。"
+      "summary": "生地でバターを巻き込み表面に塩をのせて焼き上げた「塩パン」。約20年前に愛媛県で誕生して以来さまざまな進化を遂げ、イマ再びブームが到来しています。"
     },
     {
       "category": "AI・テクノロジー",
@@ -131,43 +179,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "ニューイヤー駅伝 エントリー発表",
-      "link": "https://news.yahoo.co.jp/pickup/6606369?source=rss",
-      "published": "12/15 21:56",
+      "title": "りくりゅう結婚 温かく見守って",
+      "link": "https://news.yahoo.co.jp/pickup/6606410?source=rss",
+      "published": "12/16 09:53",
       "source": "Yahoo!ニュース",
-      "summary": "12月15日、日本実業団陸上競技連合は、第71回全日本実業団対抗駅伝（ニューイヤー駅伝／2027年1月1日）のエントリー選手を発表した。"
+      "summary": "２月のミラノ・コルティナ五輪のフィギュアスケート・ペアで日本史上初の金メダルを獲得した三浦璃来さん（２４）と木原龍一さん（３４）が１６日、結婚したことを発表した。"
     },
     {
       "category": "IT",
-      "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩　.NET Framework脆弱性「NemesIIS」悪用され",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
-      "published": "12/16 06:55",
+      "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "published": "12/16 12:00",
       "source": "ITmedia",
-      "summary": "件数など詳細は非公表。「攻撃の試み、早い段階で検知し封じ込めた」ともアピールしている。"
+      "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。"
     },
     {
       "category": "主要",
-      "title": "ろくでなしBLUES外伝 来年連載へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606391?source=rss",
-      "published": "12/16 07:25",
+      "title": "無料でPC配布した「電脳村」の今",
+      "link": "https://news.yahoo.co.jp/pickup/6606468?source=rss",
+      "published": "12/16 17:54",
       "source": "Yahoo!ニュース",
-      "summary": "漫画『ろくでなしBLUES』（作者：森田まさのり）の新作となる外伝エピソード『ろくでなしBLUES ─鬼葛─』（おにかずら）が、2027年2月17日発売の『グランドジャンプ』6号より連載されることが"
+      "summary": "３０年前、パソコンを希望する世帯に無料配布し、「電脳村」として全国的に知られた富山県の旧山田村（現・富山市）。過疎化にあらがおうとインターネット網を整備し、当時の小渕首相が視察するなどして脚光を浴び"
     },
     {
       "category": "社会",
-      "title": "蓮池透さん死去 蓮池薫さんの兄",
-      "link": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
-      "published": "12/15 18:54",
+      "title": "3尉死亡 防衛相の責任問題が浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6606438?source=rss",
+      "published": "12/16 14:07",
       "source": "Yahoo!ニュース",
-      "summary": "北朝鮮による拉致被害者家族連絡会の元事務局長、蓮池透（はすいけ・とおる）さんが15日、急性大動脈瘤（りゅう）解離のため死去した。71歳。通夜は20日、家族葬が21日、新潟県柏崎市で行われる。通夜の前"
+      "summary": "陸上自衛隊員らの「私的訓練」に参加した3等陸尉が死亡した事件で、防衛省・自衛隊の対応に批判が高まり、小泉進次郎防衛相ら幹部の責任問題に発展する可能性が出てきた。"
     },
     {
       "category": "経済",
-      "title": "雑誌「装苑」定期刊行を終了へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606355?source=rss",
-      "published": "12/15 19:44",
+      "title": "エーザイ 39年ぶりにトップ交代",
+      "link": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
+      "published": "12/16 17:08",
       "source": "Yahoo!ニュース",
-      "summary": "文化学園文化出版局は12月15日、ファッション誌「装苑」の定期刊行を2027年9月号で終えると関係者に知らせた。27年秋に全面リニューアルを予定するデジタルメディア「装苑ONLINE」に一本化する。"
+      "summary": "[東京 １６日 ロイター] - 製薬大手のエー‌ザイは１６日、来年４月１日付で内⁠藤景介専務が最高経営責任者（ＣＥＯ）​に就任すると発表した。トップ‌の交代は３９年ぶりで、現ＣＥＯの内藤晴夫氏は代表‌権の"
     },
     {
       "category": "AI・テクノロジー",
@@ -179,43 +227,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "阪神が優勝旅行へ 佐藤輝明も参加",
-      "link": "https://news.yahoo.co.jp/pickup/6606365?source=rss",
-      "published": "12/15 21:20",
+      "title": "野球の競技人口が減少 募る危機感",
+      "link": "https://news.yahoo.co.jp/pickup/6606406?source=rss",
+      "published": "12/16 09:08",
       "source": "Yahoo!ニュース",
-      "summary": "阪神は１５日、大阪・関西国際空港からの日本航空チャーター便で、ハワイへの優勝旅行に出発した。ポスティングシステムを利用し、米大リーグ・カブスと６年契約を結んだ佐藤輝明内野手（２７）も参加した。"
+      "summary": "プロ野球の今季レギュラーシーズンの入場者数は2717万7247人で、3年連続で最多を更新した。 その人気の陰で、少子化などにより野球の競技人口は減り続けている。プロとアマチュアで構成する日本野球協議"
     },
     {
       "category": "IT",
-      "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
-      "published": "12/15 16:14",
+      "title": "セキュリティ対策で通販サイト閉店→全面刷新へ　ホームセンターのDCM「現行システムは老朽化」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
+      "published": "12/16 11:28",
       "source": "ITmedia",
-      "summary": "国民民主党の玉木雄一郎代表は12月15日、フロンティアAIの開発ペースは米国や中国、ロシアでも制御する必要があるとし、AIを使ったサイバー攻撃への防御体制を党の安全保障政策の柱の1つに挙げた。"
+      "summary": "「現行システムの老朽化および将来的なセキュリティ基準のさらなる高度化に対応する」ため、新サイトに刷新する。"
     },
     {
       "category": "主要",
-      "title": "りくりゅう三浦さん&木原さん結婚",
-      "link": "https://news.yahoo.co.jp/pickup/6606394?source=rss",
-      "published": "12/16 07:23",
+      "title": "歩道のアーケード倒壊 3人下敷き",
+      "link": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
+      "published": "12/16 17:01",
       "source": "Yahoo!ニュース",
-      "summary": "フィギュアスケート・ペアでミラノ・コルティナ五輪金メダルを獲得した「りくりゅう」こと三浦璃来さん（24）、木原龍一さん（34）が16日、それぞれのSNSを更新。結婚したことを発表した。"
+      "summary": "16日午後、兵庫県明石市で歩道に設置されたアーケードが倒壊し、70代～90代の女性3人が下敷きになりました。"
     },
     {
       "category": "社会",
-      "title": "日米中首脳が貿易巡り応酬 G20",
-      "link": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
-      "published": "12/15 15:56",
+      "title": "防衛省の報告巡り首相「反省を」",
+      "link": "https://news.yahoo.co.jp/pickup/6606419?source=rss",
+      "published": "12/16 11:19",
       "source": "Yahoo!ニュース",
-      "summary": "【マイアミ共同】日米欧の先進国に新興国を加えた20カ国・地域首脳会議（G20サミット）が14日、米南部マイアミで2日間の日程で開幕し、経済討議で日米中の首脳が貿易を巡って応酬を繰り広げた。高市早苗首"
+      "summary": "【マイアミ共同】高市早苗首相は15日（日本時間16日）、米南部マイアミで内外記者会見を開き、陸上自衛隊の3等陸尉が私的訓練への参加後に死亡した事件に関し「事実関係を一刻も早く解明して厳正に対処する」"
     },
     {
       "category": "経済",
-      "title": "免許画像流出 パーク24社長が辞任",
-      "link": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
-      "published": "12/15 17:44",
+      "title": "三菱重に下請法違反で勧告 公取委",
+      "link": "https://news.yahoo.co.jp/pickup/6606453?source=rss",
+      "published": "12/16 16:22",
       "source": "Yahoo!ニュース",
-      "summary": "不正アクセスで免許証画像などが大量に流出したカーシェアリングサービス「タイムズカー」を展開するパーク24は15日、西川光一社長（62）が辞任する人事を発表した。来年1月28日付。後任となる実貴孝夫取"
+      "summary": "航空機の製造に使う部品の金型などを委託先に無償で保管させていたことが下請法違反にあたるとして、公正取引委員会は、三菱重工業に再発防止を求める勧告を出しました。"
     },
     {
       "category": "AI・テクノロジー",
@@ -227,43 +275,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "ドアラ更改 食パン620gでサイン",
-      "link": "https://news.yahoo.co.jp/pickup/6606354?source=rss",
-      "published": "12/15 19:31",
+      "title": "ワトフォード次期監督 森保氏浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6606397?source=rss",
+      "published": "12/16 07:50",
       "source": "Yahoo!ニュース",
-      "summary": "中日の球団マスコット・ドアラが１５日、名古屋市内の球団事務所で契約更改交渉に臨み、現状維持の「食パン６２０グラム」でサインした。スケッチブックに「６位なんで」と交渉に“降参”したことを明かした。"
+      "summary": "サッカー日本代表の森保一監督（５８）が、イングランド２部（チャンピオンシップ）ワトフォードの次期監督候補に浮上していることが１５日、わかった。１８８１年に創設され１４５年の歴史を誇る同クラブには、日"
     },
     {
       "category": "IT",
-      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増　約1万人で抜き打ち実験　米研究PNAS掲載",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
-      "published": "12/15 12:00",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "published": "12/16 11:22",
       "source": "ITmedia",
-      "summary": "米カリフォルニア大学アーバイン校に所属する研究者がPNASで発表した論文「Modest loss of sleep increases susceptibility to cybersecurity threats」は、わずかな睡眠不足でも、フィッシング詐欺に引っかかるリスクが高まることを、模擬フィッシングメールを使った実験で示した研究報告だ。"
+      "summary": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。"
     },
     {
       "category": "主要",
-      "title": "露とウ捕虜交換 初日各500人解放",
-      "link": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
-      "published": "12/16 06:39",
+      "title": "アシアナ航空 38年の歴史に幕",
+      "link": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
+      "published": "12/16 17:01",
       "source": "Yahoo!ニュース",
-      "summary": "［キーウ／モスクワ １５日 ロイター］ - ロシアとウクライナが１５日、それぞれ戦争捕虜５００人を解放したと、双方が明らか‌にした。米国が仲介したこの交換は、約５年に及ぶ紛⁠争で最大規模になるとみられ"
+      "summary": "【ソウル聯合ニュース】38年間にわたり約4億4000万人の乗客を乗せ、世界各地の空を駆け巡ってきた韓国のアシアナ航空が16日、長い旅路に幕を下ろす。"
     },
     {
       "category": "社会",
-      "title": "3尉死亡の私的訓練 別隊員も負傷",
-      "link": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
-      "published": "12/15 06:51",
+      "title": "東京都心で20日降雪の可能性 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
+      "published": "12/16 10:29",
       "source": "Yahoo!ニュース",
-      "summary": "陸上自衛隊の3等陸尉が長野県松本市の山中での私的な訓練に参加した後、死亡した事件で、3尉と共に「受講者」として参加した別の隊員も負傷していたことが15日、捜査関係者への取材で分かった。命に別条はない"
+      "summary": "20日(日)から21日(月)にかけては東京都心を含めた関東の平野部で雪が降る可能性があります。まだ予報に幅がある状況ですが、山沿いを中心に雪が積もることも考えられますので、最新の情報を確認してくださ"
     },
     {
       "category": "経済",
-      "title": "Bleu Bleuet 会社更生法適用申請",
-      "link": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
-      "published": "12/15 16:38",
+      "title": "マック×鬼滅 抽選販売にした理由",
+      "link": "https://news.yahoo.co.jp/pickup/6606436?source=rss",
+      "published": "12/16 13:57",
       "source": "Yahoo!ニュース",
-      "summary": "ブルーブルーエジャパン（株）（渋谷区）は12月15日、東京地裁へ会社更生法の適用を申請した。"
+      "summary": "日本マクドナルドは2026年12月14日、アニメ「鬼滅の刃」とのコラボ商品「鬼滅の刃クルーセット」を発売すると公式サイトで発表した。12月17日から事前抽選販売の応募を受け付ける。発表後、SNSでは"
     },
     {
       "category": "AI・テクノロジー",
@@ -275,11 +323,99 @@
     },
     {
       "category": "スポーツ",
-      "title": "山本祐大 10億円超契約までの歩み",
-      "link": "https://news.yahoo.co.jp/pickup/6606320?source=rss",
-      "published": "12/15 14:19",
+      "title": "織田 松井監督と対面後の胸中語る",
+      "link": "https://news.yahoo.co.jp/pickup/6606388?source=rss",
+      "published": "12/16 06:09",
       "source": "Yahoo!ニュース",
-      "summary": "魂の咆哮を放つ山本祐大の姿は、雑誌『Number1155号 BASEBALL FINAL 2026』の表紙を飾るなど、今年の日本シリーズを象徴するシーンとして、数多く取り上げられた。"
+      "summary": "今秋のドラフト会議で巨人から1位指名を受けた横浜高校の織田翔希（18）が14日、巨人・松井秀喜監督（52）らとの面談を終え、TBSのインタビューに応じた。アメリカ挑戦を表明してから約2か月、揺れる胸"
+    },
+    {
+      "category": "IT",
+      "title": "漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
+      "published": "12/16 11:02",
+      "source": "ITmedia",
+      "summary": "ノートンライフロックは12月15日、メディア向けセミナーを開き、漏えいした個人情報や企業の内部文書がダークウェブで出回る実態を、米国から来日した専門家のライブデモで示した。"
+    },
+    {
+      "category": "主要",
+      "title": "他局 VIVANT想起させるキャスト",
+      "link": "https://news.yahoo.co.jp/pickup/6606457?source=rss",
+      "published": "12/16 16:36",
+      "source": "Yahoo!ニュース",
+      "summary": "■「VIVANTチームが他局のバラエティーにも？楽しみだな」 NHKは16日、大みそかに放送される『第77回NHK紅白歌合戦』（後7：20～11：45※中断ニュースあり）のゲスト審査員を発表し、俳優"
+    },
+    {
+      "category": "IT",
+      "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+      "published": "12/16 10:39",
+      "source": "ITmedia",
+      "summary": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。"
+    },
+    {
+      "category": "IT",
+      "title": "不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延　データ閲覧の恐れも……ユーザーに不満",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/",
+      "published": "12/16 10:17",
+      "source": "ITmedia",
+      "summary": "ユーザーからは「報告が遅い」といった不満や、他のサーバへの移行を検討する声が相次いでいる。"
+    },
+    {
+      "category": "IT",
+      "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
+      "published": "12/16 08:39",
+      "source": "ITmedia",
+      "summary": "流出したファイル名には、コロプラの従業員の氏名など146件が含まれていた。"
+    },
+    {
+      "category": "IT",
+      "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+      "published": "12/16 08:22",
+      "source": "ITmedia",
+      "summary": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini APIなどで提供し、GeminiアプリやYouTubeにも順次導入する計画だ。"
+    },
+    {
+      "category": "IT",
+      "title": "コーセー、顧客の氏名や肌年齢など漏えい　オンラインカウンセリングサービスに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/",
+      "published": "12/16 07:47",
+      "source": "ITmedia",
+      "summary": "利用者の氏名やメールアドレス、肌解析に使った画像や肌年齢などが漏えいした。"
+    },
+    {
+      "category": "IT",
+      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "published": "12/16 07:37",
+      "source": "ITmedia",
+      "summary": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。"
+    },
+    {
+      "category": "IT",
+      "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩　.NET Framework脆弱性「NemesIIS」悪用され",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
+      "published": "12/16 06:55",
+      "source": "ITmedia",
+      "summary": "件数など詳細は非公表。「攻撃の試み、早い段階で検知し封じ込めた」ともアピールしている。"
+    },
+    {
+      "category": "IT",
+      "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
+      "published": "12/15 16:14",
+      "source": "ITmedia",
+      "summary": "国民民主党の玉木雄一郎代表は12月15日、フロンティアAIの開発ペースは米国や中国、ロシアでも制御する必要があるとし、AIを使ったサイバー攻撃への防御体制を党の安全保障政策の柱の1つに挙げた。"
+    },
+    {
+      "category": "IT",
+      "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増　約1万人で抜き打ち実験　米研究PNAS掲載",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
+      "published": "12/15 12:00",
+      "source": "ITmedia",
+      "summary": "米カリフォルニア大学アーバイン校に所属する研究者がPNASで発表した論文「Modest loss of sleep increases susceptibility to cybersecurity threats」は、わずかな睡眠不足でも、フィッシング詐欺に引っかかるリスクが高まることを、模擬フィッシングメールを使った実験で示した研究報告だ。"
     },
     {
       "category": "IT",
@@ -290,52 +426,12 @@
       "summary": ""
     },
     {
-      "category": "主要",
-      "title": "新潟の学校でも児童に「踏み絵」",
-      "link": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
-      "published": "12/15 21:56",
-      "source": "Yahoo!ニュース",
-      "summary": "新潟県上越市の市立小学校で、授業の一環として、教頭が児童に「踏み絵」のレプリカを踏ませていたことが15日に分かりました。"
-    },
-    {
-      "category": "経済",
-      "title": "JAL 2歳から座席購入が必要に",
-      "link": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
-      "published": "12/15 15:19",
-      "source": "Yahoo!ニュース",
-      "summary": "日本航空（JAL）は15日、国内線で、これまで座席を利用しない3歳未満は無料としていた「幼児」の対象年齢を2歳未満に引き下げると発表した。2028年3月26日搭乗分以降は、2歳の子どもは座席の購入が"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "ヨドバシ 顧客メアド1043万件流出",
-      "link": "https://news.yahoo.co.jp/pickup/6606218?source=rss",
-      "published": "12/14 16:40",
-      "source": "Yahoo!ニュース",
-      "summary": "ヨドバシカメラは12月14日、外部サービスとの連携に使用しているシステムへの不正アクセスで、一部の顧客のメールアドレス1043万2119件が外部に流出したと発表した。"
-    },
-    {
       "category": "IT",
       "title": "300万円でも売れる「トイレ個室の動画広告」　出稿企業なぜ増加",
       "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003965/",
       "published": "12/15 10:47",
       "source": "ITmedia",
       "summary": "都心のオフィスビルや商業施設内のトイレの個室で流れる「広告枠」が売れている。個室内の壁に設置した小型のデジタルサイネージに広告を表示する仕組みだ。"
-    },
-    {
-      "category": "主要",
-      "title": "3COINS新作ボードゲーム発売中止",
-      "link": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
-      "published": "12/15 21:42",
-      "source": "Yahoo!ニュース",
-      "summary": "パルは12月15日、同社が運営する雑貨店「3COINS（スリーコインズ）」において、新作ボードゲームシリーズの発売中止を発表した。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "Microsoft Azure障害 日本も影響",
-      "link": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
-      "published": "12/14 11:46",
-      "source": "Yahoo!ニュース",
-      "summary": "米Microsoftのクラウドサービス「Microsoft Azure」で、日本時間の12月14日午前2時半ごろから世界の広い地域でシステム障害が発生している。ストレージサービス「Azure Sto"
     },
     {
       "category": "IT",
@@ -352,94 +448,6 @@
       "published": "12/15 08:54",
       "source": "ITmedia",
       "summary": "復旧後に初めてWebから航空券の手続きをする際は、事前にキャッシュクリアが必要。ANAアプリは、ログアウトしてから再度ログインする必要がある。"
-    },
-    {
-      "category": "IT",
-      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
-      "published": "12/15 07:25",
-      "source": "ITmedia",
-      "summary": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージェント「Codex」と利用枠を共通化するが、利用枠を使い切っても「Instant」でのテキスト対話は引き続き無制限で利用できる。"
-    },
-    {
-      "category": "IT",
-      "title": "不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ　新環境に復元　データ侵害の有無は調査中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
-      "published": "12/15 07:08",
-      "source": "ITmedia",
-      "summary": "不正アクセスの影響を受けた可能性のあるサーバ環境は使わず、新たに構築したサーバ環境にデータを復元し、安全性を確認したうえで再開する。"
-    },
-    {
-      "category": "IT",
-      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
-      "published": "12/15 06:49",
-      "source": "ITmedia",
-      "summary": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日からProやBusiness Premium向けに段階的に提供し、Windows版も近く公開予定だ。"
-    },
-    {
-      "category": "IT",
-      "title": "ジャストシステム直販サイトに不正アクセス　最大148万件の会員情報が閲覧可能な状態に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/",
-      "published": "12/15 06:37",
-      "source": "ITmedia",
-      "summary": "不正アクセスの原因など詳細は明らかにしていない。"
-    },
-    {
-      "category": "IT",
-      "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい　「7月のセキュリティテストで発見されなかった不備」突かれ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
-      "published": "12/15 06:06",
-      "source": "ITmedia",
-      "summary": "システムのプログラムの不備を悪用された。システムは「充分なセキュリティ対策」を施しており、7月には詳細なセキュリティテストをしていたが、その際、今回悪用された不備は発見されなかったという。"
-    },
-    {
-      "category": "IT",
-      "title": "Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？　同社に聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
-      "published": "12/14 17:22",
-      "source": "ITmedia",
-      "summary": "ウォンテッドリーは12月14日、求人マッチングサイト「Wantedly」への不正アクセスの第2報を公表した。ユーザーの氏名や勤務先のほか、採用管理システムを使う企業の担当者の情報も流出したとしている。"
-    },
-    {
-      "category": "IT",
-      "title": "Microsoft Azureで大規模障害、日本にも影響　ソフトウェア更新に起因する可能性（復旧）",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
-      "published": "12/14 15:18",
-      "source": "ITmedia",
-      "summary": "Microsoftの「Microsoft Azure」で、日本時間12月14日午前2時半ごろから日本を含む世界の広い地域で障害が発生している。Azure Storageのサーバ管理コンポーネント「Host Agent」の不具合が原因で、関連サービスにも影響が及んだ。メモリ破損の兆候があり、最近のソフトウェア変更に起因する可能性があるという。"
-    },
-    {
-      "category": "IT",
-      "title": "Microsoft Azureの大規模障害、約11時間で復旧　根本原因は引き続き調査中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
-      "published": "12/14 15:16",
-      "source": "ITmedia",
-      "summary": "Microsoftは12月14日、同日午前2時20分ごろから発生していた「Microsoft Azure」の世界規模の障害が午後1時30分に復旧したと発表した。Azure Storageの管理コンポーネント「Host Agent」のメモリ破損が原因の一端で、VMなど関連サービスにも影響した。72時間以内に暫定の事後報告書を公開する予定だ。"
-    },
-    {
-      "category": "IT",
-      "title": "「じゃらんnet」定期メンテ延長、作業中に不審なアクセス　リクルート「情報漏えいの有無は調査中」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004001/",
-      "published": "12/14 13:40",
-      "source": "ITmedia",
-      "summary": "リクルートは12月14日、「じゃらんnet」の定期メンテナンス中に不審なアクセスを検知した。メンテを延長し、再開時刻は未定。情報漏えいの有無は調査中。10日に検知した不正アクセスとの関連はないという。"
-    },
-    {
-      "category": "IT",
-      "title": "ヨドバシ、顧客のメアド1043万件流出　外部サービス連携システムに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
-      "published": "12/14 13:31",
-      "source": "ITmedia",
-      "summary": "11月18日から12月6日にかけて不正アクセスを受け、一部の顧客のメールアドレスが外部に流出したことを確認した。"
-    },
-    {
-      "category": "IT",
-      "title": "AIとの付き合い方を学ぶ「サイエンスカフェ」　専門家が講演、大阪科学技術センターで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003996/",
-      "published": "12/14 12:15",
-      "source": "ITmedia",
-      "summary": "大阪科学技術センターで12月5日に開かれた「サイエンスカフェ」で、同志社大の土屋誠司教授と大阪国際工科専門職大の中川悠准教授が講演し、AIの歴史や仕組み、誤情報の拡散などの危険性を伝えた。"
     }
   ],
   "errors": [
