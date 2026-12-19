@@ -1,29 +1,77 @@
 {
-  "updated": "2026-12-19T05:21:44.661996+00:00",
+  "updated": "2026-12-19T11:03:12.141669+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "麻也 長崎がJ2に落ちたら「引退」",
-      "link": "https://news.yahoo.co.jp/pickup/6606803?source=rss",
-      "published": "12/19 14:04",
+      "title": "輪島功一氏の孫 全日本新人王に",
+      "link": "https://news.yahoo.co.jp/pickup/6606853?source=rss",
+      "published": "12/19 19:54",
       "source": "Yahoo!ニュース",
-      "summary": "J1V・ファーレン長崎は19日、元日本代表主将のDF吉田麻也（38）が2027年から加入すると発表した。"
+      "summary": "◆プロボクシング ▽全日本新人王決定戦スーパーライト級（６３・５キロ以下） 〇磯谷広太（５回ＴＫＯ）野上一馬●（１２月１９日、東京・後楽園ホール） 第７３回全日本新人王決定戦のスーパーライト級で、元"
     },
     {
       "category": "社会",
-      "title": "後発地震情報 持ち出し品の携帯を",
-      "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
-      "published": "12/19 11:18",
+      "title": "ホームドア 撮り鉄が危険な撮影",
+      "link": "https://news.yahoo.co.jp/pickup/6606809?source=rss",
+      "published": "12/19 15:32",
       "source": "Yahoo!ニュース",
-      "summary": "「北海道・三陸沖後発地震注意情報」の発表を受け、気象庁と防災庁が19日未明、東京都港区で合同記者会見し、今後1週間は特別な備えとして「すぐに逃げられる態勢を維持し、非常持ち出し品を常時携帯してほしい"
+      "summary": "「撮り鉄」と呼ばれる鉄道ファンの一部が、駅のホームドアから線路側に手を出したり、身を乗り出したりする迷惑行為が相次いでいる。急ブレーキで乗客がけがをする恐れもあるとして、鉄道会社は、悪質な場合には法"
     },
     {
       "category": "経済",
-      "title": "変わる駅ナカ なぜラーメン店増加",
-      "link": "https://news.yahoo.co.jp/pickup/6606788?source=rss",
-      "published": "12/19 11:42",
+      "title": "「ランチ忘年会」開催の動き拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
+      "published": "12/19 17:47",
       "source": "Yahoo!ニュース",
-      "summary": "「駅で麺をすするなら、立ち食いそば」──。そんな昭和の常識が今、揺らぎ始めている。 JR東日本の経営データ集『FACT BOOK 2026』によると、2022年に156店あった同社グループの主なブラ"
+      "summary": "長引く物価高や働き方の変化などで、忘年会を夜ではなく昼に開催する動きが広がっています。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "シュレッダー細断文をAI復元 話題",
+      "link": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
+      "published": "12/19 15:32",
+      "source": "Yahoo!ニュース",
+      "summary": "シュレッダーで細断された文書をAIがわずか20分で復元したという実験結果が公開され、話題となっています。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "小林悠が現役最終戦 試合後に号泣",
+      "link": "https://news.yahoo.co.jp/pickup/6606843?source=rss",
+      "published": "12/19 18:35",
+      "source": "Yahoo!ニュース",
+      "summary": "◆明治安田Ｊ１リーグ▽第２０節 川崎４―０柏（１９日・Ｕ等々力） 川崎のＦＷ小林悠が、シーズン中断前の最後の一戦となった柏戦に後半２０分から途中出場。チームは４ー０で勝利し、小林は１７シーズンに及ん"
+    },
+    {
+      "category": "IT",
+      "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "published": "12/19 18:56",
+      "source": "ITmedia",
+      "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。"
+    },
+    {
+      "category": "主要",
+      "title": "利上げ決定 住宅購入者「想定外」",
+      "link": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+      "published": "12/19 19:41",
+      "source": "Yahoo!ニュース",
+      "summary": "日本銀行が37年ぶりに年内3度目となる利上げを決めました。政策金利が上がると連動して上昇するのが住宅ローン。変動金利で借りている人は「5年ルール」にも注意が必要です。"
+    },
+    {
+      "category": "社会",
+      "title": "安保文書 注釈に安倍元首相の名前",
+      "link": "https://news.yahoo.co.jp/pickup/6606804?source=rss",
+      "published": "12/19 14:24",
+      "source": "Yahoo!ニュース",
+      "summary": "政府が18日に閣議決定した国家安全保障戦略には、注釈部分に安倍晋三元首相の名前が入った。関係者によると、安倍氏を信奉する自民党の重鎮が、中国に関する自身の意向が文書に反映されなかったのを受け入れる代"
+    },
+    {
+      "category": "経済",
+      "title": "コインランドリー進化 楽しむ場に",
+      "link": "https://news.yahoo.co.jp/pickup/6606818?source=rss",
+      "published": "12/19 16:22",
+      "source": "Yahoo!ニュース",
+      "summary": "コインランドリーが全国で増えている。共働き世帯の増加などを背景に、需要が拡大。かつての「暗くて無人」というイメージは、明るく清潔な空間へと刷新され、他業種との連携も広がっている。兵庫県内でも個性的な"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,27 +83,75 @@
     },
     {
       "category": "スポーツ",
-      "title": "田口麗斗 レンジャーズと契約へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606802?source=rss",
-      "published": "12/19 14:04",
+      "title": "関原翔さんお別れ会に朝倉未来ら",
+      "link": "https://news.yahoo.co.jp/pickup/6606826?source=rss",
+      "published": "12/19 17:43",
       "source": "Yahoo!ニュース",
-      "summary": "巨人、ヤクルトでプレーした田口麗斗投手（３１）が米大リーグのレンジャーズとマイナー契約を結ぶことが１９日、分かった。例年ならば２月下旬から３月上旬にスタートするマイナーリーグの春季キャンプに参加する"
+      "summary": "都内でお別れ会が開催 総合格闘家で、先月29日に33歳で死去した関原翔さん（RESURGO MMA）のお別れ会が19日、都内の青山葬儀所で行われた。プロ戦績20戦14勝を誇り、所属ジムの代表も務めて"
     },
     {
       "category": "IT",
-      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
-      "published": "12/19 13:00",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "published": "12/19 18:13",
       "source": "ITmedia",
-      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。"
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
     },
     {
       "category": "主要",
-      "title": "王将社長射殺 全容解明願う遺族ら",
-      "link": "https://news.yahoo.co.jp/pickup/6606799?source=rss",
-      "published": "12/19 13:53",
+      "title": "20日午後～ 関東の山沿い大雪恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6606850?source=rss",
+      "published": "12/19 19:19",
       "source": "Yahoo!ニュース",
-      "summary": "2013年に「餃子の王将」を展開する王将フードサービス（京都市山科区）の社長だった大東隆行さん=当時（72）=が射殺された事件は19日、発生から13年を迎えた。現場を訪れた遺族らが故人を悼み、全容解"
+      "summary": "20日(日)午後から21日(月)にかけて関東甲信地方では山沿いや山地を中心に大雪となる恐れがあります。交通障害に注意・警戒が必要です。20日(日)夕方以降は平地でも雪のエリアが拡大し、内陸部を中心に"
+    },
+    {
+      "category": "社会",
+      "title": "後発地震情報 持ち出し品の携帯を",
+      "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
+      "published": "12/19 11:18",
+      "source": "Yahoo!ニュース",
+      "summary": "「北海道・三陸沖後発地震注意情報」の発表を受け、気象庁と防災庁が19日未明、東京都港区で合同記者会見し、今後1週間は特別な備えとして「すぐに逃げられる態勢を維持し、非常持ち出し品を常時携帯してほしい"
+    },
+    {
+      "category": "経済",
+      "title": "「忘年会離れ」は本当? 街の声は",
+      "link": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
+      "published": "12/19 12:49",
+      "source": "Yahoo!ニュース",
+      "summary": "いま気になる話題についてみなさんの声を聞く、Nスタえひめの木曜日企画「あなたはどう?」。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "メタ「Muse」企業版投入へ 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
+      "published": "12/18 11:37",
+      "source": "Yahoo!ニュース",
+      "summary": "[１７日 ロイター] - 米メタ・プラットフォームズは、人工知能（ＡＩ）アシスタン‌ト「ミューズ」の企業向け版を２０２７年上⁠半期に投入する計画だ。米ニュースサイト「ジ・インフォメーション」​が１７日"
+    },
+    {
+      "category": "スポーツ",
+      "title": "織田翔希の巨人入り 筒香嘉智持論",
+      "link": "https://news.yahoo.co.jp/pickup/6606812?source=rss",
+      "published": "12/19 15:47",
+      "source": "Yahoo!ニュース",
+      "summary": "地元・和歌山で陸上、野球、ラグビーの合同イベント「2026 TSUTSUGO SPORTS ACADEMY FESTIVAL × RIKUJO JAPAN」に参加 DeNAの筒香嘉智内野手が19日、"
+    },
+    {
+      "category": "IT",
+      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+      "published": "12/19 17:02",
+      "source": "ITmedia",
+      "summary": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。"
+    },
+    {
+      "category": "主要",
+      "title": "公園に車 女性死亡し女児が穴転落",
+      "link": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
+      "published": "12/19 18:56",
+      "source": "Yahoo!ニュース",
+      "summary": "大阪府岸和田市の公園で、進入してきた車の下敷きになった女性が死亡する事故がありました。この事故で破損したとみられるマンホールに女児が転落して救急搬送され、消防によると意識不明だということです。"
     },
     {
       "category": "社会",
@@ -75,35 +171,35 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "メタ「Muse」企業版投入へ 報道",
-      "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
-      "published": "12/18 11:37",
+      "title": "EUがTikTokに巨額制裁金3300億円",
+      "link": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
+      "published": "12/17 23:19",
       "source": "Yahoo!ニュース",
-      "summary": "[１７日 ロイター] - 米メタ・プラットフォームズは、人工知能（ＡＩ）アシスタン‌ト「ミューズ」の企業向け版を２０２７年上⁠半期に投入する計画だ。米ニュースサイト「ジ・インフォメーション」​が１７日"
+      "summary": "【フランクフルト共同】欧州連合（EU）欧州委員会は17日、中国系動画投稿アプリのTikTok（ティックトック）が「デジタルサービス法（DSA）」に違反したとして19億1千万ユーロ（約3300億円）の"
     },
     {
       "category": "スポーツ",
-      "title": "吉田麻也 V・ファーレン長崎加入",
-      "link": "https://news.yahoo.co.jp/pickup/6606795?source=rss",
-      "published": "12/19 13:01",
+      "title": "日大 アメフト部後継が最上位Lに",
+      "link": "https://news.yahoo.co.jp/pickup/6606807?source=rss",
+      "published": "12/19 15:12",
       "source": "Yahoo!ニュース",
-      "summary": "サッカーJ1・V・ファーレン長崎は12月19日、吉田麻也選手が選手として加入すると発表しました。吉田選手は故郷・長崎での再出発です。"
+      "summary": "＜アメリカンフットボール・チャレンジマッチ：日体大9－28日大＞◇19日◇東京・アミノバイタルフィールド 部員の違法薬物事件で2023年に廃部となり、後継組織「有志の会」として関東大学リーグの2部（"
     },
     {
       "category": "IT",
-      "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
-      "published": "12/19 10:00",
+      "title": "ドンキの電子マネー「majica」に不正アクセス、顧客情報約75万件漏えい　クレカ番号や銀行口座番号、パスポート番号も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+      "published": "12/19 16:41",
       "source": "ITmedia",
-      "summary": "筆記具のペンのように、いつでも取り出して撮れるカメラ。そんな発想で1959年に生まれた「PEN」が、OM SYSTEMの名を冠して帰ってきた。今回はファインダーを載せ、PENとして初めて雨にも強くなった。スマホで写真を始めた人が「次はカメラで撮りたい」と思ったとき、これはちょうどいい1台なのか。雨の日の彼岸花からうちの黒猫まで、街に連れ出して確かめた。"
+      "summary": "氏名や電話番号、メアドの他、銀行口座番号582件、クレジットカード番号547件、パスポート番号169件、VISAプリペイド番号1212件が漏えいしたという。"
     },
     {
       "category": "主要",
-      "title": "織田入団会見 カンペなし3分42秒",
-      "link": "https://news.yahoo.co.jp/pickup/6606800?source=rss",
-      "published": "12/19 13:51",
+      "title": "パンチくん飼育の園 電話やまず",
+      "link": "https://news.yahoo.co.jp/pickup/6606845?source=rss",
+      "published": "12/19 18:53",
       "source": "Yahoo!ニュース",
-      "summary": "日本か、アメリカか。12月18日、横浜高の織田翔希が逡巡の末に巨人への入団を表明した。異例の会見で浮かび上がったのは、18歳の高校生が抱えるには大きく、重すぎる「何か」だった。現地取材で垣間見えた、"
+      "summary": "オランウータンの縫いぐるみを母親代わりにする姿で人気を集めたニホンザルの雄「パンチ」（1歳）が11日に死んで1週間がたった。"
     },
     {
       "category": "社会",
@@ -123,54 +219,6 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "EUがTikTokに巨額制裁金3300億円",
-      "link": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
-      "published": "12/17 23:19",
-      "source": "Yahoo!ニュース",
-      "summary": "【フランクフルト共同】欧州連合（EU）欧州委員会は17日、中国系動画投稿アプリのTikTok（ティックトック）が「デジタルサービス法（DSA）」に違反したとして19億1千万ユーロ（約3300億円）の"
-    },
-    {
-      "category": "スポーツ",
-      "title": "オリ 九里亜蓮に異例3年契約準備",
-      "link": "https://news.yahoo.co.jp/pickup/6606770?source=rss",
-      "published": "12/19 09:22",
-      "source": "Yahoo!ニュース",
-      "summary": "オリックスが、九里亜蓮投手（３５）に３年をベースとした長期契約を準備していることが１８日、分かった。２４年オフに広島からＦＡで加入し、今季で２年契約が終了となるベテラン右腕。先発の軸としてフル回転し"
-    },
-    {
-      "category": "IT",
-      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "published": "12/19 07:33",
-      "source": "ITmedia",
-      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
-    },
-    {
-      "category": "主要",
-      "title": "プレート内部で起きた地震か 識者",
-      "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
-      "published": "12/19 13:34",
-      "source": "Yahoo!ニュース",
-      "summary": "18日午後9時55分ごろ、北海道東方沖を震源とする地震があり、北海道別海町で震度5強を観測した。気象庁によると、震源の深さは52キロ。地震の規模を示すマグニチュード（M）は7・4と推定される。"
-    },
-    {
-      "category": "社会",
-      "title": "税収偏在 都に「見返り」で決着",
-      "link": "https://news.yahoo.co.jp/pickup/6606768?source=rss",
-      "published": "12/19 08:59",
-      "source": "Yahoo!ニュース",
-      "summary": "東京都に地方税収が偏在する問題を巡り、新たに都の法人事業税収約4800億円を地方に再配分することが決まった。"
-    },
-    {
-      "category": "経済",
-      "title": "カバヤ食品 全商品の出荷停止",
-      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
-      "published": "12/18 23:13",
-      "source": "Yahoo!ニュース",
-      "summary": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門"
-    },
-    {
-      "category": "AI・テクノロジー",
       "title": "ローソン 調理ロボ50店に拡大方針",
       "link": "https://news.yahoo.co.jp/pickup/6606614?source=rss",
       "published": "12/17 22:01",
@@ -179,75 +227,27 @@
     },
     {
       "category": "スポーツ",
-      "title": "阪神 江夏豊さん追悼試合を実施へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606765?source=rss",
-      "published": "12/19 08:23",
+      "title": "麻也 長崎がJ2に落ちたら「引退」",
+      "link": "https://news.yahoo.co.jp/pickup/6606803?source=rss",
+      "published": "12/19 14:04",
       "source": "Yahoo!ニュース",
-      "summary": "阪神が１１月１７日に亡くなったＯＢの江夏豊さん（享年７８）の追悼試合を来季、実施する方向で調整していることが１８日、分かった。甲子園での巨人戦の開催が検討されている。「黄金左腕」を送り出すにふさわし"
+      "summary": "J1V・ファーレン長崎は19日、元日本代表主将のDF吉田麻也（38）が2027年から加入すると発表した。"
     },
     {
       "category": "IT",
-      "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
-      "published": "12/18 21:31",
+      "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+      "published": "12/19 15:58",
       "source": "ITmedia",
-      "summary": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。"
+      "summary": "被害拡大を防ぐため同日、JRE IDによる両サービスへのログインを一時停止。えきねっとでは「合言葉」を設定してログインする方法に変更したが、18日中にJRE IDによるログインを再開した。"
     },
     {
       "category": "主要",
-      "title": "河合郁人 岩手の生放送MCを降板",
-      "link": "https://news.yahoo.co.jp/pickup/6606794?source=rss",
-      "published": "12/19 13:01",
+      "title": "後発地震情報 対象地域の週間天気",
+      "link": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
+      "published": "12/19 18:11",
       "source": "Yahoo!ニュース",
-      "summary": "岩手めんこいテレビの「サタデーファンキーズ」（土曜・前１０時５０分）の公式サイトが１９日に更新され、ＭＣを務めていた河合郁人の降板を発表した。河合は１６日にＳＴＡＲＴＯ ＥＮＴＥＲＴＡＩＮＭＥＮＴを"
-    },
-    {
-      "category": "社会",
-      "title": "介護報酬 実質5%台に引き上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
-      "published": "12/19 08:11",
-      "source": "Yahoo!ニュース",
-      "summary": "厚生労働省は、介護サービス事業所の収入となる介護報酬を2027年度改定で過去最高の引き上げ幅とし、事業所への補助金も上乗せして実質5％台とする方針を固めた。物価高騰や職員の賃上げに対応できるようにす"
-    },
-    {
-      "category": "経済",
-      "title": "住宅ローン軽減策を強化へ 国交相",
-      "link": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
-      "published": "12/18 21:54",
-      "source": "Yahoo!ニュース",
-      "summary": "井林辰憲国土交通相は18日、住宅ローンの負担軽減策を強化すると表明した。長期固定金利型住宅ローン「フラット35」の金利引き下げを拡充するほか、金利の変動型と固定型を途中で変更可能なローン商品も金融機"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "ドコモ通信障害 欠陥とミス重なる",
-      "link": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
-      "published": "12/17 17:01",
-      "source": "Yahoo!ニュース",
-      "summary": "NTTドコモは17日、東京都内で記者会見を開き、11月に3度続けて起きた通信障害の原因はソフトウエアの欠陥（バグ）と作業判断ミスが重なったためだったと発表した。坪谷寿一副社長は「お客さまに多大なご不"
-    },
-    {
-      "category": "スポーツ",
-      "title": "DeNA度会 3200万円増で契約更改",
-      "link": "https://news.yahoo.co.jp/pickup/6606748?source=rss",
-      "published": "12/18 23:10",
-      "source": "Yahoo!ニュース",
-      "summary": "3年目で初ベストナイン＆GG賞を受賞した DeNAの度会隆輝外野手が18日、横浜スタジアムで契約更改交渉に臨み、今季年俸3500万円から3200万円増の6700万円でサインした（金額は推定）。大幅昇"
-    },
-    {
-      "category": "IT",
-      "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
-      "published": "12/18 19:39",
-      "source": "ITmedia",
-      "summary": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。"
-    },
-    {
-      "category": "主要",
-      "title": "松竹鍵の盗難相次ぐ 代えなく悲鳴",
-      "link": "https://news.yahoo.co.jp/pickup/6606796?source=rss",
-      "published": "12/19 12:56",
-      "source": "Yahoo!ニュース",
-      "summary": "千葉市花見川区検見川町の銭湯「梅の湯」で、ロッカーの鍵などに使われる「松竹鍵」の盗難が相次いでおり、同店が頭を抱えている。かつて漁師町だった検見川で100年以上前から営業している“昭和レトロ”な銭湯"
+      "summary": "昨日18日午後9時55分頃、北海道東方沖を震源とするマグニチュード7.4の地震が発生し、北海道の根室地方で最大震度5強を観測しました。気象庁はこの地震を受けて今日19日午前0時15分に「北海道・三陸"
     },
     {
       "category": "社会",
@@ -259,27 +259,99 @@
     },
     {
       "category": "経済",
-      "title": "銀行で預金金利の引き上げ相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
-      "published": "12/18 20:16",
+      "title": "カバヤ食品 全商品の出荷停止",
+      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
+      "published": "12/18 23:13",
       "source": "Yahoo!ニュース",
-      "summary": "日本銀行が18日に政策金利の引き上げを決めたことを受け、預金金利の引き上げを発表する銀行が相次いだ。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "Google制裁金1600億円支払い合意",
-      "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
-      "published": "12/17 16:56",
-      "source": "Yahoo!ニュース",
-      "summary": "【ニューヨーク＝木瀬武】米グーグルは１６日、保護者の同意を得ずに子供に生成ＡＩ（人工知能）を提供し、個人情報を集めていたとして、米連邦取引委員会（ＦＴＣ）に１０億ドル（約１６００億円）の制裁金を支払"
+      "summary": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門"
     },
     {
       "category": "スポーツ",
-      "title": "阪神 オープン戦の3試合は無観客",
-      "link": "https://news.yahoo.co.jp/pickup/6606712?source=rss",
-      "published": "12/18 17:34",
+      "title": "田口麗斗 レンジャーズと契約へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606802?source=rss",
+      "published": "12/19 14:04",
       "source": "Yahoo!ニュース",
-      "summary": "ＮＰＢは１８日、来年のオープン戦日程を発表。阪神は甲子園球場で３試合を予定しているが、異例の無観客試合となることが発表された。"
+      "summary": "巨人、ヤクルトでプレーした田口麗斗投手（３１）が米大リーグのレンジャーズとマイナー契約を結ぶことが１９日、分かった。例年ならば２月下旬から３月上旬にスタートするマイナーリーグの春季キャンプに参加する"
+    },
+    {
+      "category": "IT",
+      "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦　“鬼門”といわれた検査の行方は",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004201/",
+      "published": "12/19 15:00",
+      "source": "ITmedia",
+      "summary": "納車から5年、筆者のModel 3が2回目の車検を迎えました。今回は生まれて初めて、自らクルマを運輸支局に持ち込む「ユーザー車検」に挑戦。予約から書類の準備、約1時間の行列、そして検査レーンで求められた“テスラならではの操作”まで、初めてでも慌てないための注意点をお届けします。気になる総費用は？"
+    },
+    {
+      "category": "主要",
+      "title": "新作「デューン」中国で試写中止",
+      "link": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
+      "published": "12/19 18:04",
+      "source": "Yahoo!ニュース",
+      "summary": "ドゥニ・ヴィルヌーヴ監督の新作『デューン 砂の惑星PART3』が、中国での公開をめぐり、先行き不透明な状況に直面している。衣装デザイナーのジャクリーン・ウェストが、ティモシー・シャラメ演じるポール・"
+    },
+    {
+      "category": "経済",
+      "title": "住宅ローン軽減策を強化へ 国交相",
+      "link": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
+      "published": "12/18 21:54",
+      "source": "Yahoo!ニュース",
+      "summary": "井林辰憲国土交通相は18日、住宅ローンの負担軽減策を強化すると表明した。長期固定金利型住宅ローン「フラット35」の金利引き下げを拡充するほか、金利の変動型と固定型を途中で変更可能なローン商品も金融機"
+    },
+    {
+      "category": "スポーツ",
+      "title": "吉田麻也 V・ファーレン長崎加入",
+      "link": "https://news.yahoo.co.jp/pickup/6606795?source=rss",
+      "published": "12/19 13:01",
+      "source": "Yahoo!ニュース",
+      "summary": "サッカーJ1・V・ファーレン長崎は12月19日、吉田麻也選手が選手として加入すると発表しました。吉田選手は故郷・長崎での再出発です。"
+    },
+    {
+      "category": "IT",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "published": "12/19 13:00",
+      "source": "ITmedia",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。"
+    },
+    {
+      "category": "主要",
+      "title": "NARUTOの新作 ジャンプで連載へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606833?source=rss",
+      "published": "12/19 17:52",
+      "source": "Yahoo!ニュース",
+      "summary": "漫画『NARUTO-ナルト-』原作者・岸本斉史氏が描く新作漫画『NARUTO-ナルト- SHADOW RISING』の新情報が発表された。2027年に『週刊少年ジャンプ』で週刊連載されることが決定し"
+    },
+    {
+      "category": "IT",
+      "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
+      "published": "12/19 10:00",
+      "source": "ITmedia",
+      "summary": "筆記具のペンのように、いつでも取り出して撮れるカメラ。そんな発想で1959年に生まれた「PEN」が、OM SYSTEMの名を冠して帰ってきた。今回はファインダーを載せ、PENとして初めて雨にも強くなった。スマホで写真を始めた人が「次はカメラで撮りたい」と思ったとき、これはちょうどいい1台なのか。雨の日の彼岸花からうちの黒猫まで、街に連れ出して確かめた。"
+    },
+    {
+      "category": "IT",
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "12/19 07:33",
+      "source": "ITmedia",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
+    },
+    {
+      "category": "IT",
+      "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+      "published": "12/18 21:31",
+      "source": "ITmedia",
+      "summary": "LINEヤフーは12月18日、前日付で公表していた、「Yahoo! JAPAN IDの新規登録時にLINEアカウントとの連携を原則必要にした」との告知文を修正し、「Yahoo! JAPAN ID新規登録時にLINEアカウントとの連携をおすすめしております（必須ではありません）」との表現に変更した。"
+    },
+    {
+      "category": "IT",
+      "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+      "published": "12/18 19:39",
+      "source": "ITmedia",
+      "summary": "ソニーグループやホンダなどが出資するNoetraは、事業開始から約半年で、最大2260億パラメーターの国産LLMを開発した。一般提供はせず、国内の法人・団体を対象に非商用目的に限り無償で提供する。"
     },
     {
       "category": "IT",
@@ -290,52 +362,12 @@
       "summary": "日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。人命や重要インフラなどに重大な影響を及ぼしかねない証明書の利用状況を精査するためで、取材に対し、医療や交通、行政などが対象となる可能性があると回答した。"
     },
     {
-      "category": "主要",
-      "title": "「忘年会離れ」は本当? 街の声は",
-      "link": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
-      "published": "12/19 12:49",
-      "source": "Yahoo!ニュース",
-      "summary": "いま気になる話題についてみなさんの声を聞く、Nスタえひめの木曜日企画「あなたはどう?」。"
-    },
-    {
-      "category": "社会",
-      "title": "原潜導入 総合的に検討と官房長官",
-      "link": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
-      "published": "12/18 18:49",
-      "source": "Yahoo!ニュース",
-      "summary": "木原稔官房長官は18日、原子力潜水艦の導入検討に関する談話を発表した。"
-    },
-    {
-      "category": "経済",
-      "title": "置き配盗難は原則補償せず 国指針",
-      "link": "https://news.yahoo.co.jp/pickup/6606705?source=rss",
-      "published": "12/18 16:43",
-      "source": "Yahoo!ニュース",
-      "summary": "国土交通省は18日、荷物を玄関先などに届ける「置き配」について、事業者の責任範囲やトラブル時の対応の流れを示した指針を正式に公表した。指定場所に届けた時点で配達完了と見なし、その後に生じた盗難・紛失"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "建設業界のAI 若手成長どう支える",
-      "link": "https://news.yahoo.co.jp/pickup/6606549?source=rss",
-      "published": "12/17 14:36",
-      "source": "Yahoo!ニュース",
-      "summary": "熟練者は段取りを組みながら、まだ起きていないリスクを先に読んでいます。AIがそうした判断を支援するようになったとき、若手の「リスクを読む力」はどう身につけていくのでしょうか。経験の浅い若手社員でも工事"
-    },
-    {
       "category": "IT",
       "title": "メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
       "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
       "published": "12/18 18:36",
       "source": "ITmedia",
       "summary": "メルカリは、グループ3社のサービス利用状況を管理する社内システムから、顧客情報が流出した可能性があると発表した。APIの設定不備が原因で、対象には顧客7216人分の氏名や住所、電話番号などが含まれる。"
-    },
-    {
-      "category": "主要",
-      "title": "関東20-21日大雪恐れ 交通影響か",
-      "link": "https://news.yahoo.co.jp/pickup/6606791?source=rss",
-      "published": "12/19 12:25",
-      "source": "Yahoo!ニュース",
-      "summary": "20日(日)から21日(月)にかけて南岸低気圧の影響で、関東甲信地方では山沿いや山地を中心に大雪となり、関東地方の平野部でも積雪となる所があるでしょう。20日(日)夜から21日(月)午前中にかけて広"
     },
     {
       "category": "IT",
@@ -392,54 +424,6 @@
       "published": "12/18 10:36",
       "source": "ITmedia",
       "summary": "米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。"
-    },
-    {
-      "category": "IT",
-      "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回　ユーザーの声を受け存続へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004171/",
-      "published": "12/18 10:03",
-      "source": "ITmedia",
-      "summary": "27年1月に終了すると発表していたが、「顧客からのフィードバックを検討した結果」Web版、モバイル版とも、廃止予定を撤回する。"
-    },
-    {
-      "category": "IT",
-      "title": "Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
-      "published": "12/18 09:00",
-      "source": "ITmedia",
-      "summary": "Premiereにβ搭載されたAIアシスタントは、チャットで頼むだけでクリップの整理や仕上げのチェックをこなす。だが開発陣が目指すのは、編集そのものの自動化ではないという。外部のAIからPremiereを操作できる道も開かれる中、あえて専用のアシスタントを持つ意味はどこにあるのか。来日したAdobeのキーマンに聞いた。"
-    },
-    {
-      "category": "IT",
-      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "published": "12/18 08:00",
-      "source": "ITmedia",
-      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。"
-    },
-    {
-      "category": "IT",
-      "title": "SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
-      "published": "12/18 07:58",
-      "source": "ITmedia",
-      "summary": "脆弱性を10月に認識。13社のうち8社では修正の適用が完了したが、適用が完了していない金融機関で不正アクセスが行われた。"
-    },
-    {
-      "category": "IT",
-      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
-      "published": "12/18 07:15",
-      "source": "ITmedia",
-      "summary": "対象は、2003年7月24日から2026年12月16日までの顧客情報と配送情報。PCゲームや追加ダウンロードコンテンツ用のデジタルコードの一部（販売済み含む）も漏えいした可能性がある。"
-    },
-    {
-      "category": "IT",
-      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-      "published": "12/18 07:10",
-      "source": "ITmedia",
-      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。"
     }
   ],
   "errors": [
