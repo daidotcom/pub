@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-19T11:03:12.141669+00:00",
+  "updated": "2026-12-19T15:56:10.978602+00:00",
   "articles": [
     {
       "category": "主要",
+      "title": "織田の巨人入り ドラフト巡る疑問",
+      "link": "https://news.yahoo.co.jp/pickup/6606880?source=rss",
+      "published": "12/19 23:57",
+      "source": "Yahoo!ニュース",
+      "summary": "12月18日、米球界挑戦を表明していた横浜高・織田翔希が読売ジャイアンツ入りを表明。実は14年前にも、大谷翔平がメジャー志望から北海道日本ハムファイターズ入りへ転じ、ドラフト制度を巡る議論を呼んだ。"
+    },
+    {
+      "category": "社会",
+      "title": "後発地震情報 冬場避難の注意点",
+      "link": "https://news.yahoo.co.jp/pickup/6606866?source=rss",
+      "published": "12/19 22:08",
+      "source": "Yahoo!ニュース",
+      "summary": "北海道別海町で震度5強の地震があり、19日に北海道・三陸沖後発地震注意情報が発表された。北海道から千葉県までの広い範囲で、気象庁と防災庁は25日まで「特別な備え」を求めている。関東甲信では20日から"
+    },
+    {
+      "category": "経済",
+      "title": "「人生100年時代」働く60代の不安",
+      "link": "https://news.yahoo.co.jp/pickup/6606867?source=rss",
+      "published": "12/19 22:33",
+      "source": "Yahoo!ニュース",
+      "summary": "近くのスーパーで少しいい牛肉を買い、自分で作って食べるすき焼きが、たまのぜいたくだ。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AI利用料が増大 企業の悩みの種に",
+      "link": "https://news.yahoo.co.jp/pickup/6606856?source=rss",
+      "published": "12/19 20:22",
+      "source": "Yahoo!ニュース",
+      "summary": "生成AI（人工知能）の高度化でAI開発会社に支払う利用料が増大し、企業の悩みの種となっている。作業の効率化につながる一方、1アカウントの利用料が月90万円に上った例もあり、利用制限などに乗り出す企業"
+    },
+    {
+      "category": "スポーツ",
       "title": "輪島功一氏の孫 全日本新人王に",
       "link": "https://news.yahoo.co.jp/pickup/6606853?source=rss",
       "published": "12/19 19:54",
@@ -10,20 +42,36 @@
       "summary": "◆プロボクシング ▽全日本新人王決定戦スーパーライト級（６３・５キロ以下） 〇磯谷広太（５回ＴＫＯ）野上一馬●（１２月１９日、東京・後楽園ホール） 第７３回全日本新人王決定戦のスーパーライト級で、元"
     },
     {
-      "category": "社会",
-      "title": "ホームドア 撮り鉄が危険な撮影",
-      "link": "https://news.yahoo.co.jp/pickup/6606809?source=rss",
-      "published": "12/19 15:32",
+      "category": "IT",
+      "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+      "published": "12/19 18:56",
+      "source": "ITmedia",
+      "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。"
+    },
+    {
+      "category": "主要",
+      "title": "20日関東で積雪恐れ 路面凍結注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606879?source=rss",
+      "published": "12/19 23:33",
       "source": "Yahoo!ニュース",
-      "summary": "「撮り鉄」と呼ばれる鉄道ファンの一部が、駅のホームドアから線路側に手を出したり、身を乗り出したりする迷惑行為が相次いでいる。急ブレーキで乗客がけがをする恐れもあるとして、鉄道会社は、悪質な場合には法"
+      "summary": "20日は関東で雪の予報が出ています。東京都心で12月に1センチ以上積もると22年ぶり。雪に慣れていない関東で、いつもより早い時期の積雪となる恐れが出てきています。"
+    },
+    {
+      "category": "社会",
+      "title": "20日午後～ 関東の山沿い大雪恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6606850?source=rss",
+      "published": "12/19 19:19",
+      "source": "Yahoo!ニュース",
+      "summary": "20日(日)午後から21日(月)にかけて関東甲信地方では山沿いや山地を中心に大雪となる恐れがあります。交通障害に注意・警戒が必要です。20日(日)夕方以降は平地でも雪のエリアが拡大し、内陸部を中心に"
     },
     {
       "category": "経済",
-      "title": "「ランチ忘年会」開催の動き拡大",
-      "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
-      "published": "12/19 17:47",
+      "title": "返礼品にクロマグロ1本 舞鶴市",
+      "link": "https://news.yahoo.co.jp/pickup/6606869?source=rss",
+      "published": "12/19 22:17",
       "source": "Yahoo!ニュース",
-      "summary": "長引く物価高や働き方の変化などで、忘年会を夜ではなく昼に開催する動きが広がっています。"
+      "summary": "京都府舞鶴市は、ふるさと納税の返礼品に、府のブランド魚「都まぐろ」丸ごと１本を加えると発表した。寄付額１４万円で、８～１０キロ・グラムの生のクロマグロが自宅に届く。市によると、マグロ丸ごと１本の返礼"
     },
     {
       "category": "AI・テクノロジー",
@@ -43,35 +91,35 @@
     },
     {
       "category": "IT",
-      "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-      "published": "12/19 18:56",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "published": "12/19 18:13",
       "source": "ITmedia",
-      "summary": "「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。LinkedInでの偽の採用面接を装う攻撃が発端で、GitHubトークンを悪用して一部顧客の氏名やメールアドレスなどが流出した。AI支援の可能性も指摘する一方、暗号化された保管庫やパスワードへの影響はないとしている。"
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
     },
     {
       "category": "主要",
+      "title": "27年度の防衛省予算案 全容が判明",
+      "link": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
+      "published": "12/19 23:16",
+      "source": "Yahoo!ニュース",
+      "summary": "政府が年内に編成する2027年度防衛省予算案の全容が判明した。自衛隊の体制強化のため海上自衛隊に無人機を専門に運用する部隊を新設する。反撃能力（敵基地攻撃能力）の手段となる垂直ミサイル発射装置（VL"
+    },
+    {
+      "category": "社会",
+      "title": "後発地震情報 対象地域の週間天気",
+      "link": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
+      "published": "12/19 18:11",
+      "source": "Yahoo!ニュース",
+      "summary": "昨日18日午後9時55分頃、北海道東方沖を震源とするマグニチュード7.4の地震が発生し、北海道の根室地方で最大震度5強を観測しました。気象庁はこの地震を受けて今日19日午前0時15分に「北海道・三陸"
+    },
+    {
+      "category": "経済",
       "title": "利上げ決定 住宅購入者「想定外」",
       "link": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
       "published": "12/19 19:41",
       "source": "Yahoo!ニュース",
       "summary": "日本銀行が37年ぶりに年内3度目となる利上げを決めました。政策金利が上がると連動して上昇するのが住宅ローン。変動金利で借りている人は「5年ルール」にも注意が必要です。"
-    },
-    {
-      "category": "社会",
-      "title": "安保文書 注釈に安倍元首相の名前",
-      "link": "https://news.yahoo.co.jp/pickup/6606804?source=rss",
-      "published": "12/19 14:24",
-      "source": "Yahoo!ニュース",
-      "summary": "政府が18日に閣議決定した国家安全保障戦略には、注釈部分に安倍晋三元首相の名前が入った。関係者によると、安倍氏を信奉する自民党の重鎮が、中国に関する自身の意向が文書に反映されなかったのを受け入れる代"
-    },
-    {
-      "category": "経済",
-      "title": "コインランドリー進化 楽しむ場に",
-      "link": "https://news.yahoo.co.jp/pickup/6606818?source=rss",
-      "published": "12/19 16:22",
-      "source": "Yahoo!ニュース",
-      "summary": "コインランドリーが全国で増えている。共働き世帯の増加などを背景に、需要が拡大。かつての「暗くて無人」というイメージは、明るく清潔な空間へと刷新され、他業種との連携も広がっている。兵庫県内でも個性的な"
     },
     {
       "category": "AI・テクノロジー",
@@ -91,35 +139,27 @@
     },
     {
       "category": "IT",
-      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "published": "12/19 18:13",
+      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+      "published": "12/19 17:02",
       "source": "ITmedia",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
+      "summary": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。"
     },
     {
       "category": "主要",
-      "title": "20日午後～ 関東の山沿い大雪恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6606850?source=rss",
-      "published": "12/19 19:19",
+      "title": "モー娘。2年間で7人目の卒業発表",
+      "link": "https://news.yahoo.co.jp/pickup/6606878?source=rss",
+      "published": "12/19 23:14",
       "source": "Yahoo!ニュース",
-      "summary": "20日(日)午後から21日(月)にかけて関東甲信地方では山沿いや山地を中心に大雪となる恐れがあります。交通障害に注意・警戒が必要です。20日(日)夕方以降は平地でも雪のエリアが拡大し、内陸部を中心に"
-    },
-    {
-      "category": "社会",
-      "title": "後発地震情報 持ち出し品の携帯を",
-      "link": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
-      "published": "12/19 11:18",
-      "source": "Yahoo!ニュース",
-      "summary": "「北海道・三陸沖後発地震注意情報」の発表を受け、気象庁と防災庁が19日未明、東京都港区で合同記者会見し、今後1週間は特別な備えとして「すぐに逃げられる態勢を維持し、非常持ち出し品を常時携帯してほしい"
+      "summary": "モーニング娘。’26のリーダー・野中美希（27）が、来春開催のコンサートツアーをもってグループを卒業することが19日、公式サイトで発表された。グループは昨年、歴代最多となる4人が卒業。今年も6月に牧"
     },
     {
       "category": "経済",
-      "title": "「忘年会離れ」は本当? 街の声は",
-      "link": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
-      "published": "12/19 12:49",
+      "title": "「ランチ忘年会」開催の動き拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
+      "published": "12/19 17:47",
       "source": "Yahoo!ニュース",
-      "summary": "いま気になる話題についてみなさんの声を聞く、Nスタえひめの木曜日企画「あなたはどう?」。"
+      "summary": "長引く物価高や働き方の変化などで、忘年会を夜ではなく昼に開催する動きが広がっています。"
     },
     {
       "category": "AI・テクノロジー",
@@ -135,55 +175,7 @@
       "link": "https://news.yahoo.co.jp/pickup/6606812?source=rss",
       "published": "12/19 15:47",
       "source": "Yahoo!ニュース",
-      "summary": "地元・和歌山で陸上、野球、ラグビーの合同イベント「2026 TSUTSUGO SPORTS ACADEMY FESTIVAL × RIKUJO JAPAN」に参加 DeNAの筒香嘉智内野手が19日、"
-    },
-    {
-      "category": "IT",
-      "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
-      "published": "12/19 17:02",
-      "source": "ITmedia",
-      "summary": "メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。"
-    },
-    {
-      "category": "主要",
-      "title": "公園に車 女性死亡し女児が穴転落",
-      "link": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
-      "published": "12/19 18:56",
-      "source": "Yahoo!ニュース",
-      "summary": "大阪府岸和田市の公園で、進入してきた車の下敷きになった女性が死亡する事故がありました。この事故で破損したとみられるマンホールに女児が転落して救急搬送され、消防によると意識不明だということです。"
-    },
-    {
-      "category": "社会",
-      "title": "政府閣議決定 安保3文書の内容は",
-      "link": "https://news.yahoo.co.jp/pickup/6606776?source=rss",
-      "published": "12/19 09:59",
-      "source": "Yahoo!ニュース",
-      "summary": "政府は18日午後の臨時閣議で日本の外交・安全保障政策の基本指針となる「国家安全保障戦略」などの安保関連3文書を改定し、閣議決定しました。"
-    },
-    {
-      "category": "経済",
-      "title": "住宅ローン 識者「冷静な判断を」",
-      "link": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
-      "published": "12/19 10:15",
-      "source": "Yahoo!ニュース",
-      "summary": "日銀が今年3回目の利上げを決め、金利変動型住宅ローンの契約者は急ピッチの金利上昇に警戒を強めている。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "EUがTikTokに巨額制裁金3300億円",
-      "link": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
-      "published": "12/17 23:19",
-      "source": "Yahoo!ニュース",
-      "summary": "【フランクフルト共同】欧州連合（EU）欧州委員会は17日、中国系動画投稿アプリのTikTok（ティックトック）が「デジタルサービス法（DSA）」に違反したとして19億1千万ユーロ（約3300億円）の"
-    },
-    {
-      "category": "スポーツ",
-      "title": "日大 アメフト部後継が最上位Lに",
-      "link": "https://news.yahoo.co.jp/pickup/6606807?source=rss",
-      "published": "12/19 15:12",
-      "source": "Yahoo!ニュース",
-      "summary": "＜アメリカンフットボール・チャレンジマッチ：日体大9－28日大＞◇19日◇東京・アミノバイタルフィールド 部員の違法薬物事件で2023年に廃部となり、後継組織「有志の会」として関東大学リーグの2部（"
+      "summary": "地元・和歌山で陸上、野球、ラグビーの合同イベント「2026 TSUTSUGO SPORTS ACADEMY FESTIVAL × RIKUJO JAPAN」に参加 筒香嘉智内野手が19日、出身地の和"
     },
     {
       "category": "IT",
@@ -195,35 +187,19 @@
     },
     {
       "category": "主要",
-      "title": "パンチくん飼育の園 電話やまず",
-      "link": "https://news.yahoo.co.jp/pickup/6606845?source=rss",
-      "published": "12/19 18:53",
+      "title": "湯婆婆役の安達祐実 台湾の客称賛",
+      "link": "https://news.yahoo.co.jp/pickup/6606874?source=rss",
+      "published": "12/19 22:58",
       "source": "Yahoo!ニュース",
-      "summary": "オランウータンの縫いぐるみを母親代わりにする姿で人気を集めたニホンザルの雄「パンチ」（1歳）が11日に死んで1週間がたった。"
-    },
-    {
-      "category": "社会",
-      "title": "陸尉死亡 防衛相に首相「検証を」",
-      "link": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
-      "published": "12/19 09:54",
-      "source": "Yahoo!ニュース",
-      "summary": "高市早苗首相は18日、陸上自衛隊員らによる私的な「訓練」に参加した20代の男性3等陸尉が死亡した事件に関し「小泉進次郎防衛相には防衛省における検証を速やかに行い、課題解決に取り組んでもらいたい」と述"
+      "summary": "宮﨑駿監督のアニメーション映画を原作とする舞台『千と千尋の神隠し』の台湾公演が17日、台北の国家戯劇院で開幕した。公演2日目となる18日には、今回から湯婆婆／銭婆役で参加する安達祐実が、自身の初日を"
     },
     {
       "category": "経済",
-      "title": "冷蔵庫部品基準値超 最大2230万台",
-      "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
-      "published": "12/19 07:37",
+      "title": "「忘年会離れ」は本当? 街の声は",
+      "link": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
+      "published": "12/19 12:49",
       "source": "Yahoo!ニュース",
-      "summary": "ニデックは１８日、冷蔵庫の製氷機用給水ポンプの樹脂部品に、食品衛生法の基準値を超える化学物質が含まれていたと発表した。２０１９年に社内調査で法令違反が判明したにもかかわらず、公表していなかった。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "ローソン 調理ロボ50店に拡大方針",
-      "link": "https://news.yahoo.co.jp/pickup/6606614?source=rss",
-      "published": "12/17 22:01",
-      "source": "Yahoo!ニュース",
-      "summary": "ローソンの竹増貞信社長（57）は17日までに共同通信のインタビューに応じ、自動調理ロボットの導入店を2028年2月までに50店に拡大する方針を示した。コンビニ間の競争が激しくなる中、店内厨房やインタ"
+      "summary": "いま気になる話題についてみなさんの声を聞く、Nスタえひめの木曜日企画「あなたはどう?」。"
     },
     {
       "category": "スポーツ",
@@ -243,27 +219,19 @@
     },
     {
       "category": "主要",
-      "title": "後発地震情報 対象地域の週間天気",
-      "link": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
-      "published": "12/19 18:11",
+      "title": "地震続発の恐れ 調査委「注意を」",
+      "link": "https://news.yahoo.co.jp/pickup/6606873?source=rss",
+      "published": "12/19 22:53",
       "source": "Yahoo!ニュース",
-      "summary": "昨日18日午後9時55分頃、北海道東方沖を震源とするマグニチュード7.4の地震が発生し、北海道の根室地方で最大震度5強を観測しました。気象庁はこの地震を受けて今日19日午前0時15分に「北海道・三陸"
-    },
-    {
-      "category": "社会",
-      "title": "北海道三陸沖 後発巨大地震に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
-      "published": "12/19 01:21",
-      "source": "Yahoo!ニュース",
-      "summary": "気象庁は、北海道・三陸沖後発地震注意情報を発表しました。この地域で大きな地震があった際に、確率は低いものの、新たな大規模地震が発生する可能性が比較的高まるとされていますので、地震への普段の備えを再確"
+      "summary": "政府の地震調査委員会は「北海道・三陸沖後発地震注意情報」が出た北海道の震度5強の地震を受けて19日、臨時会合を開催した。小原一成委員長（防災科学技術研究所フェロー）は、会合後の記者会見で「この地域は"
     },
     {
       "category": "経済",
-      "title": "カバヤ食品 全商品の出荷停止",
-      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
-      "published": "12/18 23:13",
+      "title": "住宅ローン 識者「冷静な判断を」",
+      "link": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
+      "published": "12/19 10:15",
       "source": "Yahoo!ニュース",
-      "summary": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門"
+      "summary": "日銀が今年3回目の利上げを決め、金利変動型住宅ローンの契約者は急ピッチの金利上昇に警戒を強めている。"
     },
     {
       "category": "スポーツ",
@@ -283,19 +251,19 @@
     },
     {
       "category": "主要",
-      "title": "新作「デューン」中国で試写中止",
-      "link": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
-      "published": "12/19 18:04",
+      "title": "私的訓練 陸自で死亡通知出されず",
+      "link": "https://news.yahoo.co.jp/pickup/6606868?source=rss",
+      "published": "12/19 22:25",
       "source": "Yahoo!ニュース",
-      "summary": "ドゥニ・ヴィルヌーヴ監督の新作『デューン 砂の惑星PART3』が、中国での公開をめぐり、先行き不透明な状況に直面している。衣装デザイナーのジャクリーン・ウェストが、ティモシー・シャラメ演じるポール・"
+      "summary": "“私的な訓練”で自衛隊員が死亡した事件。毎日のように新事実が明らかになっていますが、隠蔽の意図はなかったのでしょうか。"
     },
     {
       "category": "経済",
-      "title": "住宅ローン軽減策を強化へ 国交相",
-      "link": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
-      "published": "12/18 21:54",
+      "title": "冷蔵庫部品基準値超 最大2230万台",
+      "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
+      "published": "12/19 07:37",
       "source": "Yahoo!ニュース",
-      "summary": "井林辰憲国土交通相は18日、住宅ローンの負担軽減策を強化すると表明した。長期固定金利型住宅ローン「フラット35」の金利引き下げを拡充するほか、金利の変動型と固定型を途中で変更可能なローン商品も金融機"
+      "summary": "ニデックは１８日、冷蔵庫の製氷機用給水ポンプの樹脂部品に、食品衛生法の基準値を超える化学物質が含まれていたと発表した。２０１９年に社内調査で法令違反が判明したにもかかわらず、公表していなかった。"
     },
     {
       "category": "スポーツ",
@@ -315,11 +283,19 @@
     },
     {
       "category": "主要",
-      "title": "NARUTOの新作 ジャンプで連載へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606833?source=rss",
-      "published": "12/19 17:52",
+      "title": "「家族じまい」相談 年末増加の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
+      "published": "12/19 20:51",
       "source": "Yahoo!ニュース",
-      "summary": "漫画『NARUTO-ナルト-』原作者・岸本斉史氏が描く新作漫画『NARUTO-ナルト- SHADOW RISING』の新情報が発表された。2027年に『週刊少年ジャンプ』で週刊連載されることが決定し"
+      "summary": "温かな親子関係は決して当たり前ではない。「親と決別したい」という子の声が可視化されるようになってきた。背景には虐待や過干渉の積み重ねによるストレスや恨みがある。家族代行サービスの一般社団法人LMN（"
+    },
+    {
+      "category": "経済",
+      "title": "カバヤ食品 全商品の出荷停止",
+      "link": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
+      "published": "12/18 23:13",
+      "source": "Yahoo!ニュース",
+      "summary": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門"
     },
     {
       "category": "IT",
