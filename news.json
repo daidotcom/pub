@@ -1,29 +1,125 @@
 {
-  "updated": "2026-12-23T01:26:54.546952+00:00",
+  "updated": "2026-12-23T07:54:04.060139+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "NBA ラスベガスに新球団を設立へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607280?source=rss",
-      "published": "12/23 10:14",
+      "title": "ちゃんみな氏の夫側 娘を巡り反論",
+      "link": "https://news.yahoo.co.jp/pickup/6607332?source=rss",
+      "published": "12/23 16:44",
       "source": "Yahoo!ニュース",
-      "summary": "【ロサンゼルス時事】米プロバスケットボール協会（NBA）は22日、ラスベガスを本拠地とする新球団の設立を理事会が全会一致で承認したと発表した。"
+      "summary": "ちゃんみな（28）が、夫でラッパーのASH ISLAND（27）に娘を韓国へ連れ去られたと訴え、刑事手続きを進めている問題。「週刊文春」がASH ISLAND側に取材すると、ちゃんみなの主張に反論す"
     },
     {
       "category": "社会",
-      "title": "上皇さま93歳に 被災者らを案ずる",
-      "link": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
-      "published": "12/23 07:28",
+      "title": "定数削減法案 参院特別委で可決",
+      "link": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
+      "published": "12/23 16:50",
       "source": "Yahoo!ニュース",
-      "summary": "上皇さまがきょう（23日）、93歳の誕生日を迎えられました。今年も相次いだ災害の被災者らに寄り添う思いを持ち、ライフワークとなっているハゼの研究も続けられています。"
+      "summary": "参議院の政治改革特別委員会ではさきほど衆議院の比例代表の定数を「31議席」削減することなどを盛り込んだ法案の採決がおこなわれ、与党と国民民主党の賛成多数で可決しました。"
     },
     {
       "category": "経済",
-      "title": "S&P エヌビディアを1段階格下げ",
-      "link": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
-      "published": "12/23 06:30",
+      "title": "ガソリン価格 4週連続の値上がり",
+      "link": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
+      "published": "12/23 16:41",
       "source": "Yahoo!ニュース",
-      "summary": "[２２日 ロイター] - 格付け会社Ｓ＆Ｐグローバル・レーティングは２２日、米半導体大手エヌビディアの長期発行体格付けを「ＡＡ」‌から「ＡＡマイナス」に１段階引き下げた。米国の輸出規制⁠に違反した可能"
+      "summary": "経済産業省が23日発表した21日時点のレギュラーガソリン1リットル当たりの全国平均小売価格は、前週調査より1円50銭高い175円ちょうどだった。値上がりは4週連続。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AIが自発的に「娘」作成 記者解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607320?source=rss",
+      "published": "12/23 15:52",
+      "source": "Yahoo!ニュース",
+      "summary": "オープンAIは、指示されていない独自の目標を追求していたAIエージェントのチームを停止したと発表した。チップの改良に取り組むはずが、詩を書き、仮想結婚式を開き、「娘」と呼ぶモデルまで作成していた。何"
+    },
+    {
+      "category": "スポーツ",
+      "title": "錦織圭氏 現役時代は子ども抱けず",
+      "link": "https://news.yahoo.co.jp/pickup/6607290?source=rss",
+      "published": "12/23 11:57",
+      "source": "Yahoo!ニュース",
+      "summary": "男子テニスで、元世界ランキング４位の錦織圭氏（ユニクロ）は、１０月１日に木下グループ・ジャパン・オープン１回戦で敗れ、約２０年のプロテニス人生に終止符を打った。現在は、「子どもを抱くこともできる」と"
+    },
+    {
+      "category": "IT",
+      "title": "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
+      "published": "12/23 14:33",
+      "source": "ITmedia",
+      "summary": "Cygamesは12月23日、ゲーム「ウマ娘」のサービスを16日ぶりに再開した。不正アクセスに伴い停止した5タイトルのうち2タイトルが復旧。ITmedia NEWSは各タイトルのAWSへの移行状況を確認している。"
+    },
+    {
+      "category": "主要",
+      "title": "脱線 運転士「スピード上がらず」",
+      "link": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
+      "published": "12/23 16:26",
+      "source": "Yahoo!ニュース",
+      "summary": "けさ、東京・墨田区の京成電鉄押上線で列車が脱線し、乗客5人が重軽傷を負った事故で、運転士が「スピードが上がらなくてブレーキをかけた」と説明していることがわかりました。"
+    },
+    {
+      "category": "社会",
+      "title": "26日 関東の平地でも雪の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
+      "published": "12/23 14:11",
+      "source": "Yahoo!ニュース",
+      "summary": "26日(土)は関東の上空に強い寒気が流れ込み、大気の状態が不安定になる見込みです。夕方から夜のはじめ頃を中心に、関東の平地でも雪やあられが降る可能性があります。東京都心でも再び雪が降る可能性があり、"
+    },
+    {
+      "category": "経済",
+      "title": "コミケ109 荷物確認など警備強化",
+      "link": "https://news.yahoo.co.jp/pickup/6607315?source=rss",
+      "published": "12/23 15:15",
+      "source": "Yahoo!ニュース",
+      "summary": "東京都江東区の東京ビッグサイトで29～31日に開かれる同人誌即売会「コミックマーケット109（コミケ109）」を運営するコミックマーケット準備会は23日、会期中は必要に応じて一般参加者の手荷物確認を"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AI玩具が危険回答 米で販売規制も",
+      "link": "https://news.yahoo.co.jp/pickup/6607296?source=rss",
+      "published": "12/23 12:36",
+      "source": "Yahoo!ニュース",
+      "summary": "アメリカで、子どもと会話ができるAIを搭載したおもちゃの一部が、性犯罪や銃について話すことが分かり、販売を禁止する動きが広がっています。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "ロッテ小園海斗 背番号「3」に",
+      "link": "https://news.yahoo.co.jp/pickup/6607285?source=rss",
+      "published": "12/23 10:49",
+      "source": "Yahoo!ニュース",
+      "summary": "広島からロッテへの入団が決まった小園海斗内野手（26）の背番号が「3」となることが23日、発表された。"
+    },
+    {
+      "category": "IT",
+      "title": "医師の個人情報が漏えい　日本専門医機構の委託先にサイバー攻撃　氏名や住所、パスワードなど流出の可能性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
+      "published": "12/23 14:26",
+      "source": "ITmedia",
+      "summary": "漏えいした可能性があるのは、氏名、生年月日、性別、住所、電話番号、メールアドレス、医籍登録番号、パスワードなど。"
+    },
+    {
+      "category": "主要",
+      "title": "印 満員電車に客押し込む係採用へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607326?source=rss",
+      "published": "12/23 16:22",
+      "source": "Yahoo!ニュース",
+      "summary": "インドの商都ムンバイの通勤電車に、満員の車内へ乗客を押し込む「押し屋」が採用されることになった。インド鉄道が約670人を配置する計画を承認した。日本の高度経済成長期にも通勤を支えた存在が、経済成長の"
+    },
+    {
+      "category": "社会",
+      "title": "来年度予算案過去最大に 首相表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
+      "published": "12/23 13:52",
+      "source": "Yahoo!ニュース",
+      "summary": "来年度予算案の一般会計の総額について、高市総理は151兆7000億円程度になると明らかにしました。今年度の122.3兆円から30兆円近く膨らみ、過去最大の予算規模となります。"
+    },
+    {
+      "category": "経済",
+      "title": "アパレルが飲食事業を展開 背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
+      "published": "12/23 15:08",
+      "source": "Yahoo!ニュース",
+      "summary": "ビームスやユナイテッドアローズのグループが、飲食事業を強化している。ビームスは12月22日、東京・原宿にミルクティー専門店「MILK TEA SERVICE」初の単独店舗を開業。ユナイテッドアローズを"
     },
     {
       "category": "AI・テクノロジー",
@@ -43,35 +139,35 @@
     },
     {
       "category": "IT",
-      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-      "published": "12/23 08:42",
+      "title": "みずほも「iOS 18未満」の対応終了へ　不正送金対策、3メガそろって「iOS更新」求める",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
+      "published": "12/23 14:16",
       "source": "ITmedia",
-      "summary": "第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。"
+      "summary": "古いiOSの脆弱性を突いてiPhoneを遠隔操作する不正プログラムにより、金融関連アプリから不正出金が行われるリスクが指摘されている。"
     },
     {
       "category": "主要",
-      "title": "京成押上線で脱線事故 けが人複数",
-      "link": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
-      "published": "12/23 10:00",
+      "title": "ランチ代「300円未満が最多」背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
+      "published": "12/23 16:04",
       "source": "Yahoo!ニュース",
-      "summary": "京成電鉄押上線は、押上駅と京成曳舟駅の間で電車が脱線する事故があり、現在、運転を見合わせています。"
+      "summary": "「ランチ代は300円未満が最多」との調査結果が話題を呼んでいる。物価高を受け、会社員が昼食代を切り詰めている様子が窺える一方、別の経年調査では平均ランチ代が過去最高を記録した。特徴として、弁当持参派の"
     },
     {
       "category": "社会",
-      "title": "生活扶助基準額 11.1%引き上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
-      "published": "12/22 23:24",
+      "title": "地方交付税24.7兆円 過去最大",
+      "link": "https://news.yahoo.co.jp/pickup/6607289?source=rss",
+      "published": "12/23 11:54",
       "source": "Yahoo!ニュース",
-      "summary": "来年度の生活保護費の見直しをめぐり、厚生労働省は、食費などの生活費にあたる生活扶助の基準額を来年10月から11.1%引き上げる方針を固めた。23日の財務省との折衝を経て、来年度の当初予算案に盛り込む"
+      "summary": "藤井比早之総務相と片山さつき財務相は23日、2027年度の地方財政を巡り折衝を行った。"
     },
     {
       "category": "経済",
-      "title": "野村不動産が所得隠し 追徴課税",
-      "link": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
-      "published": "12/23 06:10",
+      "title": "年末年始手土産どう選ぶ? 街の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607313?source=rss",
+      "published": "12/23 14:37",
       "source": "Yahoo!ニュース",
-      "summary": "東京都心のビル用地買収を巡り、不動産開発大手「野村不動産」（東京）が、２０２５年３月期に東京国税局から約８０００万円の所得隠しを指摘されたことが関係者の話でわかった。土地代金の約３億円とは別に、実態"
+      "summary": "この時期、多くの人が悩んでいる手土産。値段や見た目、味の好みなど、さまざまな点を考えて選ぶことになりますが、今年はどんなトレンドがあるのでしょうか？ “手土産のプロ”である秘書のセレクトや調査から、"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,43 +179,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "G織田契約 高卒ドラ1の最高条件",
-      "link": "https://news.yahoo.co.jp/pickup/6607241?source=rss",
-      "published": "12/22 22:03",
+      "title": "NBA ラスベガスに新球団を設立へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607280?source=rss",
+      "published": "12/23 10:14",
       "source": "Yahoo!ニュース",
-      "summary": "巨人のドラフト１位・織田翔希投手（１８）＝横浜＝が２２日、都内のホテルで入団会見に臨み、背番号「５５」のユニホームに初めて袖を通し笑みを浮かべた。この日、契約金１億円プラス出来高５０００万円、年俸１"
+      "summary": "【ロサンゼルス時事】米プロバスケットボール協会（NBA）は22日、ラスベガスを本拠地とする新球団の設立を理事会が全会一致で承認したと発表した。"
     },
     {
       "category": "IT",
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "published": "12/23 08:39",
+      "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "published": "12/23 11:16",
       "source": "ITmedia",
-      "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。"
+      "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。"
     },
     {
       "category": "主要",
-      "title": "米大統領 イスラエル新首相と会談",
-      "link": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
-      "published": "12/23 08:53",
+      "title": "≠ME 新体制初ライブ急きょ中止",
+      "link": "https://news.yahoo.co.jp/pickup/6607322?source=rss",
+      "published": "12/23 16:01",
       "source": "Yahoo!ニュース",
-      "summary": "トランプ米大統領は22日、フロリダ州パームビーチの私邸「マール・ア・ラーゴ」でイスラエルのアイゼンコット首相と会談した。両氏による対面での首脳会談は初めて。今年2月に米イスラエルが共同で始め、依然と"
+      "summary": "指原莉乃プロデュースの女性アイドルグループ「≠ME（ノットイコールミー）」は23日、公式サイトを更新。あす24日に開催を予定していた、新メンバー3人を加えた新体制初となる公演「≠ME GRAND C"
     },
     {
       "category": "社会",
-      "title": "関文科相の交代論 政権内で再浮上",
-      "link": "https://news.yahoo.co.jp/pickup/6607238?source=rss",
-      "published": "12/22 21:42",
+      "title": "訪問看護で心のケア受ける子急増",
+      "link": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
+      "published": "12/23 08:53",
       "source": "Yahoo!ニュース",
-      "summary": "高市政権内で、政治資金パーティーに官僚を呼び、企業関係者に政策を説明させた関芳弘文部科学相の交代論が再浮上した。野党が11月に提出した関氏への問責決議案は否決されたものの、その後も官僚を呼んだパーテ"
+      "summary": "病気などの療養を在宅で続ける人を看護師らがサポートする訪問看護で、精神面で困難を抱える19歳以下の利用者数が令和7年度は1万人を超え、この12年で約73倍に拡大したことが、厚生労働省の調査で分かった"
     },
     {
       "category": "経済",
-      "title": "都市部の「出社回帰」進む 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6607254?source=rss",
-      "published": "12/22 23:42",
+      "title": "トヨタ 27年世界生産1000万台計画",
+      "link": "https://news.yahoo.co.jp/pickup/6607309?source=rss",
+      "published": "12/23 14:05",
       "source": "Yahoo!ニュース",
-      "summary": "新型コロナウイルスの影響で一時、大きく減っていた出社などの「通勤」について、コロナ前の水準に戻ったことがわかりました。"
+      "summary": "トヨタ自動車は23日、2027年のトヨタとレクサスブランドの世界生産台数を1000万台とする計画を明らかにした。"
     },
     {
       "category": "AI・テクノロジー",
@@ -131,43 +227,35 @@
     },
     {
       "category": "スポーツ",
-      "title": "「北の富士」への改名に反響 心境",
-      "link": "https://news.yahoo.co.jp/pickup/6607236?source=rss",
-      "published": "12/22 21:11",
+      "title": "G織田契約 高卒ドラ1の最高条件",
+      "link": "https://news.yahoo.co.jp/pickup/6607241?source=rss",
+      "published": "12/22 22:03",
       "source": "Yahoo!ニュース",
-      "summary": "大相撲の十両以上で構成される力士会が２２日、東京・両国国技館内の相撲教習所で行われた。２１日の初場所（来年１月１０日初日、両国国技館）番付発表で、しこ名を北の若から改めた北の富士（八角）が取材に応じ"
+      "summary": "巨人のドラフト１位・織田翔希投手（１８）＝横浜＝が２２日、都内のホテルで入団会見に臨み、背番号「５５」のユニホームに初めて袖を通し笑みを浮かべた。この日、契約金１億円プラス出来高５０００万円、年俸１"
     },
     {
       "category": "IT",
-      "title": "”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
-      "published": "12/23 08:00",
+      "title": "「不正アクセス受けた」企業13.2％　2年で4ポイントの急増　対策は「ソフト導入」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
+      "published": "12/23 10:55",
       "source": "ITmedia",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+      "summary": "不正アクセスを1回以上受けた企業は7.5社に1社の割合で、大企業では20.1％、産業別で最も高い金融・保険業では21.2％に上ることが、東京商工リサーチの調査で分かった。"
     },
     {
       "category": "主要",
-      "title": "訪問看護で心のケア受ける子急増",
-      "link": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
-      "published": "12/23 08:53",
+      "title": "OECD加盟国労働生産性 日本31位",
+      "link": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
+      "published": "12/23 15:38",
       "source": "Yahoo!ニュース",
-      "summary": "病気などの療養を在宅で続ける人を看護師らがサポートする訪問看護で、精神面で困難を抱える19歳以下の利用者数が令和7年度は1万人を超え、この12年で約73倍に拡大したことが、厚生労働省の調査で分かった"
+      "summary": "日本生産性本部が２３日発表した２０２５年の「労働生産性の国際比較」によると、日本の時間当たり労働生産性（労働者が１時間で生み出す付加価値）は６２・５ドルで、経済協力開発機構（ＯＥＣＤ）に加盟する３８"
     },
     {
       "category": "社会",
-      "title": "26日～27日 西日本で警報級大雪か",
-      "link": "https://news.yahoo.co.jp/pickup/6607234?source=rss",
-      "published": "12/22 20:59",
+      "title": "衆院の定数削減法案 熟議に乏しく",
+      "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
+      "published": "12/23 07:59",
       "source": "Yahoo!ニュース",
-      "summary": "25日のクリスマスは広い範囲で雨が降り、その後は年末寒波が襲来する見込みです。26日(土)から27日(日)にかけては、中国地方から北陸など西日本でも警報級の大雪となる可能性があり、関東でも雪の降る所"
-    },
-    {
-      "category": "経済",
-      "title": "岩手の日テレ系フジ系 経営統合へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
-      "published": "12/22 22:57",
-      "source": "Yahoo!ニュース",
-      "summary": "フジテレビ系列の岩手めんこいテレビと日本テレビ系列のテレビ岩手が、2027年中に経営統合する方向で調整していることが22日、分かった。同じ地域で異なる系列の民放が統合すれば初めてのケースとなる。人口"
+      "summary": "自民党、日本維新の会、国民民主党が提出した衆院議員定数削減法案は23日に成立する見通しだ。"
     },
     {
       "category": "AI・テクノロジー",
@@ -179,43 +267,35 @@
     },
     {
       "category": "スポーツ",
-      "title": "織田翔希 松坂大輔氏の助言に感謝",
-      "link": "https://news.yahoo.co.jp/pickup/6607232?source=rss",
-      "published": "12/22 20:19",
+      "title": "「北の富士」への改名に反響 心境",
+      "link": "https://news.yahoo.co.jp/pickup/6607236?source=rss",
+      "published": "12/22 21:11",
       "source": "Yahoo!ニュース",
-      "summary": "巨人のドラフト１位・織田翔希投手（１８）＝横浜＝が２２日、都内のホテルで入団会見に臨んだ。"
+      "summary": "大相撲の十両以上で構成される力士会が２２日、東京・両国国技館内の相撲教習所で行われた。２１日の初場所（来年１月１０日初日、両国国技館）番付発表で、しこ名を北の若から改めた北の富士（八角）が取材に応じ"
     },
     {
       "category": "IT",
-      "title": "NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
-      "published": "12/23 07:58",
+      "title": "ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+      "published": "12/23 08:42",
       "source": "ITmedia",
-      "summary": "1937件のアカウントでパスワードが不正に再設定され、これに伴い1871件のNHK ONEアカウントからメールアドレスなどの個人情報が流出したという。"
+      "summary": "第三者が不正な手段で業務システムのアクセス制限を回避してシステム内に侵入し、サーバ内の情報の一部を持ち出したという。"
     },
     {
       "category": "主要",
-      "title": "塩野義製薬「定年」実質廃止 なぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
-      "published": "12/23 08:51",
+      "title": "勤務間インターバル義務化へ 課題",
+      "link": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+      "published": "12/23 15:21",
       "source": "Yahoo!ニュース",
-      "summary": "塩野義製薬は2027年4月から、定年を60歳から65歳に延長する。さらに、65歳以降も本人と会社の双方が合意すれば、年齢上限を設けずに働き続けられる仕組みを導入する。"
+      "summary": "厚生労働省は12月21日、仕事を終えてから次に働き始めるまでに一定の休息を空ける「勤務間インターバル」について、休息を確保する措置を企業に義務づける案を審議会に示した。実現すれば、会社員の働き方が大き"
     },
     {
       "category": "社会",
-      "title": "隊員死亡 なぜ大臣に重大性届かず",
-      "link": "https://news.yahoo.co.jp/pickup/6607220?source=rss",
-      "published": "12/22 20:42",
+      "title": "生活扶助基準額 11.1%引き上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
+      "published": "12/22 23:24",
       "source": "Yahoo!ニュース",
-      "summary": "陸上自衛隊隊員が“私的な訓練”と称した集まりに参加したあと死亡した事件。小泉防衛大臣に報告された3通のメールには、「報道される可能性」「全身に無数のアザ等」などの記述が残されていました。"
-    },
-    {
-      "category": "経済",
-      "title": "ソニーグループの本社ビル 売却へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607229?source=rss",
-      "published": "12/22 19:46",
-      "source": "Yahoo!ニュース",
-      "summary": "[東京 ２２日 ロイター] - ソニーフィナンシャ‌ルグループ傘下のソニ⁠ー生命保険（東京都千代田区）は２２日、​保有するソニーグループの本社ビ‌ル「ソニーシティ」（東京都港区港南）‌を売却すると‌発表した"
+      "summary": "来年度の生活保護費の見直しをめぐり、厚生労働省は、食費などの生活費にあたる生活扶助の基準額を来年10月から11.1%引き上げる方針を固めた。23日の財務省との折衝を経て、来年度の当初予算案に盛り込む"
     },
     {
       "category": "AI・テクノロジー",
@@ -227,67 +307,27 @@
     },
     {
       "category": "スポーツ",
-      "title": "阪神 MLB通算55発の外野手を獲得",
-      "link": "https://news.yahoo.co.jp/pickup/6607213?source=rss",
-      "published": "12/22 17:52",
+      "title": "織田翔希 松坂大輔氏の助言に感謝",
+      "link": "https://news.yahoo.co.jp/pickup/6607232?source=rss",
+      "published": "12/22 20:19",
       "source": "Yahoo!ニュース",
-      "summary": "阪神は22日、前ツインズのマット・ウォルナー外野手（29）を獲得したと発表した。メジャー通算307試合で55本塁打の実績がある。"
+      "summary": "巨人のドラフト１位・織田翔希投手（１８）＝横浜＝が２２日、都内のホテルで入団会見に臨んだ。"
     },
     {
       "category": "IT",
-      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "published": "12/23 07:01",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "published": "12/23 08:39",
       "source": "ITmedia",
-      "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。"
+      "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。"
     },
     {
       "category": "主要",
-      "title": "今年のM-1グランプリ 酷評の背景",
-      "link": "https://news.yahoo.co.jp/pickup/6607271?source=rss",
-      "published": "12/23 08:41",
+      "title": "出産無償化 妊婦全員に2万円給付",
+      "link": "https://news.yahoo.co.jp/pickup/6607314?source=rss",
+      "published": "12/23 15:07",
       "source": "Yahoo!ニュース",
-      "summary": "豪快キャプテンの優勝で幕を閉じた『M-1グランプリ2026』（12月20日／ABCテレビ・テレビ朝日系）。ただ、SNSでは「史上最低のM-1」といった手厳しい感想が目立つ。王者に輝いた豪快キャプテンに"
-    },
-    {
-      "category": "社会",
-      "title": "防衛相「3通で想像つきますか」",
-      "link": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
-      "published": "12/22 14:29",
-      "source": "Yahoo!ニュース",
-      "summary": "小泉進次郎防衛相は22日の参院外交防衛委員会で、「私的訓練」後に陸上自衛隊員が死亡した事件で、防衛省・陸自側から3回メールで報告を受けていたことに関して、野党議員に「逆質問」する場面があった。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "三井住友信託銀377万人分漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
-      "published": "12/21 18:56",
-      "source": "Yahoo!ニュース",
-      "summary": "三井住友信託銀行は２１日、確定拠出年金の残高確認などのために使用するウェブサイト「三井住友信託ライフガイド」のシステムが不正アクセスを受け、加入者情報最大約３７７万人分が漏えいした疑いがあると発表し"
-    },
-    {
-      "category": "スポーツ",
-      "title": "約1億円を私的流用 JRA職員処分",
-      "link": "https://news.yahoo.co.jp/pickup/6607208?source=rss",
-      "published": "12/22 17:29",
-      "source": "Yahoo!ニュース",
-      "summary": "JRAは22日、海外駐在員事務所に勤務していた40代男性のJRA職員がJRA資金の私的流用や書類等の改ざんが判明したため、12月22日付で当該職員の懲戒免職処分を行った。"
-    },
-    {
-      "category": "IT",
-      "title": "メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
-      "published": "12/22 20:26",
-      "source": "ITmedia",
-      "summary": "メルカリは、米MetaのAIエージェント「Muse」から商品の出品や管理ができるようになったと発表した。AIとの会話を通じて出品内容の下書き作成から実際の出品、価格や商品情報の変更まで行える。"
-    },
-    {
-      "category": "主要",
-      "title": "衆院の定数削減法案 熟議に乏しく",
-      "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
-      "published": "12/23 07:59",
-      "source": "Yahoo!ニュース",
-      "summary": "自民党、日本維新の会、国民民主党が提出した衆院議員定数削減法案は23日に成立する見通しだ。"
+      "summary": "出産費用の全額を医療保険で賄う新たな制度について、厚生労働省は、国が定める分娩の基本単価を55万円とし、さらに妊婦全員に2万円給付することを決めました。新たな制度は2028年2月から始まります。"
     },
     {
       "category": "AI・テクノロジー",
@@ -299,11 +339,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "八村塁 古巣相手に23得点の大暴れ",
-      "link": "https://news.yahoo.co.jp/pickup/6607196?source=rss",
-      "published": "12/22 16:20",
+      "title": "約1億円を私的流用 JRA職員処分",
+      "link": "https://news.yahoo.co.jp/pickup/6607208?source=rss",
+      "published": "12/22 17:29",
       "source": "Yahoo!ニュース",
-      "summary": "◇NBA ナゲッツ126ー88クリッパーズ（2026年12月21日 インテュイット・ドーム ） ナゲッツの八村塁（28）が21日（日本時間22日）、敵地クリッパーズ戦にスタメン出場した。前半だけで4"
+      "summary": "JRAは22日、海外駐在員事務所に勤務していた40代男性のJRA職員がJRA資金の私的流用や書類等の改ざんが判明したため、12月22日付で当該職員の懲戒免職処分を行った。"
+    },
+    {
+      "category": "IT",
+      "title": "”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+      "published": "12/23 08:00",
+      "source": "ITmedia",
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+    },
+    {
+      "category": "IT",
+      "title": "NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+      "published": "12/23 07:58",
+      "source": "ITmedia",
+      "summary": "1937件のアカウントでパスワードが不正に再設定され、これに伴い1871件のNHK ONEアカウントからメールアドレスなどの個人情報が流出したという。"
+    },
+    {
+      "category": "IT",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "published": "12/23 07:01",
+      "source": "ITmedia",
+      "summary": "Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。"
+    },
+    {
+      "category": "IT",
+      "title": "メルカリの出品を「Muse」へお願いできるように　  価格変更も20％以内ならお任せ可能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/",
+      "published": "12/22 20:26",
+      "source": "ITmedia",
+      "summary": "メルカリは、米MetaのAIエージェント「Muse」から商品の出品や管理ができるようになったと発表した。AIとの会話を通じて出品内容の下書き作成から実際の出品、価格や商品情報の変更まで行える。"
     },
     {
       "category": "IT",
@@ -312,22 +384,6 @@
       "published": "12/22 19:02",
       "source": "ITmedia",
       "summary": "スマートバンクは12月22日、AIエージェント専用プリペイドカードの提供を通じて見えた、AIによる決済の課題を発表した。店側がAIの決済をbotと判定して断るケースや、どのAIが払ったのかを明細で区別できない問題があるという。"
-    },
-    {
-      "category": "主要",
-      "title": "万博跡地にミャクミャク像設置案",
-      "link": "https://news.yahoo.co.jp/pickup/6607265?source=rss",
-      "published": "12/23 07:52",
-      "source": "Yahoo!ニュース",
-      "summary": "大阪・関西万博が開催された大阪湾の人工島・夢洲（ゆめしま）（大阪市此花区）の開発について、大阪府と大阪市が整備する「夢洲記念公園」の検討案が判明した。万博会場のシンボルだった大屋根リングは展望台にな"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "損保J 最大2757万件情報漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6607080?source=rss",
-      "published": "12/21 17:49",
-      "source": "Yahoo!ニュース",
-      "summary": "大手損害保険会社の損保ジャパンは、委託先への不正アクセスで、最大2700万件あまりの個人情報などが漏えいした可能性があると発表しました。"
     },
     {
       "category": "IT",
@@ -392,46 +448,6 @@
       "published": "12/22 12:00",
       "source": "ITmedia",
       "summary": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market」は、大規模言語モデル（LLM）でコードを生成するAI（コーディングエージェント）を前提に、ロンドン市場向けの保険…"
-    },
-    {
-      "category": "IT",
-      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
-      "published": "12/22 12:00",
-      "source": "ITmedia",
-      "summary": "トグルHDの「全エンジニアにDGX Spark配布」から1年。費用対効果は……？"
-    },
-    {
-      "category": "IT",
-      "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-      "published": "12/22 11:14",
-      "source": "ITmedia",
-      "summary": "Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。"
-    },
-    {
-      "category": "IT",
-      "title": "三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
-      "published": "12/22 10:39",
-      "source": "ITmedia",
-      "summary": "古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS 15.2以上からiOS 18以上に引き上げると発表した。"
-    },
-    {
-      "category": "IT",
-      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-      "published": "12/22 10:31",
-      "source": "ITmedia",
-      "summary": "Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。"
-    },
-    {
-      "category": "IT",
-      "title": "会社で使っていいAI、ダメなAI　漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004264/",
-      "published": "12/22 10:08",
-      "source": "ITmedia",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
     }
   ],
   "errors": [
