@@ -1,13 +1,61 @@
 {
-  "updated": "2026-12-26T19:44:56.321518+00:00",
+  "updated": "2026-12-26T23:07:08.757323+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "中古家電 外国人バイヤーが熱視線",
-      "link": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
-      "published": "12/26 23:38",
+      "title": "日本海側中心に雪 車立ち往生警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
+      "published": "12/27 08:00",
       "source": "Yahoo!ニュース",
-      "summary": "リユース品市場に異変が起きている。家電製品など日本で使われた中古品を買い求める海外バイヤーが増えているのだという。中古品オークションを訪ねた。"
+      "summary": "27日(日)も冬型の気圧配置で、この冬一番の寒気が流れ込んでいます。日本海側を中心に雪が降り、北陸から九州北部を中心に大雪となる所があるでしょう。道路への影響リスクが高い状況が続きそうです。積雪や路"
+    },
+    {
+      "category": "社会",
+      "title": "出生率の目標値 13県が取り下げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+      "published": "12/27 07:37",
+      "source": "Yahoo!ニュース",
+      "summary": "自治体が少子化対策として掲げてきた合計特殊出生率の目標設定を取りやめる動きが広がっている。読売新聞が４７都道府県を対象に今月行った調査では、出生率に関する目標を掲げていた３８道府県のうち、３割強の１"
+    },
+    {
+      "category": "経済",
+      "title": "急拡大するコメ兵 売上高5年で4倍",
+      "link": "https://news.yahoo.co.jp/pickup/6607745?source=rss",
+      "published": "12/27 08:00",
+      "source": "Yahoo!ニュース",
+      "summary": "買い取り販売店「KOMEHYO」（以下、コメ兵）を見かける機会が増えた。近年は各地で店舗数を拡大し、百貨店内にも手を伸ばしている。コメ兵が取り扱うのは、時計や装飾品などの高額品だ。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "Anthropic広報が明かす AI実践術",
+      "link": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
+      "published": "12/26 20:00",
+      "source": "Yahoo!ニュース",
+      "summary": "生成AI開発企業として初めて米ナスダック市場に上場した米Anthropic。その日本法人で、日本と韓国の広報を1人で担うのが寒田美緒氏だ。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "上福ゆき プロレス引退試合で搬送",
+      "link": "https://news.yahoo.co.jp/pickup/6607725?source=rss",
+      "published": "12/26 22:20",
+      "source": "Yahoo!ニュース",
+      "summary": "＜東京女子プロレス：後楽園大会「TJPW Year－End Party 2026～上福ゆき卒業スペシャル～」＞ 今大会をもって東京女子を卒業し、プロレスラーを引退する上福ゆき（33）が、ダブルメイン"
+    },
+    {
+      "category": "IT",
+      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+      "published": "12/26 16:22",
+      "source": "ITmedia",
+      "summary": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。"
+    },
+    {
+      "category": "主要",
+      "title": "住吉りをん 氷上に銀メダル落ちる",
+      "link": "https://news.yahoo.co.jp/pickup/6607744?source=rss",
+      "published": "12/27 07:51",
+      "source": "Yahoo!ニュース",
+      "summary": "◆フィギュアスケート 全日本選手権 兼世界選手権代表選考会 第２日（２６日、大阪・東和薬品ＲＡＣＴＡＢドーム） 女子フリーが行われ、ショートプログラム（ＳＰ）２位から出た住吉りをん（オリエンタルバイ"
     },
     {
       "category": "社会",
@@ -27,35 +75,35 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "Anthropic広報が明かす AI実践術",
-      "link": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
-      "published": "12/26 20:00",
+      "title": "AIでは満たされぬ何か くれる場所",
+      "link": "https://news.yahoo.co.jp/pickup/6607685?source=rss",
+      "published": "12/26 17:00",
       "source": "Yahoo!ニュース",
-      "summary": "生成AI開発企業として初めて米ナスダック市場に上場した米Anthropic。その日本法人で、日本と韓国の広報を1人で担うのが寒田美緒氏だ。"
+      "summary": "今年も、AIをめぐる様々なニュースを伝えてきました。AIは私たちの社会に急速に浸透し、暮らしを便利で快適なものにしています。その一方で、人には、それだけでは満たされない何かがあるのではないでしょうか"
     },
     {
       "category": "スポーツ",
-      "title": "J1「異議」での警告増 対処厳しく",
-      "link": "https://news.yahoo.co.jp/pickup/6607702?source=rss",
-      "published": "12/26 19:23",
+      "title": "武豊 レースで声上げ注意を促す",
+      "link": "https://news.yahoo.co.jp/pickup/6607723?source=rss",
+      "published": "12/26 22:12",
       "source": "Yahoo!ニュース",
-      "summary": "今季J1リーグにおける警告・退場の傾向 2026年12月19日でJ1リーグもウインターブレイクに入った。現在までの消化試合数は199試合。ここで、今シーズンの警告・退場の傾向を見ておこう。"
+      "summary": "◇第43回ホープフルステークス 芝2000メートル（2026年12月26日 中山競馬場） 2歳中距離路線の王者を決めるG1「第43回ホープフルS」が26日、中山競馬場で行われ、C・ルメール（47）騎"
     },
     {
       "category": "IT",
-      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
-      "published": "12/26 16:22",
+      "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+      "published": "12/26 09:30",
       "source": "ITmedia",
-      "summary": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。"
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
     },
     {
       "category": "主要",
-      "title": "自民道県連 パーティー開催大幅増",
-      "link": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
-      "published": "12/26 23:22",
+      "title": "18歳中井亜美 涙の全日本初優勝",
+      "link": "https://news.yahoo.co.jp/pickup/6607747?source=rss",
+      "published": "12/27 07:50",
       "source": "Yahoo!ニュース",
-      "summary": "自民党47都道府県連のうち14道県連が2025年に政治資金パーティーを計19回開き、総額8億915万円の収入を得ていたことが26日、政治資金収支報告書で分かった。国会議員による派閥裏金事件の影響で開"
+      "summary": "全日本選手権女子フリー フィギュアスケートの全日本選手権は26日に大阪・東和薬品RACTABドームで行われ、女子フリーに中井亜美（TOKIOインカラミ）が最終滑走で登場。149.11点をマークして合"
     },
     {
       "category": "社会",
@@ -75,54 +123,6 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "AIでは満たされぬ何か くれる場所",
-      "link": "https://news.yahoo.co.jp/pickup/6607685?source=rss",
-      "published": "12/26 17:00",
-      "source": "Yahoo!ニュース",
-      "summary": "今年も、AIをめぐる様々なニュースを伝えてきました。AIは私たちの社会に急速に浸透し、暮らしを便利で快適なものにしています。その一方で、人には、それだけでは満たされない何かがあるのではないでしょうか"
-    },
-    {
-      "category": "スポーツ",
-      "title": "しょまりん4位発進 観客は大歓声",
-      "link": "https://news.yahoo.co.jp/pickup/6607697?source=rss",
-      "published": "12/26 18:42",
-      "source": "Yahoo!ニュース",
-      "summary": "＜フィギュアスケート：全日本選手権＞◇26日◇大阪・東和薬品RACTABドーム◇アイスダンス・リズムダンス（RD） 結成1年目の「しょまりん」こと本田真凜（25）宇野昌磨（29）組（トヨタ自動車）が"
-    },
-    {
-      "category": "IT",
-      "title": "AIに調べごとを頼み……失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
-      "published": "12/26 09:30",
-      "source": "ITmedia",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
-    },
-    {
-      "category": "主要",
-      "title": "観光公害で苦情 市が駐車場閉鎖",
-      "link": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
-      "published": "12/26 23:07",
-      "source": "Yahoo!ニュース",
-      "summary": "兵庫県丹波市は２５日、同市春日町黒井の国史跡・黒井城跡の登山口近くにある市有の無料駐車場２か所を閉鎖した。雲海スポットとして知られるが、一部の見物客による早朝や深夜の騒音やごみのポイ捨てが問題化。住"
-    },
-    {
-      "category": "社会",
-      "title": "動物殺し実刑判決 識者「画期的」",
-      "link": "https://news.yahoo.co.jp/pickup/6607692?source=rss",
-      "published": "12/26 18:11",
-      "source": "Yahoo!ニュース",
-      "summary": "ハムスター55匹を殺したとして、動物愛護法違反の罪に問われた岩手県立高校の職員に対して、盛岡地裁は12月下旬、拘禁刑1年6カ月の実刑判決を下した。"
-    },
-    {
-      "category": "経済",
-      "title": "極端に安い国際線航空券 なぜ発生",
-      "link": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
-      "published": "12/26 17:01",
-      "source": "Yahoo!ニュース",
-      "summary": "2026年12月15日、SNSのXをある情報が駆け巡った。「東京発オーストラリア経由ロンドン行きのカンタス航空ビジネスクラスが、片道総額4万円台という信じられない低運賃で販売されている」というのだ。"
-    },
-    {
-      "category": "AI・テクノロジー",
       "title": "冬休み「ドパガキ」化に注意",
       "link": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
       "published": "12/26 15:15",
@@ -131,11 +131,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "C大阪 新監督に渡辺晋氏が就任",
-      "link": "https://news.yahoo.co.jp/pickup/6607688?source=rss",
-      "published": "12/26 17:29",
+      "title": "J1「異議」での警告増 対処厳しく",
+      "link": "https://news.yahoo.co.jp/pickup/6607702?source=rss",
+      "published": "12/26 19:23",
       "source": "Yahoo!ニュース",
-      "summary": "C大阪は26日、新監督にかつて仙台（現J2）などを指揮した経験を持つ渡辺晋氏（53）が就任すると発表した。韓国1部蔚山でコーチを務めていたが、今季限りでの退任が既に決まっていた。"
+      "summary": "今季J1リーグにおける警告・退場の傾向 2026年12月19日でJ1リーグもウインターブレイクに入った。現在までの消化試合数は199試合。ここで、今シーズンの警告・退場の傾向を見ておこう。"
     },
     {
       "category": "IT",
@@ -147,19 +147,19 @@
     },
     {
       "category": "主要",
-      "title": "日本海側中心に大雪 情報まとめ",
-      "link": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
-      "published": "12/26 22:57",
+      "title": "3歳死亡 幼稚園の活動で雪遊び",
+      "link": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
+      "published": "12/27 07:46",
       "source": "Yahoo!ニュース",
-      "summary": "日本海側中心に大雪 降雪の見通しや交通影響"
+      "summary": "26日午後2時20分ごろ、新潟県湯沢町の道路わきの側溝で、スキーウェア姿の男の子が倒れているのが見つかった。新潟県警によると、発見時に意識がなく、搬送後に死亡が確認された。"
     },
     {
       "category": "社会",
-      "title": "防衛相会見 フリー記者同士が応酬",
-      "link": "https://news.yahoo.co.jp/pickup/6607672?source=rss",
-      "published": "12/26 15:25",
+      "title": "動物殺し実刑判決 識者「画期的」",
+      "link": "https://news.yahoo.co.jp/pickup/6607692?source=rss",
+      "published": "12/26 18:11",
       "source": "Yahoo!ニュース",
-      "summary": "小泉進次郎防衛相が25日、防衛省で開いた記者会見で、フリージャーナリストの横田一氏がTBS系の番組「報道特集」を根拠に、陸上自衛隊の駐屯地で箝口令（かんこうれい）が敷かれていると追及。小泉氏と応酬を"
+      "summary": "ハムスター55匹を殺したとして、動物愛護法違反の罪に問われた岩手県立高校の職員に対して、盛岡地裁は12月下旬、拘禁刑1年6カ月の実刑判決を下した。"
     },
     {
       "category": "経済",
@@ -179,11 +179,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "NBA レブロンと長男の初対決実現",
-      "link": "https://news.yahoo.co.jp/pickup/6607657?source=rss",
-      "published": "12/26 12:25",
+      "title": "しょまりん4位発進 観客は大歓声",
+      "link": "https://news.yahoo.co.jp/pickup/6607697?source=rss",
+      "published": "12/26 18:42",
       "source": "Yahoo!ニュース",
-      "summary": "◇NBA 76ers126ー104レイカーズ（2026年12月25日 クリプト・ドットコム・アリーナ） 76ersのレブロン・ジェームズ（41）が25日（日本時間26日）の敵地レイカーズ戦にスタメン"
+      "summary": "＜フィギュアスケート：全日本選手権＞◇26日◇大阪・東和薬品RACTABドーム◇アイスダンス・リズムダンス（RD） 結成1年目の「しょまりん」こと本田真凜（25）宇野昌磨（29）組（トヨタ自動車）が"
     },
     {
       "category": "IT",
@@ -195,19 +195,19 @@
     },
     {
       "category": "主要",
-      "title": "上福ゆき プロレス引退試合で搬送",
-      "link": "https://news.yahoo.co.jp/pickup/6607725?source=rss",
-      "published": "12/26 22:20",
+      "title": "久保田と井口 M-1酷評の声に持論",
+      "link": "https://news.yahoo.co.jp/pickup/6607742?source=rss",
+      "published": "12/27 07:33",
       "source": "Yahoo!ニュース",
-      "summary": "＜東京女子プロレス：後楽園大会「TJPW Year－End Party 2026～上福ゆき卒業スペシャル～」＞ 今大会をもって東京女子を卒業し、プロレスラーを引退する上福ゆき（33）が、ダブルメイン"
+      "summary": "お笑いコンビ・とろサーモンの久保田かずのぶと、ウエストランドの井口浩之が２６日、都内で、書籍「耳の穴かっぽじって聞け！番組読（毒）本」（ＫＡＤＯＫＡＷＡ）の発売記念イベントを開催。２０日に決勝が行わ"
     },
     {
       "category": "社会",
-      "title": "フリーメイソンが情報公開? 実態",
-      "link": "https://news.yahoo.co.jp/pickup/6607650?source=rss",
-      "published": "12/26 11:08",
+      "title": "防衛相会見 フリー記者同士が応酬",
+      "link": "https://news.yahoo.co.jp/pickup/6607672?source=rss",
+      "published": "12/26 15:25",
       "source": "Yahoo!ニュース",
-      "summary": "２０２６年１１月１４日、私は沖縄県北中城村のレンガ張りの建物にいた。とある説明会に招かれたのだ。"
+      "summary": "小泉進次郎防衛相が25日、防衛省で開いた記者会見で、フリージャーナリストの横田一氏がTBS系の番組「報道特集」を根拠に、陸上自衛隊の駐屯地で箝口令（かんこうれい）が敷かれていると追及。小泉氏と応酬を"
     },
     {
       "category": "経済",
@@ -227,11 +227,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "中井亜美SP首位 練習不調も一変",
-      "link": "https://news.yahoo.co.jp/pickup/6607629?source=rss",
-      "published": "12/26 07:48",
+      "title": "C大阪 新監督に渡辺晋氏が就任",
+      "link": "https://news.yahoo.co.jp/pickup/6607688?source=rss",
+      "published": "12/26 17:29",
       "source": "Yahoo!ニュース",
-      "summary": "◆フィギュアスケート全日本選手権 第１日（２５日、大阪・東和薬品ＲＡＣＴＡＢドーム） 女子ショートプログラム（ＳＰ）が行われ、ミラノ・コルティナ五輪銅メダルの中井亜美（１８）＝ＴＯＫＩＯインカラミ＝"
+      "summary": "C大阪は26日、新監督にかつて仙台（現J2）などを指揮した経験を持つ渡辺晋氏（53）が就任すると発表した。韓国1部蔚山でコーチを務めていたが、今季限りでの退任が既に決まっていた。"
     },
     {
       "category": "IT",
@@ -243,19 +243,19 @@
     },
     {
       "category": "主要",
-      "title": "武豊 レースで声上げ注意を促す",
-      "link": "https://news.yahoo.co.jp/pickup/6607723?source=rss",
-      "published": "12/26 22:12",
+      "title": "中古家電 外国人バイヤーが熱視線",
+      "link": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
+      "published": "12/26 23:38",
       "source": "Yahoo!ニュース",
-      "summary": "◇第43回ホープフルステークス 芝2000メートル（2026年12月26日 中山競馬場） 2歳中距離路線の王者を決めるG1「第43回ホープフルS」が26日、中山競馬場で行われ、C・ルメール（47）騎"
+      "summary": "リユース品市場に異変が起きている。家電製品など日本で使われた中古品を買い求める海外バイヤーが増えているのだという。中古品オークションを訪ねた。"
     },
     {
       "category": "社会",
-      "title": "マイナ漏えいか 利用者「怖い」",
-      "link": "https://news.yahoo.co.jp/pickup/6607641?source=rss",
-      "published": "12/26 09:39",
+      "title": "フリーメイソンが情報公開? 実態",
+      "link": "https://news.yahoo.co.jp/pickup/6607650?source=rss",
+      "published": "12/26 11:08",
       "source": "Yahoo!ニュース",
-      "summary": "国民の８割超が所持するマイナンバーカードの専用サイト「マイナポータル」のシステムが不正アクセスを受け、約３０万人分もの個人情報が漏えいした可能性があることが判明し、カード利用者からは不安の声が上がっ"
+      "summary": "２０２６年１１月１４日、私は沖縄県北中城村のレンガ張りの建物にいた。とある説明会に招かれたのだ。"
     },
     {
       "category": "経済",
@@ -275,11 +275,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "坂本勇人 盟友の菅野復帰に喜び",
-      "link": "https://news.yahoo.co.jp/pickup/6607623?source=rss",
-      "published": "12/26 07:25",
+      "title": "NBA レブロンと長男の初対決実現",
+      "link": "https://news.yahoo.co.jp/pickup/6607657?source=rss",
+      "published": "12/26 12:25",
       "source": "Yahoo!ニュース",
-      "summary": "巨人坂本勇人内野手（38）が、盟友の菅野智之投手（37）の3年ぶり巨人復帰を喜び、共闘を誓った。「僕にとっても、チームにとってもすごくうれしいこと。この2年間はメジャーでプレーしてましたし、もう智之"
+      "summary": "◇NBA 76ers126ー104レイカーズ（2026年12月25日 クリプト・ドットコム・アリーナ） 76ersのレブロン・ジェームズ（41）が25日（日本時間26日）の敵地レイカーズ戦にスタメン"
     },
     {
       "category": "IT",
@@ -291,11 +291,11 @@
     },
     {
       "category": "主要",
-      "title": "雪遊び中に不明の3歳 死亡確認",
-      "link": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
-      "published": "12/26 21:32",
+      "title": "自民道県連 パーティー開催大幅増",
+      "link": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
+      "published": "12/26 23:22",
       "source": "Yahoo!ニュース",
-      "summary": "２６日午後に新潟県湯沢町の側溝内で見つかった男児の死亡が確認されました。身元は横浜市に住む３歳の男児と判明したということです。"
+      "summary": "自民党47都道府県連のうち14道県連が2025年に政治資金パーティーを計19回開き、総額8億915万円の収入を得ていたことが26日、政治資金収支報告書で分かった。国会議員による派閥裏金事件の影響で開"
     },
     {
       "category": "経済",
@@ -416,14 +416,6 @@
       "published": "12/25 08:46",
       "source": "ITmedia",
       "summary": "余ったデータ容量（ギガ）を、ユーザー同士でメルカリを通じて1GB単位で売買できる機能を武器に2025年3月に始めたが、わずか2年4カ月での終了となる。"
-    },
-    {
-      "category": "IT",
-      "title": "”映え”より気にすべきもの　漫画「1週間後に生成AIで恥をかく新入社員」【残り3日】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004312/",
-      "published": "12/25 08:00",
-      "source": "ITmedia",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
     }
   ],
   "errors": [
