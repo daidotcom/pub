@@ -1,21 +1,117 @@
 {
-  "updated": "2026-12-28T08:20:43.247201+00:00",
+  "updated": "2026-12-28T19:28:13.843155+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "心電図アラーム確認せず 患者死亡",
-      "link": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
-      "published": "12/28 17:06",
+      "title": "米大統領会見 キューバ攻撃正当化",
+      "link": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+      "published": "12/29 00:20",
       "source": "Yahoo!ニュース",
-      "summary": "秋田大学医学部附属病院は28日、入院患者の容態の変化に適切に対応せず心肺停止の発見が遅れ患者が死亡する医療事故があったと発表しました。"
+      "summary": "【ワシントン＝向井ゆう子】米国のトランプ大統領は米東部時間２８日午前（日本時間２８日夜）、米軍のキューバ攻撃に関する記者会見を開き、「攻撃は完全に成功した」と述べた。トランプ氏は、キューバを攻撃した"
     },
     {
       "category": "社会",
-      "title": "常陸宮さまが退院 脳梗塞と診断",
-      "link": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
-      "published": "12/28 15:30",
+      "title": "死刑執行の西山省三死刑囚とは",
+      "link": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
+      "published": "12/28 21:58",
       "source": "Yahoo!ニュース",
-      "summary": "宮内庁は28日、脳梗塞（こうそく）と診断され、東京都江東区のがん研有明病院に入院していた常陸宮さま（91）が、同日午後2時過ぎに退院したと発表した。"
+      "summary": "広島県で仮釈放中の1992年、2度目の強盗殺人などの罪で死刑が確定した西山省三死刑囚（73）について、法務省は28日、死刑を執行した。一、二審とも無期懲役だったが、最高裁が破棄して差し戻し、その後死"
+    },
+    {
+      "category": "経済",
+      "title": "円下落 一時1ドル162円台後半に",
+      "link": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+      "published": "12/28 21:22",
+      "source": "Yahoo!ニュース",
+      "summary": "28日の東京外国為替市場で、円相場は対ドルで下落し、一時1ドル＝162円台後半をつけた。7月30日以来、約5カ月ぶりの円安水準となった。米連邦準備制度理事会（FRB）の追加利上げ観測の高まりと米軍に"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "政府 資料や個人情報6万件流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
+      "published": "12/28 19:56",
+      "source": "Yahoo!ニュース",
+      "summary": "政府の基幹ネットワークシステムに対する不正アクセスをめぐり、デジタル庁は28日、政府の内部資料などが漏洩（ろうえい）し、政府職員らの名前や電話番号、住所といった個人情報約6・1万件が流出した可能性が"
+    },
+    {
+      "category": "スポーツ",
+      "title": "バスケ男子 福岡大濠が3連覇逃す",
+      "link": "https://news.yahoo.co.jp/pickup/6607972?source=rss",
+      "published": "12/28 21:55",
+      "source": "Yahoo!ニュース",
+      "summary": "◆バスケットボール・全国高校選手権ウインターカップ 福岡大大濠64―70中部大第一（28日、東京体育館） 男子準決勝が行われ、王者の福岡大大濠が中部大第一（愛知）に64―70（6―18、25―19、"
+    },
+    {
+      "category": "IT",
+      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "published": "12/28 19:04",
+      "source": "ITmedia",
+      "summary": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。"
+    },
+    {
+      "category": "主要",
+      "title": "たかた創業者 息子に経営託した訳",
+      "link": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
+      "published": "12/29 00:05",
+      "source": "Yahoo!ニュース",
+      "summary": "企業のトップにとって、経営から退くことは大きな決断だ。なかでも「会社が人生そのもの」とも言える創業経営者は、より難しい判断を迫られることになる。自分がいなくなっても会社はうまくいくのか。いつまで続け"
+    },
+    {
+      "category": "社会",
+      "title": "文科相辞任 野党側から批判の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
+      "published": "12/28 21:16",
+      "source": "Yahoo!ニュース",
+      "summary": "政治資金パーティーの問題をめぐり、関文部科学大臣がきょう辞任したことを受け、野党側からは「遅きに失した」などと批判の声が相次いでいます。"
+    },
+    {
+      "category": "経済",
+      "title": "宇宙での建築事業始動 竹中工務店",
+      "link": "https://news.yahoo.co.jp/pickup/6607968?source=rss",
+      "published": "12/28 20:53",
+      "source": "Yahoo!ニュース",
+      "summary": "大手ゼネコンの竹中工務店（大阪市）が、宇宙での民間人の長期滞在を見据えた建築事業に本格的に乗り出すため、専門部署「宇宙建築推進室」を設置した。宇宙開発を掲げる建設会社は他にもあるが、民間人の生活に重"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "AI性暴力 18歳未満時に3.7%被害",
+      "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
+      "published": "12/28 19:20",
+      "source": "Yahoo!ニュース",
+      "summary": "実在する人物の画像を生成AIなどで性的に加工した「性的ディープフェイク」について、民間団体が全国の16～24歳の男女計2060人にオンラインで調査したところ、3.7％が18歳未満の時期に作成された経"
+    },
+    {
+      "category": "スポーツ",
+      "title": "浅田真央さん タラソワさんを追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6607965?source=rss",
+      "published": "12/28 20:26",
+      "source": "Yahoo!ニュース",
+      "summary": "フィギュアスケートで浅田真央さんや荒川静香さんらを指導したロシア出身の世界的著名コーチ、タチアナ・タラソワさんが死去した。79歳だった。ロシア・フィギュアスケート連盟が日本時間27日に公表した。訃報"
+    },
+    {
+      "category": "IT",
+      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+      "published": "12/28 17:45",
+      "source": "ITmedia",
+      "summary": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。"
+    },
+    {
+      "category": "主要",
+      "title": "キューバ外相 米との外交断絶表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+      "published": "12/28 23:36",
+      "source": "Yahoo!ニュース",
+      "summary": "[２８日 ロイター] - キューバのロドリゲス‌外相は２８日、米国に⁠よる攻撃を受け、キューバは米国と​の外交関係を断絶すると表明し‌た。"
+    },
+    {
+      "category": "社会",
+      "title": "元日は全国的に冬の嵐に 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
+      "published": "12/28 20:47",
+      "source": "Yahoo!ニュース",
+      "summary": "31日(木)大みそかは、西から雨のエリアが広がり、1月1日(金・祝)元日は、全国的に冬の嵐となるでしょう。1日(金・祝)のうちに雨から雪に変わる所が多く、そこからしばらくの間、新春寒波となるおそれが"
     },
     {
       "category": "経済",
@@ -27,19 +123,19 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "「ギュられる」AI世代の考え方",
-      "link": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
-      "published": "12/28 13:59",
+      "title": "SNSやAI追い風 一人旅じわり人気",
+      "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
+      "published": "12/28 16:43",
       "source": "Yahoo!ニュース",
-      "summary": "三省堂の「今年の新語2026」で、AIに仕事や役割を奪われることを指す「ギュられる」が大賞に選ばれた。AIの進化に不安を抱き、人間にしかできないことを探し続ける大人たち。では、AIが身近にある環境で"
+      "summary": "個人で楽しむ旅行の人気がじわりと広がっている。"
     },
     {
       "category": "スポーツ",
-      "title": "泉谷と亀田 25歳の騎手2人引退へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607904?source=rss",
-      "published": "12/28 13:07",
+      "title": "東海大福岡が涙の初V バスケ女子",
+      "link": "https://news.yahoo.co.jp/pickup/6607951?source=rss",
+      "published": "12/28 18:47",
       "source": "Yahoo!ニュース",
-      "summary": "ＪＲＡは１２月２８日、７年目の泉谷楓真騎手（２５）＝栗東・杉山晴紀厩舎＝と８年目の亀田温心（はーと）騎手（２５）＝栗東・フリー＝から騎手免許の取消申請があり、１２月３１日付で騎手免許を取り消すことを"
+      "summary": "■第79回全国高等学校バスケットボール選手権大会 女子決勝（28日、東京体育館）高校バスケットボール日本一を決めるウインターカップの女子決勝が行われ、東海大福岡が愛知・桜花学園を52－51で下し、ウ"
     },
     {
       "category": "IT",
@@ -51,43 +147,43 @@
     },
     {
       "category": "主要",
-      "title": "米軍がキューバに精密攻撃を実施",
-      "link": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
-      "published": "12/28 16:46",
+      "title": "藤井風の兄・藤井空 紅白で演奏へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607988?source=rss",
+      "published": "12/28 23:13",
       "source": "Yahoo!ニュース",
-      "summary": "[２８日 ロイター] - トランプ米大統領‌は２８日、米軍が⁠キューバに対して精密攻撃​を実施したと明らかに‌した。"
+      "summary": "シンガー・ソングライターFujii Kaze（藤井風、29）の兄で、ピアニスト、ジャズトランペッターの藤井空が、大みそかのNHK「第77回紅白歌合戦」（後7・20）に出演することを27日、自身のSN"
     },
     {
       "category": "社会",
-      "title": "植松死刑囚執行巡り 代理人が批判",
-      "link": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
-      "published": "12/28 15:19",
+      "title": "高市首相 邦人の安全確保を最優先",
+      "link": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
+      "published": "12/28 19:11",
       "source": "Yahoo!ニュース",
-      "summary": "神奈川県相模原市の障害者施設で2016年に入所者ら45人を殺傷したとして殺人罪などで死刑が確定した元職員、植松聖死刑囚（36）の刑が執行されたことを受け、代理人弁護士は28日、「再審請求中の刑の執行"
+      "summary": "高市総理は28日、アメリカのトランプ大統領がキューバへの軍事攻撃を行ったことについて、情報収集と日本人の安全確保を最優先で行っていると説明した。"
     },
     {
       "category": "経済",
-      "title": "おにぎり店「ぼんご」女将の半生",
-      "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
-      "published": "12/28 15:25",
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "published": "12/28 15:48",
       "source": "Yahoo!ニュース",
-      "summary": "東京・大塚のおにぎり専門店「ぼんご」は、昼時には店の外まで行列ができる人気店だ。長いときには、待ち時間が8時間に及んだこともあるという。コンビニでも買えるおにぎりに、なぜこれほど人が並ぶのか。かつて"
+      "summary": "福岡県粕屋町の麻生コンクリート工業が不正な生コンクリートを製造・出荷した問題で、福岡市は28日から1年間、市発注の工事から麻生コンクリート工業を排除すると発表しました。"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "漏えい 問われるデータ「持ち方」",
-      "link": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
-      "published": "12/28 09:28",
+      "title": "イオンネットスーパー 利用停止",
+      "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+      "published": "12/28 15:34",
       "source": "Yahoo!ニュース",
-      "summary": "まさに異常事態が起きている。 9月下旬から企業の不正アクセスと個人情報の漏えいのニュースが急増している。名だたる大手が顧客情報の漏えいを公表し、謝罪会見も相次いだ。漏えいした情報は、住所や電話番号、"
+      "summary": "小売り大手「イオン」のネットスーパーへの不正アクセスによって注文などができなくなっています。"
     },
     {
       "category": "スポーツ",
-      "title": "千葉百音 世界選手権代表なぜ落選",
-      "link": "https://news.yahoo.co.jp/pickup/6607899?source=rss",
-      "published": "12/28 12:47",
+      "title": "泉谷と亀田 25歳の騎手2人引退へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607904?source=rss",
+      "published": "12/28 13:07",
       "source": "Yahoo!ニュース",
-      "summary": "女子は中井亜美、島田麻央、住吉りをんが選出 フィギュアスケートの全日本選手権（大阪・東和薬品RACTABドーム）は12月27日にすべての競技が終了した。来年3月にフィンランド・タンペレで開催する世界"
+      "summary": "ＪＲＡは１２月２８日、７年目の泉谷楓真騎手（２５）＝栗東・杉山晴紀厩舎＝と８年目の亀田温心（はーと）騎手（２５）＝栗東・フリー＝から騎手免許の取消申請があり、１２月３１日付で騎手免許を取り消すことを"
     },
     {
       "category": "IT",
@@ -99,19 +195,115 @@
     },
     {
       "category": "主要",
-      "title": "SNSやAI追い風 一人旅じわり人気",
-      "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
-      "published": "12/28 16:43",
+      "title": "広島のカキ大量死 水質改善影響か",
+      "link": "https://news.yahoo.co.jp/pickup/6607986?source=rss",
+      "published": "12/28 23:09",
       "source": "Yahoo!ニュース",
-      "summary": "個人で楽しむ旅行の人気がじわりと広がっている。"
+      "summary": "広島県沖の瀬戸内海で今年、養殖カキの大量死が相次いでいるのは、カキの餌となる植物プランクトンの減少が主な原因とする調査結果を、東京大や日本財団などのチームがまとめた。瀬戸内海の水質改善に伴い、プラン"
     },
     {
       "category": "社会",
-      "title": "文科相辞任 首相「任命責任私に」",
-      "link": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
-      "published": "12/28 14:13",
+      "title": "植松聖死刑囚 最期まで持論曲げず",
+      "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+      "published": "12/28 15:11",
       "source": "Yahoo!ニュース",
-      "summary": "高市早苗首相は28日、関芳弘文部科学相の辞任について「本人の意思が固いため、申し出を受け入れることとした」と述べた。「任命責任は私にある。辞任する事態に至ったことについて任命責任を重く受け止めている"
+      "summary": "死刑が執行された植松聖死刑囚（36）は、事件から一貫して「障害者は不幸をつくる」と身勝手な主張を続けた。"
+    },
+    {
+      "category": "経済",
+      "title": "おにぎり店「ぼんご」女将の半生",
+      "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+      "published": "12/28 15:25",
+      "source": "Yahoo!ニュース",
+      "summary": "東京・大塚のおにぎり専門店「ぼんご」は、昼時には店の外まで行列ができる人気店だ。長いときには、待ち時間が8時間に及んだこともあるという。コンビニでも買えるおにぎりに、なぜこれほど人が並ぶのか。かつて"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "「ギュられる」AI世代の考え方",
+      "link": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
+      "published": "12/28 13:59",
+      "source": "Yahoo!ニュース",
+      "summary": "三省堂の「今年の新語2026」で、AIに仕事や役割を奪われることを指す「ギュられる」が大賞に選ばれた。AIの進化に不安を抱き、人間にしかできないことを探し続ける大人たち。では、AIが身近にある環境で"
+    },
+    {
+      "category": "スポーツ",
+      "title": "千葉百音 世界選手権代表なぜ落選",
+      "link": "https://news.yahoo.co.jp/pickup/6607899?source=rss",
+      "published": "12/28 12:47",
+      "source": "Yahoo!ニュース",
+      "summary": "女子は中井亜美、島田麻央、住吉りをんが選出 フィギュアスケートの全日本選手権（大阪・東和薬品RACTABドーム）は12月27日にすべての競技が終了した。来年3月にフィンランド・タンペレで開催する世界"
+    },
+    {
+      "category": "IT",
+      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "published": "12/28 14:05",
+      "source": "ITmedia",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
+    },
+    {
+      "category": "主要",
+      "title": "植松死刑囚の刑執行 遺族らの願い",
+      "link": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+      "published": "12/28 22:36",
+      "source": "Yahoo!ニュース",
+      "summary": "差別や偏見を抱き、障害のある人ら計４５人を殺傷した植松聖（さとし）死刑囚（３６）の刑が２８日、執行された。社会に大きな衝撃を与えた事件から１０年超。遺族らからは、差別のない社会を願う声が上がった。"
+    },
+    {
+      "category": "社会",
+      "title": "関文科相辞任 後任に高階恵美子氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
+      "published": "12/28 11:54",
+      "source": "Yahoo!ニュース",
+      "summary": "高市早苗首相は28日、文部科学相の辞表を提出した関芳弘氏の後任に、自民党の高階（たかがい）恵美子・元副厚生労働相（63）を起用する方針を固めた。高階氏が首相官邸で首相と会談し、「文部科学行政を担って"
+    },
+    {
+      "category": "経済",
+      "title": "LNG船の国内建造再開へ 国が支援",
+      "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+      "published": "12/28 15:18",
+      "source": "Yahoo!ニュース",
+      "summary": "液化天然ガス（ＬＮＧ）運搬船の国内建造再開を目指し、経済産業省と国土交通省が造船会社と海運会社に支援を行うことがわかった。火力発電など電力供給の要であるＬＮＧの確保は経済安全保障上、重要になっており"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "漏えい 問われるデータ「持ち方」",
+      "link": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
+      "published": "12/28 09:28",
+      "source": "Yahoo!ニュース",
+      "summary": "まさに異常事態が起きている。 9月下旬から企業の不正アクセスと個人情報の漏えいのニュースが急増している。名だたる大手が顧客情報の漏えいを公表し、謝罪会見も相次いだ。漏えいした情報は、住所や電話番号、"
+    },
+    {
+      "category": "スポーツ",
+      "title": "日ハム 臨時コーチにM-1王者検討",
+      "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
+      "published": "12/28 08:29",
+      "source": "Yahoo!ニュース",
+      "summary": "「トーク力」を磨こう！ ヒーローインタビューでの話術を鍛えようと、日本ハムが臨時コーチとして、今年のM－1王者「豪快キャプテン」の招聘（しょうへい）を検討していることが27日、分かった。"
+    },
+    {
+      "category": "IT",
+      "title": "海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+      "published": "12/28 13:31",
+      "source": "ITmedia",
+      "summary": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。"
+    },
+    {
+      "category": "主要",
+      "title": "中国・ロシア キューバ攻撃を非難",
+      "link": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
+      "published": "12/28 22:25",
+      "source": "Yahoo!ニュース",
+      "summary": "アメリカによるキューバへの軍事攻撃を受け、各国から非難の声が相次いでいます。"
+    },
+    {
+      "category": "社会",
+      "title": "植松聖死刑囚含む2人の死刑執行",
+      "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+      "published": "12/28 09:50",
+      "source": "Yahoo!ニュース",
+      "summary": "法務省はけさ（28日）、神奈川県相模原市の障害者施設「津久井やまゆり園」で入所者ら45人を殺傷したとして死刑が確定していた植松聖死刑囚（36）を含む2人の死刑を執行しました。"
     },
     {
       "category": "経済",
@@ -131,107 +323,11 @@
     },
     {
       "category": "スポーツ",
-      "title": "日ハム 臨時コーチにM-1王者検討",
-      "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
-      "published": "12/28 08:29",
-      "source": "Yahoo!ニュース",
-      "summary": "「トーク力」を磨こう！ ヒーローインタビューでの話術を鍛えようと、日本ハムが臨時コーチとして、今年のM－1王者「豪快キャプテン」の招聘（しょうへい）を検討していることが27日、分かった。"
-    },
-    {
-      "category": "IT",
-      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "published": "12/28 14:05",
-      "source": "ITmedia",
-      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
-    },
-    {
-      "category": "主要",
-      "title": "麻生コンクリ 福岡市が排除措置",
-      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
-      "published": "12/28 15:48",
-      "source": "Yahoo!ニュース",
-      "summary": "福岡県粕屋町の麻生コンクリート工業が不正な生コンクリートを製造・出荷した問題で、福岡市は28日から1年間、市発注の工事から麻生コンクリート工業を排除すると発表しました。"
-    },
-    {
-      "category": "社会",
-      "title": "死刑執行 山下法相「慎重な検討」",
-      "link": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
-      "published": "12/28 14:02",
-      "source": "Yahoo!ニュース",
-      "summary": "山下貴司法相は28日午前11時に法務省で臨時の記者会見を開き、相模原市の障害者施設で2016年に入所者ら45人を殺傷したとして殺人罪などで死刑が確定した元職員、植松聖死刑囚（36）ら確定死刑囚2人の"
-    },
-    {
-      "category": "経済",
-      "title": "民泊なぜ「公害」に 研究員が解説",
-      "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
-      "published": "12/28 08:48",
-      "source": "Yahoo!ニュース",
-      "summary": "「観光立国」の美名で自治体に丸投げ 「民泊で地域コミュニティーが崩壊する」「国から一方的に押し付けられた」―。観光地を抱える地方自治体の首長から悲鳴が止まらない。被害を受けている地域住民は「民泊は悪"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "漏えいした個人情報 売買の実態",
-      "link": "https://news.yahoo.co.jp/pickup/6607787?source=rss",
-      "published": "12/27 15:11",
-      "source": "Yahoo!ニュース",
-      "summary": "サイバー攻撃が相次ぎ、連日情報漏洩などの被害が相次いだ2026年。専門家はAIの出現で攻撃が格段に強力になっていると指摘します。"
-    },
-    {
-      "category": "スポーツ",
       "title": "中井亜美ら 世界選手権代表が決定",
       "link": "https://news.yahoo.co.jp/pickup/6607860?source=rss",
       "published": "12/28 07:33",
       "source": "Yahoo!ニュース",
       "summary": "日本スケート連盟は27日、来年3月にフィンランド・タンペレで行われるフィギュア世界選手権の日本代表を発表した。"
-    },
-    {
-      "category": "IT",
-      "title": "海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
-      "published": "12/28 13:31",
-      "source": "ITmedia",
-      "summary": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。"
-    },
-    {
-      "category": "主要",
-      "title": "関氏が辞任 地元「みっともない」",
-      "link": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
-      "published": "12/28 15:34",
-      "source": "Yahoo!ニュース",
-      "summary": "政治資金パーティーに官僚を呼んだ問題を巡り辞任表明した関芳弘文部科学相について、地元・神戸の有権者らからは28日、「恥ずかしく、みっともない辞め方だ」「議員辞職も考えるべきだ」などと厳しい声が相次い"
-    },
-    {
-      "category": "社会",
-      "title": "関文科相 辞任の決意は「昨日」",
-      "link": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
-      "published": "12/28 12:16",
-      "source": "Yahoo!ニュース",
-      "summary": "高市早苗首相に辞表を提出した関芳弘文部科学相は28日午前、文科省で記者団の取材に応じた。 辞任理由について「私の政治資金パーティーのことで国会日程などに影響を与えるのは良くないと考え、昨日（辞任を）"
-    },
-    {
-      "category": "経済",
-      "title": "スクイーズなど 今年の流行その後",
-      "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
-      "published": "12/27 22:55",
-      "source": "Yahoo!ニュース",
-      "summary": "“2026年に流行ったアレ”を4回にわたり再調査。第3弾の【若者アイテム編】では、音や触り心地も進化する「スクイーズ」や、“原点回帰”するスクバ事情などに迫ります。"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "AIエージェント 想定しない行動も",
-      "link": "https://news.yahoo.co.jp/pickup/6607788?source=rss",
-      "published": "12/27 15:08",
-      "source": "Yahoo!ニュース",
-      "summary": "人間に代わって自律的に作業をこなす「ＡＩ（人工知能）エージェント」が、利用者の想定していない行動に出てトラブルとなる事例が報告され始めている。利用者の指示した意図が正確に伝わっていないことなどが原因"
-    },
-    {
-      "category": "スポーツ",
-      "title": "中大左腕・伊藤匠海 僧侶の道へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607856?source=rss",
-      "published": "12/28 06:32",
-      "source": "Yahoo!ニュース",
-      "summary": "東都大学リーグ4年生の進路がほぼ決まった。中大の143キロ左腕、伊藤匠海投手（4年＝川越東）は実家の真言宗智山派・善福寺（埼玉県比企郡川島町）を継承するため、来年から本格的な僧侶の修行に入る。リーグ"
     },
     {
       "category": "IT",
@@ -243,43 +339,27 @@
     },
     {
       "category": "主要",
-      "title": "イオンネットスーパー 利用停止",
-      "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
-      "published": "12/28 15:34",
+      "title": "不明児童を発見 生後9カ月狩猟犬",
+      "link": "https://news.yahoo.co.jp/pickup/6607978?source=rss",
+      "published": "12/28 22:02",
       "source": "Yahoo!ニュース",
-      "summary": "小売り大手「イオン」のネットスーパーへの不正アクセスによって注文などができなくなっています。"
-    },
-    {
-      "category": "社会",
-      "title": "関文科相辞任 後任に高階恵美子氏",
-      "link": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
-      "published": "12/28 11:54",
-      "source": "Yahoo!ニュース",
-      "summary": "高市早苗首相は28日、文部科学相の辞表を提出した関芳弘氏の後任に、自民党の高階（たかがい）恵美子・元副厚生労働相（63）を起用する方針を固めた。高階氏が首相官邸で首相と会談し、「文部科学行政を担って"
-    },
-    {
-      "category": "経済",
-      "title": "銭湯の鏡に「彼女募集」広告話題",
-      "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
-      "published": "12/27 22:23",
-      "source": "Yahoo!ニュース",
-      "summary": "銭湯の洗い場や脱衣所などにある鏡と広告が一体になった「鏡広告」。広告媒体の多様化や銭湯の減少に伴い姿を消しつつあるレトロな宣伝ツールを復活させ、話題を呼んでいるのが大阪市此花区の「千鳥温泉」だ。10"
+      "summary": "先月、富山市で児童が行方不明となり、警察に捜索願が出された。雨の降る早朝、河川敷で児童を見つけたのは、生後9か月のメスの狩猟犬・アールだった。飼い主の高橋宣和さんには警察から感謝状が贈られ、アールに"
     },
     {
       "category": "AI・テクノロジー",
-      "title": "Anthropic広報が明かす AI実践術",
-      "link": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
-      "published": "12/26 20:00",
+      "title": "漏えいした個人情報 売買の実態",
+      "link": "https://news.yahoo.co.jp/pickup/6607787?source=rss",
+      "published": "12/27 15:11",
       "source": "Yahoo!ニュース",
-      "summary": "生成AI開発企業として初めて米ナスダック市場に上場した米Anthropic。その日本法人で、日本と韓国の広報を1人で担うのが寒田美緒氏だ。"
+      "summary": "サイバー攻撃が相次ぎ、連日情報漏洩などの被害が相次いだ2026年。専門家はAIの出現で攻撃が格段に強力になっていると指摘します。"
     },
     {
       "category": "スポーツ",
-      "title": "浅田真央氏ら指導 タラソワ氏死去",
-      "link": "https://news.yahoo.co.jp/pickup/6607842?source=rss",
-      "published": "12/27 22:20",
+      "title": "中大左腕・伊藤匠海 僧侶の道へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607856?source=rss",
+      "published": "12/28 06:32",
       "source": "Yahoo!ニュース",
-      "summary": "フィギュアスケートの名指導者として世界的に知られる、ロシアのタチアナ・タラソワさんが27日に亡くなった。ロシア・フィギュアスケート連盟が正式に発表した。79歳だった。"
+      "summary": "東都大学リーグ4年生の進路がほぼ決まった。中大の143キロ左腕、伊藤匠海投手（4年＝川越東）は実家の真言宗智山派・善福寺（埼玉県比企郡川島町）を継承するため、来年から本格的な僧侶の修行に入る。リーグ"
     },
     {
       "category": "IT",
@@ -290,52 +370,12 @@
       "summary": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。"
     },
     {
-      "category": "主要",
-      "title": "LNG船の国内建造再開へ 国が支援",
-      "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
-      "published": "12/28 15:18",
-      "source": "Yahoo!ニュース",
-      "summary": "液化天然ガス（ＬＮＧ）運搬船の国内建造再開を目指し、経済産業省と国土交通省が造船会社と海運会社に支援を行うことがわかった。火力発電など電力供給の要であるＬＮＧの確保は経済安全保障上、重要になっており"
-    },
-    {
-      "category": "社会",
-      "title": "植松聖死刑囚含む2人の死刑執行",
-      "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
-      "published": "12/28 09:50",
-      "source": "Yahoo!ニュース",
-      "summary": "法務省はけさ（28日）、神奈川県相模原市の障害者施設「津久井やまゆり園」で入所者ら45人を殺傷したとして死刑が確定していた植松聖死刑囚（36）を含む2人の死刑を執行しました。"
-    },
-    {
-      "category": "スポーツ",
-      "title": "紀平梨花 シングル再挑戦へ思い",
-      "link": "https://news.yahoo.co.jp/pickup/6607809?source=rss",
-      "published": "12/27 18:09",
-      "source": "Yahoo!ニュース",
-      "summary": "◆フィギュアスケート 全日本選手権 兼世界選手権代表選考会 最終日（２７日、大阪・東和薬品ＲＡＣＴＡＢドーム） アイスダンスのフリーダンスが行われ、リズムダンス（ＲＤ）１位から出た紀平梨花（鹿島）"
-    },
-    {
       "category": "IT",
       "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
       "published": "12/28 08:29",
       "source": "ITmedia",
       "summary": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。"
-    },
-    {
-      "category": "主要",
-      "title": "植松聖死刑囚 最期まで持論曲げず",
-      "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
-      "published": "12/28 15:11",
-      "source": "Yahoo!ニュース",
-      "summary": "死刑が執行された植松聖死刑囚（36）は、事件から一貫して「障害者は不幸をつくる」と身勝手な主張を続けた。"
-    },
-    {
-      "category": "スポーツ",
-      "title": "「信じられない」紀平Vに大喜び",
-      "link": "https://news.yahoo.co.jp/pickup/6607810?source=rss",
-      "published": "12/27 17:59",
-      "source": "Yahoo!ニュース",
-      "summary": "＜フィギュアスケート：全日本選手権＞◇27日◇大阪・東和薬品RACTABドーム◇アイスダンス・フリーダンス（FD） 結成2年目の「りかしん」こと紀平梨花（24＝鹿島）西山真瑚（24＝オリエンタルバイ"
     },
     {
       "category": "IT",
