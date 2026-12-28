@@ -1,29 +1,77 @@
 {
-  "updated": "2026-12-28T01:15:47.592231+00:00",
+  "updated": "2026-12-28T08:20:43.247201+00:00",
   "articles": [
     {
       "category": "主要",
-      "title": "植松聖死刑囚含む2人の死刑執行",
-      "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
-      "published": "12/28 09:50",
+      "title": "心電図アラーム確認せず 患者死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
+      "published": "12/28 17:06",
       "source": "Yahoo!ニュース",
-      "summary": "法務省はけさ（28日）、神奈川県相模原市の障害者施設「津久井やまゆり園」で入所者ら45人を殺傷したとして死刑が確定していた植松聖死刑囚（36）を含む2人の死刑を執行しました。"
+      "summary": "秋田大学医学部附属病院は28日、入院患者の容態の変化に適切に対応せず心肺停止の発見が遅れ患者が死亡する医療事故があったと発表しました。"
     },
     {
       "category": "社会",
-      "title": "施設外分娩 24年に全国で651件",
-      "link": "https://news.yahoo.co.jp/pickup/6607869?source=rss",
-      "published": "12/28 08:22",
+      "title": "常陸宮さまが退院 脳梗塞と診断",
+      "link": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
+      "published": "12/28 15:30",
       "source": "Yahoo!ニュース",
-      "summary": "病院などへの移動が間に合わず、自宅や救急車内などで出産する「施設外分娩（ぶんべん）」で救急隊が対応したケースが、２０２４年の１年間に全国で６５１件あったことが医師による全国の消防本部への調査でわかっ"
+      "summary": "宮内庁は28日、脳梗塞（こうそく）と診断され、東京都江東区のがん研有明病院に入院していた常陸宮さま（91）が、同日午後2時過ぎに退院したと発表した。"
     },
     {
       "category": "経済",
-      "title": "民泊なぜ「公害」に 研究員が解説",
-      "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
-      "published": "12/28 08:48",
+      "title": "ハウステンボス 2年ぶり値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+      "published": "12/28 17:03",
       "source": "Yahoo!ニュース",
-      "summary": "「観光立国」の美名で自治体に丸投げ 「民泊で地域コミュニティーが崩壊する」「国から一方的に押し付けられた」―。観光地を抱える地方自治体の首長から悲鳴が止まらない。被害を受けている地域住民は「民泊は悪"
+      "summary": "長崎県佐世保市の大型リゾート施設「ハウステンボス」は28日、来年2月1日の入場分から、チケットを値上げすると発表した。1日パスポートの原則料金は、大人で300円増の7900円となる。値上げは2年ぶり"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "「ギュられる」AI世代の考え方",
+      "link": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
+      "published": "12/28 13:59",
+      "source": "Yahoo!ニュース",
+      "summary": "三省堂の「今年の新語2026」で、AIに仕事や役割を奪われることを指す「ギュられる」が大賞に選ばれた。AIの進化に不安を抱き、人間にしかできないことを探し続ける大人たち。では、AIが身近にある環境で"
+    },
+    {
+      "category": "スポーツ",
+      "title": "泉谷と亀田 25歳の騎手2人引退へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607904?source=rss",
+      "published": "12/28 13:07",
+      "source": "Yahoo!ニュース",
+      "summary": "ＪＲＡは１２月２８日、７年目の泉谷楓真騎手（２５）＝栗東・杉山晴紀厩舎＝と８年目の亀田温心（はーと）騎手（２５）＝栗東・フリー＝から騎手免許の取消申請があり、１２月３１日付で騎手免許を取り消すことを"
+    },
+    {
+      "category": "IT",
+      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+      "published": "12/28 16:53",
+      "source": "ITmedia",
+      "summary": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。"
+    },
+    {
+      "category": "主要",
+      "title": "米軍がキューバに精密攻撃を実施",
+      "link": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
+      "published": "12/28 16:46",
+      "source": "Yahoo!ニュース",
+      "summary": "[２８日 ロイター] - トランプ米大統領‌は２８日、米軍が⁠キューバに対して精密攻撃​を実施したと明らかに‌した。"
+    },
+    {
+      "category": "社会",
+      "title": "植松死刑囚執行巡り 代理人が批判",
+      "link": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
+      "published": "12/28 15:19",
+      "source": "Yahoo!ニュース",
+      "summary": "神奈川県相模原市の障害者施設で2016年に入所者ら45人を殺傷したとして殺人罪などで死刑が確定した元職員、植松聖死刑囚（36）の刑が執行されたことを受け、代理人弁護士は28日、「再審請求中の刑の執行"
+    },
+    {
+      "category": "経済",
+      "title": "おにぎり店「ぼんご」女将の半生",
+      "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+      "published": "12/28 15:25",
+      "source": "Yahoo!ニュース",
+      "summary": "東京・大塚のおにぎり専門店「ぼんご」は、昼時には店の外まで行列ができる人気店だ。長いときには、待ち時間が8時間に及んだこともあるという。コンビニでも買えるおにぎりに、なぜこれほど人が並ぶのか。かつて"
     },
     {
       "category": "AI・テクノロジー",
@@ -35,43 +83,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "中井亜美ら 世界選手権代表が決定",
-      "link": "https://news.yahoo.co.jp/pickup/6607860?source=rss",
-      "published": "12/28 07:33",
+      "title": "千葉百音 世界選手権代表なぜ落選",
+      "link": "https://news.yahoo.co.jp/pickup/6607899?source=rss",
+      "published": "12/28 12:47",
       "source": "Yahoo!ニュース",
-      "summary": "日本スケート連盟は27日、来年3月にフィンランド・タンペレで行われるフィギュア世界選手権の日本代表を発表した。"
+      "summary": "女子は中井亜美、島田麻央、住吉りをんが選出 フィギュアスケートの全日本選手権（大阪・東和薬品RACTABドーム）は12月27日にすべての競技が終了した。来年3月にフィンランド・タンペレで開催する世界"
     },
     {
       "category": "IT",
-      "title": "イケア、約288万人の会員情報漏えいの可能性　委託先に不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
-      "published": "12/28 09:35",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "published": "12/28 14:06",
       "source": "ITmedia",
-      "summary": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。"
+      "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。"
     },
     {
       "category": "主要",
-      "title": "関文科相 首相に辞表を提出",
-      "link": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
-      "published": "12/28 09:39",
+      "title": "SNSやAI追い風 一人旅じわり人気",
+      "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
+      "published": "12/28 16:43",
       "source": "Yahoo!ニュース",
-      "summary": "政治資金パーティーをめぐる問題が相次いでいた関文部科学大臣が28日午前、高市総理大臣に辞表を提出しました。"
+      "summary": "個人で楽しむ旅行の人気がじわりと広がっている。"
     },
     {
       "category": "社会",
-      "title": "積雪や凍結 30日にかけ道路影響大",
-      "link": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
-      "published": "12/28 07:07",
+      "title": "文科相辞任 首相「任命責任私に」",
+      "link": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
+      "published": "12/28 14:13",
       "source": "Yahoo!ニュース",
-      "summary": "年末の帰省や旅行で車を利用する方も多い時期ですが、30日(水)にかけて、北日本から西日本の広い範囲で道路への気象の影響が大きくなる可能性があります。特に北海道では、明日29日(火)から30日(水)に"
+      "summary": "高市早苗首相は28日、関芳弘文部科学相の辞任について「本人の意思が固いため、申し出を受け入れることとした」と述べた。「任命責任は私にある。辞任する事態に至ったことについて任命責任を重く受け止めている"
     },
     {
       "category": "経済",
-      "title": "スクイーズなど 今年の流行その後",
-      "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
-      "published": "12/27 22:55",
+      "title": "松屋 年末年始期間のみ値上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
+      "published": "12/28 14:29",
       "source": "Yahoo!ニュース",
-      "summary": "“2026年に流行ったアレ”を4回にわたり再調査。第3弾の【若者アイテム編】では、音や触り心地も進化する「スクイーズ」や、“原点回帰”するスクバ事情などに迫ります。"
+      "summary": "牛丼チェーン大手の「松屋」は、年末年始に限って「牛めし」並盛などを7％程度値上げします。"
     },
     {
       "category": "AI・テクノロジー",
@@ -83,43 +131,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "中大左腕・伊藤匠海 僧侶の道へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607856?source=rss",
-      "published": "12/28 06:32",
+      "title": "日ハム 臨時コーチにM-1王者検討",
+      "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
+      "published": "12/28 08:29",
       "source": "Yahoo!ニュース",
-      "summary": "東都大学リーグ4年生の進路がほぼ決まった。中大の143キロ左腕、伊藤匠海投手（4年＝川越東）は実家の真言宗智山派・善福寺（埼玉県比企郡川島町）を継承するため、来年から本格的な僧侶の修行に入る。リーグ"
+      "summary": "「トーク力」を磨こう！ ヒーローインタビューでの話術を鍛えようと、日本ハムが臨時コーチとして、今年のM－1王者「豪快キャプテン」の招聘（しょうへい）を検討していることが27日、分かった。"
     },
     {
       "category": "IT",
-      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
-      "published": "12/28 08:29",
+      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "published": "12/28 14:05",
       "source": "ITmedia",
-      "summary": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。"
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
     },
     {
       "category": "主要",
-      "title": "河野氏評価の半数 東国原氏に投票",
-      "link": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
-      "published": "12/28 09:20",
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "published": "12/28 15:48",
       "source": "Yahoo!ニュース",
-      "summary": "前回と同じ構図で事実上の一騎打ちとなった２７日の宮崎県知事選は、前知事の東国原英夫さん（６９）が１６年ぶりに返り咲いた。自らの高い発信力を武器に、幅広い世代に浸透。５選を目指した現職の河野俊嗣さん（"
+      "summary": "福岡県粕屋町の麻生コンクリート工業が不正な生コンクリートを製造・出荷した問題で、福岡市は28日から1年間、市発注の工事から麻生コンクリート工業を排除すると発表しました。"
     },
     {
       "category": "社会",
-      "title": "今年の漢字「旺」呼びかけた思い",
-      "link": "https://news.yahoo.co.jp/pickup/6607819?source=rss",
-      "published": "12/27 19:19",
+      "title": "死刑執行 山下法相「慎重な検討」",
+      "link": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
+      "published": "12/28 14:02",
       "source": "Yahoo!ニュース",
-      "summary": "広く事件を知ってもらうため、今年の漢字で「旺」投票を呼び掛け 今年1年を象徴する出来事を表した「今年の漢字」が14日に発表され、一般公募で4万5473票を集めた「嵐」が選出された。国民的アイドルグル"
+      "summary": "山下貴司法相は28日午前11時に法務省で臨時の記者会見を開き、相模原市の障害者施設で2016年に入所者ら45人を殺傷したとして殺人罪などで死刑が確定した元職員、植松聖死刑囚（36）ら確定死刑囚2人の"
     },
     {
       "category": "経済",
-      "title": "三井住友FG 印大手銀の買収検討",
-      "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-      "published": "12/27 22:41",
+      "title": "民泊なぜ「公害」に 研究員が解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
+      "published": "12/28 08:48",
       "source": "Yahoo!ニュース",
-      "summary": "三井住友フィナンシャルグループ（FG）がインド大手イエス銀行の買収を検討していることが27日、分かった。数千億円規模の増資を引き受けるなどして株式の過半数を取得する方向。経済発展が続くインドでの取引"
+      "summary": "「観光立国」の美名で自治体に丸投げ 「民泊で地域コミュニティーが崩壊する」「国から一方的に押し付けられた」―。観光地を抱える地方自治体の首長から悲鳴が止まらない。被害を受けている地域住民は「民泊は悪"
     },
     {
       "category": "AI・テクノロジー",
@@ -131,43 +179,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "村上宗隆の弟慶太 社会人チームへ",
-      "link": "https://news.yahoo.co.jp/pickup/6607854?source=rss",
-      "published": "12/28 06:08",
+      "title": "中井亜美ら 世界選手権代表が決定",
+      "link": "https://news.yahoo.co.jp/pickup/6607860?source=rss",
+      "published": "12/28 07:33",
       "source": "Yahoo!ニュース",
-      "summary": "東都大学リーグ4年生の進路がほぼ決まった。ホワイトソックス村上宗隆内野手（26）を兄に持つ日大・村上慶太内野手（4年＝九州学院）は、来年4月から社会人野球に参入する硬式チーム「ATHLABi（アスラ"
+      "summary": "日本スケート連盟は27日、来年3月にフィンランド・タンペレで行われるフィギュア世界選手権の日本代表を発表した。"
     },
     {
       "category": "IT",
-      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
-      "published": "12/28 08:00",
+      "title": "海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+      "published": "12/28 13:31",
       "source": "ITmedia",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
+      "summary": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。"
     },
     {
       "category": "主要",
-      "title": "剛力 ドラマで油1本かけられる",
-      "link": "https://news.yahoo.co.jp/pickup/6607878?source=rss",
-      "published": "12/28 09:17",
+      "title": "関氏が辞任 地元「みっともない」",
+      "link": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
+      "published": "12/28 15:34",
       "source": "Yahoo!ニュース",
-      "summary": "剛力彩芽（34）が、主演するテレビ東京系連続ドラマ「逆襲シンデレラ～毒妹のすべてを奪うまで～」（1月6日スタート、水曜深夜0時半）記者会見を27日までに都内で行い、武田玲奈（29）ら共演者と意気込み"
+      "summary": "政治資金パーティーに官僚を呼んだ問題を巡り辞任表明した関芳弘文部科学相について、地元・神戸の有権者らからは28日、「恥ずかしく、みっともない辞め方だ」「議員辞職も考えるべきだ」などと厳しい声が相次い"
     },
     {
       "category": "社会",
-      "title": "維新 不同意性交罪の見直しに着手",
-      "link": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
-      "published": "12/27 17:04",
+      "title": "関文科相 辞任の決意は「昨日」",
+      "link": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
+      "published": "12/28 12:16",
       "source": "Yahoo!ニュース",
-      "summary": "日本維新の会は令和5年の刑法改正で新設された不同意性交罪の見直しに向け、議論を本格化させる。男女関係法制改革タスクフォース（TF）の座長を務める嘉田由紀子参院議員は、性交渉に際しての同意の有無を立証"
+      "summary": "高市早苗首相に辞表を提出した関芳弘文部科学相は28日午前、文科省で記者団の取材に応じた。 辞任理由について「私の政治資金パーティーのことで国会日程などに影響を与えるのは良くないと考え、昨日（辞任を）"
     },
     {
       "category": "経済",
-      "title": "銭湯の鏡に「彼女募集」広告話題",
-      "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
-      "published": "12/27 22:23",
+      "title": "スクイーズなど 今年の流行その後",
+      "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
+      "published": "12/27 22:55",
       "source": "Yahoo!ニュース",
-      "summary": "銭湯の洗い場や脱衣所などにある鏡と広告が一体になった「鏡広告」。広告媒体の多様化や銭湯の減少に伴い姿を消しつつあるレトロな宣伝ツールを復活させ、話題を呼んでいるのが大阪市此花区の「千鳥温泉」だ。10"
+      "summary": "“2026年に流行ったアレ”を4回にわたり再調査。第3弾の【若者アイテム編】では、音や触り心地も進化する「スクイーズ」や、“原点回帰”するスクバ事情などに迫ります。"
     },
     {
       "category": "AI・テクノロジー",
@@ -179,43 +227,43 @@
     },
     {
       "category": "スポーツ",
-      "title": "富永啓生3P10本成功 リーグ最多",
-      "link": "https://news.yahoo.co.jp/pickup/6607853?source=rss",
-      "published": "12/27 23:43",
+      "title": "中大左腕・伊藤匠海 僧侶の道へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607856?source=rss",
+      "published": "12/28 06:32",
       "source": "Yahoo!ニュース",
-      "summary": "◇バスケットボール B.PREMIER 群馬107-95北海道(27日、北海きたえーる)レバンガ北海道の富永啓生選手が27日、群馬クレインサンダーズ戦で1試合10本の3Pシュートに成功し、B.PRE"
+      "summary": "東都大学リーグ4年生の進路がほぼ決まった。中大の143キロ左腕、伊藤匠海投手（4年＝川越東）は実家の真言宗智山派・善福寺（埼玉県比企郡川島町）を継承するため、来年から本格的な僧侶の修行に入る。リーグ"
     },
     {
       "category": "IT",
-      "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "published": "12/28 07:58",
+      "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "published": "12/28 11:22",
       "source": "ITmedia",
-      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。"
+      "summary": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。"
     },
     {
       "category": "主要",
-      "title": "半導体輸出規制 米大統領が容認へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
-      "published": "12/28 09:08",
+      "title": "イオンネットスーパー 利用停止",
+      "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+      "published": "12/28 15:34",
       "source": "Yahoo!ニュース",
-      "summary": "【AFP＝時事】米国のドナルド・トランプ大統領は27日、米中関係への悪影響を懸念し、半導体輸出規制を強化する法案には署名しないと述べた。ただし、米議会で可決された同法案の成立は容認する考えを示した。"
+      "summary": "小売り大手「イオン」のネットスーパーへの不正アクセスによって注文などができなくなっています。"
     },
     {
       "category": "社会",
-      "title": "16歳で首損傷 後遺症続く41歳の今",
-      "link": "https://news.yahoo.co.jp/pickup/6607782?source=rss",
-      "published": "12/27 14:10",
+      "title": "関文科相辞任 後任に高階恵美子氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
+      "published": "12/28 11:54",
       "source": "Yahoo!ニュース",
-      "summary": "12月27日、第106回全国高等学校ラグビーフットボール大会が大阪・東大阪市の花園ラグビー場で開幕する。全国51の代表校が頂点を目指して競い合う。高校ラグビー部員の誰もが憧れる舞台だ。"
+      "summary": "高市早苗首相は28日、文部科学相の辞表を提出した関芳弘氏の後任に、自民党の高階（たかがい）恵美子・元副厚生労働相（63）を起用する方針を固めた。高階氏が首相官邸で首相と会談し、「文部科学行政を担って"
     },
     {
       "category": "経済",
-      "title": "ブドウ食べ尽くされ シカ被害深刻",
-      "link": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
-      "published": "12/27 21:59",
+      "title": "銭湯の鏡に「彼女募集」広告話題",
+      "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
+      "published": "12/27 22:23",
       "source": "Yahoo!ニュース",
-      "summary": "シカによる農作物の被害が深刻だ。２０２５年度は野生鳥獣による被害の金額ベースで４割以上を占め、過去１０年で最も多かった。自治体関係者によると、「今年も被害の多い状況は続いている」という。特産品が製造"
+      "summary": "銭湯の洗い場や脱衣所などにある鏡と広告が一体になった「鏡広告」。広告媒体の多様化や銭湯の減少に伴い姿を消しつつあるレトロな宣伝ツールを復活させ、話題を呼んでいるのが大阪市此花区の「千鳥温泉」だ。10"
     },
     {
       "category": "AI・テクノロジー",
@@ -235,43 +283,27 @@
     },
     {
       "category": "IT",
-      "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
-      "published": "12/28 07:30",
+      "title": "イケア、約288万人の会員情報漏えいの可能性　委託先に不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+      "published": "12/28 09:35",
       "source": "ITmedia",
-      "summary": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。"
+      "summary": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。"
     },
     {
       "category": "主要",
-      "title": "日ハム 臨時コーチにM-1王者検討",
-      "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
-      "published": "12/28 08:29",
+      "title": "LNG船の国内建造再開へ 国が支援",
+      "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+      "published": "12/28 15:18",
       "source": "Yahoo!ニュース",
-      "summary": "「トーク力」を磨こう！ ヒーローインタビューでの話術を鍛えようと、日本ハムが臨時コーチとして、今年のM－1王者「豪快キャプテン」の招聘（しょうへい）を検討していることが27日、分かった。"
+      "summary": "液化天然ガス（ＬＮＧ）運搬船の国内建造再開を目指し、経済産業省と国土交通省が造船会社と海運会社に支援を行うことがわかった。火力発電など電力供給の要であるＬＮＧの確保は経済安全保障上、重要になっており"
     },
     {
       "category": "社会",
-      "title": "先進医薬品の国内開発製造 支援へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607783?source=rss",
-      "published": "12/27 14:06",
+      "title": "植松聖死刑囚含む2人の死刑執行",
+      "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+      "published": "12/28 09:50",
       "source": "Yahoo!ニュース",
-      "summary": "政府は、再生医療製品やバイオなど先進的な医薬品の開発・製造を支援する新たな制度を創設する。国内拠点整備などにかかる費用を補助し、国内外の製薬会社による投資を促す。海外で使える新薬が日本に入ってこない"
-    },
-    {
-      "category": "経済",
-      "title": "国内観光客の京都離れ 変化の兆し",
-      "link": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
-      "published": "12/27 16:18",
-      "source": "Yahoo!ニュース",
-      "summary": "秋の紅葉シーズンを迎えた京都において、オーバーツーリズムの影響で国内観光客の“京都離れ”が問題となっていましたが、現在その傾向に変化の兆しが表れています。こうした変化から見えてくる新しい観光のあり方"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "AIでは満たされぬ何か くれる場所",
-      "link": "https://news.yahoo.co.jp/pickup/6607685?source=rss",
-      "published": "12/26 17:00",
-      "source": "Yahoo!ニュース",
-      "summary": "今年も、AIをめぐる様々なニュースを伝えてきました。AIは私たちの社会に急速に浸透し、暮らしを便利で快適なものにしています。その一方で、人には、それだけでは満たされない何かがあるのではないでしょうか"
+      "summary": "法務省はけさ（28日）、神奈川県相模原市の障害者施設「津久井やまゆり園」で入所者ら45人を殺傷したとして死刑が確定していた植松聖死刑囚（36）を含む2人の死刑を執行しました。"
     },
     {
       "category": "スポーツ",
@@ -283,35 +315,19 @@
     },
     {
       "category": "IT",
-      "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
-      "published": "12/28 07:20",
+      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+      "published": "12/28 08:29",
       "source": "ITmedia",
-      "summary": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。"
+      "summary": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。"
     },
     {
       "category": "主要",
-      "title": "35歳で体に異変 2児の母難病に",
-      "link": "https://news.yahoo.co.jp/pickup/6607872?source=rss",
-      "published": "12/28 08:16",
+      "title": "植松聖死刑囚 最期まで持論曲げず",
+      "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+      "published": "12/28 15:11",
       "source": "Yahoo!ニュース",
-      "summary": "何となく体がだるい。寝ても疲れが取れない――。年齢を重ねると、そんな不調を感じる人も少なくないだろう。しかしその慢性的な倦怠感の裏側に、実は難病が隠れているかもしれない。"
-    },
-    {
-      "category": "経済",
-      "title": "ベランダない家 理由は「動線」",
-      "link": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
-      "published": "12/27 14:52",
-      "source": "Yahoo!ニュース",
-      "summary": "かつての日本の住宅では当たり前の存在だった「ベランダ」だが、最近ではあえて作らない選択をする人が増えている。ベランダのない家の建築が、この5年間でおよそ3倍に急増したハウスメーカーもある。SNSでも"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "冬休み「ドパガキ」化に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
-      "published": "12/26 15:15",
-      "source": "Yahoo!ニュース",
-      "summary": "今年の流行語候補になった「ドパガキ」。 SNSやショート動画から離れられず、手軽で強い刺激を求め続ける子どもを指す俗語で、ドーパミン中毒の「ガキ」の略称だ。子どもたちの自由時間が増える冬休みを迎え、"
+      "summary": "死刑が執行された植松聖死刑囚（36）は、事件から一貫して「障害者は不幸をつくる」と身勝手な主張を続けた。"
     },
     {
       "category": "スポーツ",
@@ -323,27 +339,35 @@
     },
     {
       "category": "IT",
-      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "published": "12/27 12:00",
+      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
+      "published": "12/28 08:00",
       "source": "ITmedia",
-      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
+      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
     },
     {
-      "category": "主要",
-      "title": "私的訓練 逮捕前OBが「陳述書」",
-      "link": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
-      "published": "12/28 08:15",
-      "source": "Yahoo!ニュース",
-      "summary": "20代の陸上自衛官が“私的な訓練”に参加し、死亡した事件。訓練を企画した自衛隊OBの男が逮捕前に主張をまとめた「陳述書」を警察に提出していたことが分かりました。そこに書かれていた内容とは──。【真相"
+      "category": "IT",
+      "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "published": "12/28 07:58",
+      "source": "ITmedia",
+      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。"
     },
     {
-      "category": "経済",
-      "title": "「あけおめ退職」の連鎖 どう防ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
-      "published": "12/27 14:38",
-      "source": "Yahoo!ニュース",
-      "summary": "年末年始の休み明けに出社したら、身近な同僚が辞めていた。マイナビの調査によると、そんな「あけおめ退職」を経験した正社員は29.2％にのぼるという。問題は、その後だ。経験した人の43.3％が、自分も転職"
+      "category": "IT",
+      "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+      "published": "12/28 07:30",
+      "source": "ITmedia",
+      "summary": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。"
+    },
+    {
+      "category": "IT",
+      "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+      "published": "12/28 07:20",
+      "source": "ITmedia",
+      "summary": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。"
     },
     {
       "category": "IT",
@@ -352,14 +376,6 @@
       "published": "12/27 09:30",
       "source": "ITmedia",
       "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
-    },
-    {
-      "category": "IT",
-      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
-      "published": "12/26 16:22",
-      "source": "ITmedia",
-      "summary": "炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。"
     }
   ],
   "errors": [
