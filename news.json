@@ -1,13 +1,109 @@
 {
-  "updated": "2026-12-29T18:07:10.758358+00:00",
+  "updated": "2026-12-29T23:43:46.826723+00:00",
   "articles": [
     {
       "category": "主要",
+      "title": "能登地震でビル倒壊 望む原因究明",
+      "link": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
+      "published": "12/30 08:39",
+      "source": "Yahoo!ニュース",
+      "summary": "2024年元日の能登半島地震で最愛の妻と長女を失い、国などを相手に民事訴訟を起こした男性がいる。"
+    },
+    {
+      "category": "社会",
+      "title": "外務省 キューバ危険情報引き上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+      "published": "12/29 22:31",
+      "source": "Yahoo!ニュース",
+      "summary": "外務省は２９日、米軍によるキューバ攻撃を受け、キューバ全土の危険情報を、「渡航中止勧告」（レベル３）に引き上げた。「今後の情勢の見通しは不透明」として、同国滞在中の邦人に不要不急の外出を避けることや"
+    },
+    {
+      "category": "経済",
+      "title": "「カラオケ＋α」業界で進む変化",
+      "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
+      "published": "12/30 07:50",
+      "source": "Yahoo!ニュース",
+      "summary": "カラオケといえば、飲み会の後に大人数でなだれ込む場所──。自分の中にあったそんなイメージが、最近、変わりつつある。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "小学館 約228万人分情報漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
+      "published": "12/29 22:45",
+      "source": "Yahoo!ニュース",
+      "summary": "小学館は29日、自社が運営する「小学館ID」などのシステムに不正アクセスがあり、約228万人分の個人情報が漏洩（ろうえい）した可能性があると発表した。"
+    },
+    {
+      "category": "スポーツ",
+      "title": "ブライトン三笘薫 年内復帰叶わず",
+      "link": "https://news.yahoo.co.jp/pickup/6608113?source=rss",
+      "published": "12/30 07:37",
+      "source": "Yahoo!ニュース",
+      "summary": "＜プレミアリーグ：トットナム1－1ブライトン＞◇29日（日本時間30日）◇第18節◇ロンドン 前日の全体練習に合流していたブライトンMF三笘薫（29）は、ベンチ入りメンバーから外れた。"
+    },
+    {
+      "category": "IT",
+      "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "published": "12/30 07:29",
+      "source": "ITmedia",
+      "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。"
+    },
+    {
+      "category": "主要",
+      "title": "モナキ仕掛け人 純烈・酒井の戦略",
+      "link": "https://news.yahoo.co.jp/pickup/6608119?source=rss",
+      "published": "12/30 08:12",
+      "source": "Yahoo!ニュース",
+      "summary": "2026年4月のデビュー前から、TikTokで動画が急拡散され、人気が爆発した4人組歌謡グループ・モナキ。プロデュースしたのは、純烈リーダーの酒井一圭さん（51）だ。話を聞きに行くと、「言うてもうた"
+    },
+    {
+      "category": "社会",
+      "title": "維新与党入り1年「次の一手」語る",
+      "link": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
+      "published": "12/29 20:45",
+      "source": "Yahoo!ニュース",
+      "summary": "「連立政権のアクセル役」を訴え、日本維新の会が野党から与党に立場を変えて1年あまり。年の瀬も押し迫る12月27日、吉村代表がJNNのインタビューに応じ、与党として過ごした1年間を振り返るとともに、2"
+    },
+    {
+      "category": "経済",
+      "title": "ワタミへのTOBが成立 上場廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+      "published": "12/29 22:00",
+      "source": "Yahoo!ニュース",
+      "summary": "居酒屋大手のワタミは29日、経営陣による自社買収（MBO）の一環として、渡辺美樹会長兼社長の資産管理会社が実施したTOB（株式公開買い付け）が成立したと発表した。"
+    },
+    {
+      "category": "AI・テクノロジー",
+      "title": "マイナポータル1/4朝まで全て停止",
+      "link": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
+      "published": "12/29 09:14",
+      "source": "Yahoo!ニュース",
+      "summary": "デジタル庁は12月28日、当初から予定していた年末年始のシステムメンテナンスでマイナポータルの全機能を停止すると発表した。停止期間は29日午前0時頃から2027年1月4日午前8時30分頃までの予定。"
+    },
+    {
+      "category": "スポーツ",
       "title": "フワちゃん再デビュー1周年で敗戦",
       "link": "https://news.yahoo.co.jp/pickup/6608106?source=rss",
       "published": "12/30 00:01",
       "source": "Yahoo!ニュース",
       "summary": "「プロレス・スターダム」（２９日、両国国技館） ４ＷＡＹバトルでのＥＶＥタッグ選手権試合が行われ、フワちゃんは安納サオリとのチーム「超戦友Ｚ」で挑んだが、王者組の舞華＆ＨＡＮＡＫＯが初防衛に成功した"
+    },
+    {
+      "category": "IT",
+      "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "published": "12/29 17:12",
+      "source": "ITmedia",
+      "summary": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。"
+    },
+    {
+      "category": "主要",
+      "title": "米当局 ドア巡りテスラ車調査拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
+      "published": "12/30 08:07",
+      "source": "Yahoo!ニュース",
+      "summary": "[２９日 ロイター] - 米運輸省道路交通安全局（ＮＨＴＳＡ）は２８日、電気自動車（ＥＶ）大手テスラのドアハンドルに関する調査対象を約３７０万‌台に拡大した。乗員が閉じ込められる恐れのある⁠格納式の電"
     },
     {
       "category": "社会",
@@ -27,11 +123,11 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "小学館 約228万人分情報漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
-      "published": "12/29 22:45",
+      "title": "サイバー攻撃で漏洩 今年8.7億件",
+      "link": "https://news.yahoo.co.jp/pickup/6608007?source=rss",
+      "published": "12/29 08:39",
       "source": "Yahoo!ニュース",
-      "summary": "小学館は29日、自社が運営する「小学館ID」などのシステムに不正アクセスがあり、約228万人分の個人情報が漏洩（ろうえい）した可能性があると発表した。"
+      "summary": "ＭＭ総研は28日、国内の企業や団体で発生したサイバー攻撃による情報漏えいの動向をまとめた調査結果を発表した。2026年（12月25日時点）に漏えいした、またはその可能性がある情報件数は約8億7490"
     },
     {
       "category": "スポーツ",
@@ -43,19 +139,19 @@
     },
     {
       "category": "IT",
-      "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
-      "published": "12/29 17:12",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "published": "12/29 12:00",
       "source": "ITmedia",
-      "summary": "マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。"
+      "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。"
     },
     {
       "category": "主要",
-      "title": "ロシア クマによる死者前年比6倍",
-      "link": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
-      "published": "12/29 23:01",
+      "title": "レコ大生放送 ハロプロ2名が欠席",
+      "link": "https://news.yahoo.co.jp/pickup/6608118?source=rss",
+      "published": "12/30 08:02",
       "source": "Yahoo!ニュース",
-      "summary": "【モスクワ共同】ロシアでクマの襲撃による人的被害が今年、急増した。ロシア天然資源環境省によると、今年は11月半ばまでに死者が36人となり、2025年通年の6倍になった。襲撃件数全体も昨年の2倍超とな"
+      "summary": "本日12月30日17:30から生放送されるTBS系「第68回 輝く！日本レコード大賞」に出演予定だった平山遊季（アンジュルム）と西村乙輝（つばきファクトリー）が、体調不良のため出演を見合わせることが"
     },
     {
       "category": "社会",
@@ -75,11 +171,11 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "マイナポータル1/4朝まで全て停止",
-      "link": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
-      "published": "12/29 09:14",
+      "title": "古いiOSを狙う攻撃 広がる背景",
+      "link": "https://news.yahoo.co.jp/pickup/6608004?source=rss",
+      "published": "12/29 08:28",
       "source": "Yahoo!ニュース",
-      "summary": "デジタル庁は12月28日、当初から予定していた年末年始のシステムメンテナンスでマイナポータルの全機能を停止すると発表した。停止期間は29日午前0時頃から2027年1月4日午前8時30分頃までの予定。"
+      "summary": "アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。同紙によると、同様の"
     },
     {
       "category": "スポーツ",
@@ -91,19 +187,19 @@
     },
     {
       "category": "IT",
-      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-      "published": "12/29 12:00",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "published": "12/29 11:54",
       "source": "ITmedia",
-      "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。"
+      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。"
     },
     {
       "category": "主要",
-      "title": "元日は冬の嵐 道路への影響に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
-      "published": "12/29 22:55",
+      "title": "路面凍結 帰省ラッシュに影響大",
+      "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
+      "published": "12/30 07:46",
       "source": "Yahoo!ニュース",
-      "summary": "30日にかけて北海道から北陸、関東甲信や東海の山沿いでは積雪や路面の凍結に注意が必要です。1月1日は冬型の気圧配置が強まり、冬の嵐に。全国的に風が強く、警報級の暴風となる恐れがあります。強烈寒波の影"
+      "summary": "今日30日(水)は、北海道から北陸、関東甲信や東海の山沿いでは、積雪や路面の凍結により、道路への気象影響リスクが高くなりそうです。帰省や旅行など車での移動は、最新の交通情報を確認し、いつも以上に慎重"
     },
     {
       "category": "社会",
@@ -123,11 +219,11 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "サイバー攻撃で漏洩 今年8.7億件",
-      "link": "https://news.yahoo.co.jp/pickup/6608007?source=rss",
-      "published": "12/29 08:39",
+      "title": "政府 資料や個人情報6万件流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
+      "published": "12/28 19:56",
       "source": "Yahoo!ニュース",
-      "summary": "ＭＭ総研は28日、国内の企業や団体で発生したサイバー攻撃による情報漏えいの動向をまとめた調査結果を発表した。2026年（12月25日時点）に漏えいした、またはその可能性がある情報件数は約8億7490"
+      "summary": "政府の基幹ネットワークシステムに対する不正アクセスをめぐり、デジタル庁は28日、政府の内部資料などが漏洩（ろうえい）し、政府職員らの名前や電話番号、住所といった個人情報約6・1万件が流出した可能性が"
     },
     {
       "category": "スポーツ",
@@ -139,19 +235,19 @@
     },
     {
       "category": "IT",
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "published": "12/29 11:54",
+      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+      "published": "12/28 19:04",
       "source": "ITmedia",
-      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。"
+      "summary": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。"
     },
     {
       "category": "主要",
-      "title": "小松菜奈が第2子出産 日々に感謝",
-      "link": "https://news.yahoo.co.jp/pickup/6608101?source=rss",
-      "published": "12/29 22:44",
+      "title": "逮捕の陸自OB「手加減していた」",
+      "link": "https://news.yahoo.co.jp/pickup/6608114?source=rss",
+      "published": "12/30 07:33",
       "source": "Yahoo!ニュース",
-      "summary": "女優の小松菜奈（30）が29日、所属事務所「スターダストプロモーション」の公式サイトで、第2子を出産したことを発表した。"
+      "summary": "陸上自衛隊員らによる私的な「訓練」に参加した３等陸尉が死亡した事件で、訓練を主催した陸自ＯＢの阿部亮容疑者（３６）（傷害容疑で逮捕）が長野県警の調べに対し、３尉を鞭（むち）でたたいたことなどは認めた"
     },
     {
       "category": "社会",
@@ -171,35 +267,35 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "古いiOSを狙う攻撃 広がる背景",
-      "link": "https://news.yahoo.co.jp/pickup/6608004?source=rss",
-      "published": "12/29 08:28",
+      "title": "AI性暴力 18歳未満時に3.7%被害",
+      "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
+      "published": "12/28 19:20",
       "source": "Yahoo!ニュース",
-      "summary": "アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。同紙によると、同様の"
+      "summary": "実在する人物の画像を生成AIなどで性的に加工した「性的ディープフェイク」について、民間団体が全国の16～24歳の男女計2060人にオンラインで調査したところ、3.7％が18歳未満の時期に作成された経"
     },
     {
       "category": "スポーツ",
-      "title": "格闘技団体DEEP 佐伯繁代表死去",
-      "link": "https://news.yahoo.co.jp/pickup/6608073?source=rss",
-      "published": "12/29 19:01",
+      "title": "フォーエバーヤング黒星 現役に幕",
+      "link": "https://news.yahoo.co.jp/pickup/6608050?source=rss",
+      "published": "12/29 16:27",
       "source": "Yahoo!ニュース",
-      "summary": "世界で唯一の女子MMA団体も運営 格闘技団体「DEEP」は29日、同団体代表の佐伯繁さんが同日午前2時27分に急逝したと発表した。57歳だった。"
+      "summary": "12月29日、大井競馬場で行われた9R・東京大賞典（G1・3歳上・ダ2000m）は、戸崎圭太騎乗の6番人気、フィンガー（牡3・美浦・田中博康）が勝利した。1馬身3/4差の2着に7番人気のセラフィック"
     },
     {
       "category": "IT",
-      "title": "「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
-      "published": "12/28 19:04",
+      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+      "published": "12/28 17:45",
       "source": "ITmedia",
-      "summary": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。"
+      "summary": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。"
     },
     {
       "category": "主要",
-      "title": "外務省 キューバ危険情報引き上げ",
-      "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
-      "published": "12/29 22:31",
+      "title": "大阪で住宅火災 3人逃げ遅れたか",
+      "link": "https://news.yahoo.co.jp/pickup/6608111?source=rss",
+      "published": "12/30 07:28",
       "source": "Yahoo!ニュース",
-      "summary": "外務省は２９日、米軍によるキューバ攻撃を受け、キューバ全土の危険情報を、「渡航中止勧告」（レベル３）に引き上げた。「今後の情勢の見通しは不透明」として、同国滞在中の邦人に不要不急の外出を避けることや"
+      "summary": "30日未明、大阪市生野区田島で住宅7棟が焼ける火事があり、火元とみられる家に住む男女3人と連絡がとれていません。"
     },
     {
       "category": "社会",
@@ -219,86 +315,6 @@
     },
     {
       "category": "AI・テクノロジー",
-      "title": "政府 資料や個人情報6万件流出か",
-      "link": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
-      "published": "12/28 19:56",
-      "source": "Yahoo!ニュース",
-      "summary": "政府の基幹ネットワークシステムに対する不正アクセスをめぐり、デジタル庁は28日、政府の内部資料などが漏洩（ろうえい）し、政府職員らの名前や電話番号、住所といった個人情報約6・1万件が流出した可能性が"
-    },
-    {
-      "category": "スポーツ",
-      "title": "AIE国際 ロングスローで珍プレー",
-      "link": "https://news.yahoo.co.jp/pickup/6608064?source=rss",
-      "published": "12/29 18:22",
-      "source": "Yahoo!ニュース",
-      "summary": "◇第105回全国高校サッカー1回戦 AIE国際 ― 羽黒（2026年12月29日 埼玉スタジアム2002） 1回戦のAIE国際（兵庫）―羽黒（山形）戦でロングスローによる珍プレーが起きた。"
-    },
-    {
-      "category": "IT",
-      "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
-      "published": "12/28 17:45",
-      "source": "ITmedia",
-      "summary": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。"
-    },
-    {
-      "category": "主要",
-      "title": "ワタミへのTOBが成立 上場廃止へ",
-      "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
-      "published": "12/29 22:00",
-      "source": "Yahoo!ニュース",
-      "summary": "居酒屋大手のワタミは29日、経営陣による自社買収（MBO）の一環として、渡辺美樹会長兼社長の資産管理会社が実施したTOB（株式公開買い付け）が成立したと発表した。"
-    },
-    {
-      "category": "経済",
-      "title": "漁獲枠上限 クロマグロ大漁も放流",
-      "link": "https://news.yahoo.co.jp/pickup/6608036?source=rss",
-      "published": "12/29 14:34",
-      "source": "Yahoo!ニュース",
-      "summary": "年明けに豊洲市場で初セリが行われます。「一番マグロ」は3年連続で1億円を超える値で競り落とされていますが、今年は定置網にかかった大型のマグロを放流しなければならない事態が相次いでいます。来年の初セリ"
-    },
-    {
-      "category": "AI・テクノロジー",
-      "title": "AI性暴力 18歳未満時に3.7%被害",
-      "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
-      "published": "12/28 19:20",
-      "source": "Yahoo!ニュース",
-      "summary": "実在する人物の画像を生成AIなどで性的に加工した「性的ディープフェイク」について、民間団体が全国の16～24歳の男女計2060人にオンラインで調査したところ、3.7％が18歳未満の時期に作成された経"
-    },
-    {
-      "category": "スポーツ",
-      "title": "フォーエバーヤング黒星 現役に幕",
-      "link": "https://news.yahoo.co.jp/pickup/6608050?source=rss",
-      "published": "12/29 16:27",
-      "source": "Yahoo!ニュース",
-      "summary": "12月29日、大井競馬場で行われた9R・東京大賞典（G1・3歳上・ダ2000m）は、戸崎圭太騎乗の6番人気、フィンガー（牡3・美浦・田中博康）が勝利した。1馬身3/4差の2着に7番人気のセラフィック"
-    },
-    {
-      "category": "IT",
-      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
-      "published": "12/28 16:53",
-      "source": "ITmedia",
-      "summary": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。"
-    },
-    {
-      "category": "主要",
-      "title": "維新与党入り1年「次の一手」語る",
-      "link": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
-      "published": "12/29 20:45",
-      "source": "Yahoo!ニュース",
-      "summary": "「連立政権のアクセル役」を訴え、日本維新の会が野党から与党に立場を変えて1年あまり。年の瀬も押し迫る12月27日、吉村代表がJNNのインタビューに応じ、与党として過ごした1年間を振り返るとともに、2"
-    },
-    {
-      "category": "経済",
-      "title": "連合会長 賃金水準は世界に見劣り",
-      "link": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
-      "published": "12/29 13:35",
-      "source": "Yahoo!ニュース",
-      "summary": "連合の芳野友子会長がインタビューに応じ、日本の賃金水準について「先進7カ国（G7）の中でも低く、世界に見劣りする」と述べ、引き上げる必要性を訴えた。"
-    },
-    {
-      "category": "AI・テクノロジー",
       "title": "SNSやAI追い風 一人旅じわり人気",
       "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
       "published": "12/28 16:43",
@@ -315,19 +331,19 @@
     },
     {
       "category": "IT",
-      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "published": "12/28 14:06",
+      "title": "イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+      "published": "12/28 16:53",
       "source": "ITmedia",
-      "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。"
+      "summary": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。"
     },
     {
       "category": "主要",
-      "title": "みな実が出産「少しずつ母親に」",
-      "link": "https://news.yahoo.co.jp/pickup/6608083?source=rss",
-      "published": "12/29 20:14",
+      "title": "慶大のアナリスト 楽天に入団へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608109?source=rss",
+      "published": "12/30 07:22",
       "source": "Yahoo!ニュース",
-      "summary": "元TBSアナウンサーで女優の田中みな実（40）が29日、第1子を出産したことが明らかになった。所属事務所のホームページで公表した。"
+      "summary": "東京六大学、東都大学の４年生の進路が、ほぼ出そろった。慶大の三橋隼騎（船橋東）は楽天に入団。データ解析で選手を支えるアナリストとして野球を継続する。"
     },
     {
       "category": "AI・テクノロジー",
@@ -336,6 +352,14 @@
       "published": "12/28 15:34",
       "source": "Yahoo!ニュース",
       "summary": "小売り大手「イオン」のネットスーパーへの不正アクセスによって注文などができなくなっています。"
+    },
+    {
+      "category": "IT",
+      "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "published": "12/28 14:06",
+      "source": "ITmedia",
+      "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。"
     },
     {
       "category": "IT",
@@ -368,46 +392,6 @@
       "published": "12/28 09:35",
       "source": "ITmedia",
       "summary": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。"
-    },
-    {
-      "category": "IT",
-      "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
-      "published": "12/28 08:29",
-      "source": "ITmedia",
-      "summary": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。"
-    },
-    {
-      "category": "IT",
-      "title": "【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
-      "published": "12/28 08:00",
-      "source": "ITmedia",
-      "summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。"
-    },
-    {
-      "category": "IT",
-      "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "published": "12/28 07:58",
-      "source": "ITmedia",
-      "summary": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。"
-    },
-    {
-      "category": "IT",
-      "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ　“人が作ったBGM”にこだわる理由を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
-      "published": "12/28 07:30",
-      "source": "ITmedia",
-      "summary": "AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。"
-    },
-    {
-      "category": "IT",
-      "title": "しつこく営業→AI顧客「警察呼びますよ」　609人の銀行員が挑んだロープレ大会の結果は　裏側を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
-      "published": "12/28 07:20",
-      "source": "ITmedia",
-      "summary": "全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。テストでは、しつこい営業にAIが「警察呼びますよ」と怒る一幕もあったという。大会の様子や顧客AIの開発の裏側を取材した。"
     }
   ],
   "errors": [
